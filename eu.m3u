@@ -1,11 +1,11 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BE2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AT1.xml.gz"
 # 欧洲电视直播 — eu.m3u
-# 生成时间: 2026-11-30 21:51:14
+# 生成时间: 2026-12-02 06:25:34
 # 信源: iptv-org/iptv, vbskycn/iptv, hujingguang/ChinaIPTV, zhi35/iptv, CCSH/IPTV, akiralereal/iptv
 # 目录: group-title 采用两级路径，国内=省/市，国外=洲/国（以 / 分隔，播放器可显示为树状分组）
 # 线路: 同一频道首个为首选，其后为备份；仅保留已验证白名单链接，按画质排序
 # EPG: https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BE2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AT1.xml.gz
-# 统计: 660 个频道 / 755 条有效线路
+# 统计: 657 个频道 / 752 条有效线路
 
 
 # ==================== 欧洲/乌克兰 ====================
@@ -69,6 +69,8 @@ http://194.143.148.28:8080/RT_DOC/index.m3u8
 http://178.134.1.158:8081/BRIDGEROCK/index.m3u8
 #EXTINF:-1 tvg-id="Bober.cz" tvg-name="Bober (576p)" tvg-logo="" group-title="欧洲/俄罗斯" tvg-id-orig="Bober.ru@SD",Bober (576p)
 http://88.212.15.50/live/test_bober/playlist.m3u8
+#EXTINF:-1 tvg-id="CGTNRussian.cn@SD" tvg-name="CGTN Russian" tvg-logo="" group-title="欧洲/俄罗斯",CGTN Russian
+https://dash3.antik.sk/live/test_cgtn_rus_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="Carousel.cz" tvg-name="Carousel (720p)" tvg-logo="" group-title="欧洲/俄罗斯" tvg-id-orig="Carousel.ru@Plus4",Carousel (720p)
 http://185.37.150.46/Karusel/index.m3u8
 # 备份1 | 时延 9999ms | 画质 SD | 来源 iptv-org
@@ -446,6 +448,17 @@ http://78.108.244.134:8899/ekids
 http://213.91.179.28:8000/play/a05e
 #EXTINF:-1 tvg-id="H2.bg@SD" tvg-name="H2" tvg-logo="" group-title="欧洲/保加利亚",H2
 http://213.91.179.28:8000/play/a03r
+#EXTINF:-1 tvg-id="HISTORY.HD.pl" tvg-name="History" tvg-logo="" group-title="欧洲/保加利亚" tvg-id-orig="History.bg@SD",History
+http://213.91.179.28:8000/play/a0c1
+# 备份1 | 时延 9999ms | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="HISTORY.HD.pl" tvg-name="History" tvg-logo="" group-title="欧洲/保加利亚" tvg-id-orig="History.cz@SD",History
+http://88.212.15.50/live/test_history/playlist.m3u8
+# 备份2 | 时延 9999ms | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="HISTORY.HD.pl" tvg-name="History" tvg-logo="" group-title="欧洲/保加利亚" tvg-id-orig="History.hu@SD",History
+http://88.212.7.14/live/history_hun/index.m3u8
+# 备份3 | 时延 9999ms | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="History.(pl).cz" tvg-name="History (576i)" tvg-logo="" group-title="欧洲/保加利亚" tvg-id-orig="History.pl@SD",History (576i)
+http://92.114.85.87:8015/play/a00c/index.m3u8
 #EXTINF:-1 tvg-id="HitMixMusic.bg@SD" tvg-name="Hit Mix Music" tvg-logo="" group-title="欧洲/保加利亚",Hit Mix Music
 http://213.91.179.28:8000/play/a0cl
 #EXTINF:-1 tvg-id="ID.HD.pl" tvg-name="ID" tvg-logo="" group-title="欧洲/保加利亚" tvg-id-orig="ID.bg@SD",ID
@@ -1023,8 +1036,6 @@ http://88.212.15.50/live/test_arenasport_dva/playlist.m3u8
 https://dash4.antik.sk/live/test_cgtn/playlist.m3u8
 #EXTINF:-1 tvg-id="CGTNFrench.cn@SD" tvg-name="CGTN French" tvg-logo="" group-title="欧洲/斯洛伐克",CGTN French
 https://dash4.antik.sk/live/test_cgtn_fra_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="CGTNRussian.cn@SD" tvg-name="CGTN Russian" tvg-logo="" group-title="欧洲/斯洛伐克",CGTN Russian
-https://dash3.antik.sk/live/test_cgtn_rus_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="Dvojka.cz" tvg-name="Dvojka" tvg-logo="" group-title="欧洲/斯洛伐克" tvg-id-orig="Dvojka.sk@SD",Dvojka
 http://88.212.15.50/live/test_dvojka_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="English.Club.TV.HD.pl" tvg-name="English Club TV (576i)" tvg-logo="" group-title="欧洲/斯洛伐克" tvg-id-orig="EnglishClubTV.uk@SD",English Club TV (576i)
@@ -1087,19 +1098,6 @@ https://dash4.antik.sk/live/test_hr_tizen/playlist.m3u8
 https://dash4.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="sixx.de" tvg-name="sixx" tvg-logo="" group-title="欧洲/斯洛伐克" tvg-id-orig="sixx.de@SD",sixx
 https://dash4.antik.sk/live/test_sixx_tizen/playlist.m3u8
-
-# ==================== 欧洲/斯洛文尼亚 ====================
-#EXTINF:-1 tvg-id="HISTORY.HD.pl" tvg-name="History" tvg-logo="" group-title="欧洲/斯洛文尼亚" tvg-id-orig="History.bg@SD",History
-http://213.91.179.28:8000/play/a0c1
-# 备份1 | 时延 9999ms | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="HISTORY.HD.pl" tvg-name="History" tvg-logo="" group-title="欧洲/斯洛文尼亚" tvg-id-orig="History.cz@SD",History
-http://88.212.15.50/live/test_history/playlist.m3u8
-# 备份2 | 时延 9999ms | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="HISTORY.HD.pl" tvg-name="History" tvg-logo="" group-title="欧洲/斯洛文尼亚" tvg-id-orig="History.hu@SD",History
-http://88.212.7.14/live/history_hun/index.m3u8
-# 备份3 | 时延 9999ms | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="History.(pl).cz" tvg-name="History (576i)" tvg-logo="" group-title="欧洲/斯洛文尼亚" tvg-id-orig="History.pl@SD",History (576i)
-http://92.114.85.87:8015/play/a00c/index.m3u8
 
 # ==================== 欧洲/比利时 ====================
 #EXTINF:-1 tvg-id="ACTV.be@SD" tvg-name="ACTV (504p)" tvg-logo="" group-title="欧洲/比利时",ACTV (504p)
@@ -1314,6 +1312,23 @@ http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8
 http://92.114.85.87:8016/play/a003/index.m3u8
 #EXTINF:-1 tvg-id="NewsmaxPolska.pl@SD" tvg-name="Newsmax Polska (576i)" tvg-logo="" group-title="欧洲/波兰",Newsmax Polska (576i)
 http://92.114.85.87:8014/play/a006/index.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.HD.gr" tvg-name="Nickelodeon" tvg-logo="" group-title="欧洲/波兰" tvg-id-orig="Nickelodeon.bg@SD",Nickelodeon
+http://87.120.179.187:8000/play/a00x
+# 备份1 | 时延 9999ms | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Nickelodeon.HD.gr" tvg-name="Nickelodeon" tvg-logo="" group-title="欧洲/波兰" tvg-id-orig="Nickelodeon.bg@SD",Nickelodeon
+http://213.91.179.28:8000/play/a056
+# 备份2 | 时延 9999ms | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Nickelodeon.cz" tvg-name="Nickelodeon" tvg-logo="" group-title="欧洲/波兰" tvg-id-orig="Nickelodeon.cz@SD",Nickelodeon
+http://88.212.15.50/live/test_nickelodeon_hevc_25p/playlist.m3u8
+# 备份3 | 时延 9999ms | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Nickelodeon.cz" tvg-name="Nickelodeon" tvg-logo="" group-title="欧洲/波兰" tvg-id-orig="Nickelodeon.cz@SD",Nickelodeon
+http://193.33.39.108:9011/play/a018
+# 备份4 | 时延 9999ms | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Nickelodeon.(hu).cz" tvg-name="Nickelodeon" tvg-logo="" group-title="欧洲/波兰" tvg-id-orig="Nickelodeon.hu@SD",Nickelodeon
+http://88.212.7.14/live/test_nickelodeon_hu_1200_atk/playlist.m3u8
+# 备份5 | 时延 9999ms | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Nickelodeon.(hu).cz" tvg-name="Nickelodeon" tvg-logo="" group-title="欧洲/波兰" tvg-id-orig="Nickelodeon.hu@SD",Nickelodeon
+http://193.33.39.108:9011/play/a017
 #EXTINF:-1 tvg-id="Nowa.TV.HD.pl" tvg-name="Nowa TV (1080p)" tvg-logo="" group-title="欧洲/波兰" tvg-id-orig="NowaTV.pl@SD",Nowa TV (1080p)
 http://92.114.85.87:8001/play/a013/index.m3u8
 #EXTINF:-1 tvg-id="Polonia.1.HD.pl" tvg-name="Polonia 1 (576i)" tvg-logo="" group-title="欧洲/波兰" tvg-id-orig="Polonia1.pl@SD",Polonia 1 (576i)
@@ -1419,17 +1434,11 @@ http://82.209.232.129:10102/0.ts
 https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus2.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Belarus5.by@SD" tvg-name="Belarus-5 (576p) [Geo-blocked]" tvg-logo="" group-title="欧洲/白俄罗斯",Belarus-5 (576p) [Geo-blocked]
 https://streaming.thestream.cyou/live/7001.m3u8
-#EXTINF:-1 tvg-id="BugTV.by@SD" tvg-name="Bug-TV (1080p)" tvg-logo="" group-title="欧洲/白俄罗斯",Bug-TV (1080p)
-http://46.53.200.153:7777/play/Bug_TV_HD/index.m3u8
 #EXTINF:-1 tvg-id="STV.by@SD" tvg-name="STV (720p)" tvg-logo="" group-title="欧洲/白俄罗斯",STV (720p)
 http://86.57.147.236/HLS/ctvby/playlist.m3u8
 # 备份1 | 时延 9999ms | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="STV.hr@SD" tvg-name="STV (720p)" tvg-logo="" group-title="欧洲/白俄罗斯",STV (720p)
 http://89.201.163.244:8080/hls/hdmi.m3u8
-#EXTINF:-1 tvg-id="SvetloeTV.by@SD" tvg-name="Svetloe TV (576p)" tvg-logo="" group-title="欧洲/白俄罗斯",Svetloe TV (576p)
-http://46.53.200.153:7777/play/svetloetv/index.m3u8
-#EXTINF:-1 tvg-id="Vitebsk.by@SD" tvg-name="Vitebsk (576p)" tvg-logo="" group-title="欧洲/白俄罗斯",Vitebsk (576p)
-http://46.53.200.153:7777/play/a00h/index.m3u8
 
 # ==================== 欧洲/罗马尼亚 ====================
 #EXTINF:-1 tvg-id="Bollywood.HD.pl" tvg-name="Bollywood HD (576p)" tvg-logo="" group-title="欧洲/罗马尼亚" tvg-id-orig="Bollywood.ru@HD",Bollywood HD (576p)
@@ -1603,23 +1612,6 @@ http://88.212.7.14/live/disney_channel_hun/index.m3u8
 http://193.33.39.108:9019/play/a00n
 #EXTINF:-1 tvg-id="KuriakosMusic.pt@SD" tvg-name="Kuriakos Music (1080p)" tvg-logo="" group-title="欧洲/葡萄牙",Kuriakos Music (1080p)
 http://195.23.211.179:1935/kmusic/smil:kmusic.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.HD.gr" tvg-name="Nickelodeon" tvg-logo="" group-title="欧洲/葡萄牙" tvg-id-orig="Nickelodeon.bg@SD",Nickelodeon
-http://87.120.179.187:8000/play/a00x
-# 备份1 | 时延 9999ms | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Nickelodeon.HD.gr" tvg-name="Nickelodeon" tvg-logo="" group-title="欧洲/葡萄牙" tvg-id-orig="Nickelodeon.bg@SD",Nickelodeon
-http://213.91.179.28:8000/play/a056
-# 备份2 | 时延 9999ms | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Nickelodeon.cz" tvg-name="Nickelodeon" tvg-logo="" group-title="欧洲/葡萄牙" tvg-id-orig="Nickelodeon.cz@SD",Nickelodeon
-http://88.212.15.50/live/test_nickelodeon_hevc_25p/playlist.m3u8
-# 备份3 | 时延 9999ms | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Nickelodeon.cz" tvg-name="Nickelodeon" tvg-logo="" group-title="欧洲/葡萄牙" tvg-id-orig="Nickelodeon.cz@SD",Nickelodeon
-http://193.33.39.108:9011/play/a018
-# 备份4 | 时延 9999ms | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Nickelodeon.(hu).cz" tvg-name="Nickelodeon" tvg-logo="" group-title="欧洲/葡萄牙" tvg-id-orig="Nickelodeon.hu@SD",Nickelodeon
-http://88.212.7.14/live/test_nickelodeon_hu_1200_atk/playlist.m3u8
-# 备份5 | 时延 9999ms | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Nickelodeon.(hu).cz" tvg-name="Nickelodeon" tvg-logo="" group-title="欧洲/葡萄牙" tvg-id-orig="Nickelodeon.hu@SD",Nickelodeon
-http://193.33.39.108:9011/play/a017
 
 # ==================== 欧洲/西班牙 ====================
 #EXTINF:-1 tvg-id="3CatInfo.es" tvg-name="3CatInfo (1080p)" tvg-logo="" group-title="欧洲/西班牙" tvg-id-orig="3CatInfo.es@SD",3CatInfo (1080p)

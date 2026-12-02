@@ -1,11 +1,11 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_KR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SG1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TH1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ID1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PH1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_VN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz"
 # 亚洲电视直播 — asia.m3u
-# 生成时间: 2026-11-30 21:51:14
+# 生成时间: 2026-12-02 06:25:34
 # 信源: iptv-org/iptv, vbskycn/iptv, hujingguang/ChinaIPTV, zhi35/iptv, CCSH/IPTV, akiralereal/iptv
 # 目录: group-title 采用两级路径，国内=省/市，国外=洲/国（以 / 分隔，播放器可显示为树状分组）
 # 线路: 同一频道首个为首选，其后为备份；仅保留已验证白名单链接，按画质排序
 # EPG: https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_KR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SG1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TH1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ID1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PH1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_VN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz
-# 统计: 376 个频道 / 434 条有效线路
+# 统计: 361 个频道 / 415 条有效线路
 
 
 # ==================== 亚洲/乌兹别克斯坦 ====================
@@ -73,8 +73,6 @@ https://stream.ottlive.co.in/apnnews/index.m3u8
 https://stream.ottlive.co.in/aajkikhabar/index.m3u8
 #EXTINF:-1 tvg-id="AaryaaTV.in@SD" tvg-name="Aaryaa TV (1080p)" tvg-logo="" group-title="亚洲/印度",Aaryaa TV (1080p)
 https://stream.ottlive.co.in/aryatvtamil/index.m3u8
-#EXTINF:-1 tvg-id="Aastha.in" tvg-name="Aastha (576p)" tvg-logo="" group-title="亚洲/印度" tvg-id-orig="Aastha.in@SD",Aastha (576p)
-http://163.61.226.31:9981/stream/channelid/565086134?profile=pass
 #EXTINF:-1 tvg-id="Aastha.Bhajan.in" tvg-name="Aastha Bhajan (576p)" tvg-logo="" group-title="亚洲/印度" tvg-id-orig="AasthaBhajan.in@SD",Aastha Bhajan (576p)
 http://103.175.73.12:8080/live/339/master.m3u8
 #EXTINF:-1 tvg-id="Aastha.in" tvg-name="Aastha SD (576p)" tvg-logo="" group-title="亚洲/印度" tvg-id-orig="Aastha.in@SD",Aastha SD (576p)
@@ -101,20 +99,10 @@ https://stream.ottlive.co.in/bharatexpress/index.m3u8
 https://stream.ottlive.co.in/bigtvmalayalam/index.m3u8
 #EXTINF:-1 tvg-id="CCV.in@SD" tvg-name="CCV (480p)" tvg-logo="" group-title="亚洲/印度",CCV (480p)
 https://5a1178b42cc03.streamlock.net/8212/8212/playlist.m3u8
-#EXTINF:-1 tvg-id="Colors.Cineplex.Bollywood.in" tvg-name="Colors Cineplex Bollywood (576p)" tvg-logo="" group-title="亚洲/印度" tvg-id-orig="ColorsCineplexBollywood.in@SD",Colors Cineplex Bollywood (576p)
-http://163.61.226.31:9981/stream/channelid/1709941389?profile=pass
-#EXTINF:-1 tvg-id="ColorsCineplexSuperhits.in@SD" tvg-name="Colors Cineplex Superhits (576p)" tvg-logo="" group-title="亚洲/印度",Colors Cineplex Superhits (576p)
-http://163.61.226.31:9981/stream/channelid/2039746374?profile=pass
-#EXTINF:-1 tvg-id="ColorsRishtey.in@SD" tvg-name="Colors Rishtey (576p)" tvg-logo="" group-title="亚洲/印度",Colors Rishtey (576p)
-http://163.61.226.31:9981/stream/channelid/297962113?profile=pass
 #EXTINF:-1 tvg-id="DD.Kisan.in" tvg-name="DD Kisan (504p)" tvg-logo="" group-title="亚洲/印度" tvg-id-orig="DDKisan.in@SD",DD Kisan (504p)
 https://d2lk5u59tns74c.cloudfront.net/out/v1/4f053f2c12a24641bf701fb7f2376750/index.m3u8
-#EXTINF:-1 tvg-id="DDNational.in@SD" tvg-name="DD National (576p)" tvg-logo="" group-title="亚洲/印度",DD National (576p)
-http://163.61.226.31:9981/stream/channelid/1991369999?profile=pass
 #EXTINF:-1 tvg-id="DD.News.in" tvg-name="DD News (576p)" tvg-logo="" group-title="亚洲/印度" tvg-id-orig="DDNews.in@SD",DD News (576p)
 http://163.61.226.31:9981/stream/channelid/920088460?profile=pass
-#EXTINF:-1 tvg-id="DD.Punjabi.in" tvg-name="DD Punjabi (576p)" tvg-logo="" group-title="亚洲/印度" tvg-id-orig="DDPunjabi.in@SD",DD Punjabi (576p)
-http://163.61.226.31:9981/stream/channelid/2094424586?profile=pass
 #EXTINF:-1 tvg-id="DNN.in" tvg-name="DNN (576p)" tvg-logo="" group-title="亚洲/印度" tvg-id-orig="DNN.in@SD",DNN (576p)
 https://stream.ottlive.co.in/dnnnews/index.m3u8
 #EXTINF:-1 tvg-id="DailyPostTV.in@SD" tvg-name="Daily Post TV (1080p)" tvg-logo="" group-title="亚洲/印度",Daily Post TV (1080p)
@@ -127,23 +115,13 @@ http://163.61.226.31:9981/stream/channelid/568470441?profile=pass
 #EXTINF:-1 tvg-id="DangalTV.in@SD" tvg-name="Dangal TV (576p)" tvg-logo="" group-title="亚洲/印度",Dangal TV (576p)
 http://163.61.226.31:9981/stream/channelid/359795895?profile=pass
 #EXTINF:-1 tvg-id="FashionTV.id" tvg-name="FashionTV (576p)" tvg-logo="" group-title="亚洲/印度" tvg-id-orig="FashionTV.in@SD",FashionTV (576p)
-http://163.61.226.31:9981/stream/channelid/448803688?profile=pass
-# 备份1 | 时延 9999ms | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="FashionTV.id" tvg-name="FashionTV (576p)" tvg-logo="" group-title="亚洲/印度" tvg-id-orig="FashionTV.in@SD",FashionTV (576p)
 http://163.61.226.31:9981/stream/channelid/943090988?profile=pass
 #EXTINF:-1 tvg-id="Fateh.TV.in" tvg-name="Fateh TV (1080p)" tvg-logo="" group-title="亚洲/印度" tvg-id-orig="FatehTV.in@SD",Fateh TV (1080p)
 https://stream.ottlive.co.in/fatehtv/index.m3u8
 #EXTINF:-1 tvg-id="GTCPunjabi.in@SD" tvg-name="GTC Punjabi (576p)" tvg-logo="" group-title="亚洲/印度",GTC Punjabi (576p)
 http://163.61.226.31:9981/stream/channelid/836075567?profile=pass
 #EXTINF:-1 tvg-id="Goldmines.in@SD" tvg-name="Goldmines (576p)" tvg-logo="" group-title="亚洲/印度",Goldmines (576p)
-http://163.61.226.31:9981/stream/channelid/863672695?profile=pass
-# 备份1 | 时延 9999ms | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Goldmines.in@SD" tvg-name="Goldmines (576p)" tvg-logo="" group-title="亚洲/印度",Goldmines (576p)
 https://tvsen6.aynaott.com/hKrngve2/index.m3u8
-#EXTINF:-1 tvg-id="GoldminesBollywood.in@SD" tvg-name="Goldmines Bollywood (576p)" tvg-logo="" group-title="亚洲/印度",Goldmines Bollywood (576p)
-http://163.61.226.31:9981/stream/channelid/1436412639?profile=pass
-#EXTINF:-1 tvg-id="GoldminesMovies.in@SD" tvg-name="Goldmines Movies (576p)" tvg-logo="" group-title="亚洲/印度",Goldmines Movies (576p)
-http://163.61.226.31:9981/stream/channelid/1393052638?profile=pass
 #EXTINF:-1 tvg-id="Good.News.Today.in" tvg-name="Good News Today (576p)" tvg-logo="" group-title="亚洲/印度" tvg-id-orig="GoodNewsToday.in@SD",Good News Today (576p)
 http://163.61.226.31:9981/stream/channelid/1288881331?profile=pass
 #EXTINF:-1 tvg-id="HindiHits.in@SD" tvg-name="Hindi Hits (1080p)" tvg-logo="" group-title="亚洲/印度",Hindi Hits (1080p)
@@ -172,8 +150,6 @@ http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun
 https://mumbai-edge.smartplaytv.in/MakkalTV/index.m3u8
 #EXTINF:-1 tvg-id="ManoranjanGrand.in@SD" tvg-name="Manoranjan Grand (576p)" tvg-logo="" group-title="亚洲/印度",Manoranjan Grand (576p)
 http://163.61.226.31:9981/stream/channelid/1752367052?profile=pass
-#EXTINF:-1 tvg-id="ManoranjanMovies.in@SD" tvg-name="Manoranjan Movies (576p)" tvg-logo="" group-title="亚洲/印度",Manoranjan Movies (576p)
-http://163.61.226.31:9981/stream/channelid/509213855?profile=pass
 #EXTINF:-1 tvg-id="ManoranjanTV.in@SD" tvg-name="Manoranjan TV (576p)" tvg-logo="" group-title="亚洲/印度",Manoranjan TV (576p)
 http://163.61.226.31:9981/stream/channelid/889274687?profile=pass
 #EXTINF:-1 tvg-id="MazhavilManorama.in@HD" tvg-name="Mazhavil Manorama HD (576p)" tvg-logo="" group-title="亚洲/印度",Mazhavil Manorama HD (576p)
@@ -220,18 +196,12 @@ https://stream.ottlive.co.in/prime9news/index.m3u8
 https://stream.ottlive.co.in/punjabihits/index.m3u8
 #EXTINF:-1 tvg-id="PuthiyaThalaimurai.in@SD" tvg-name="Puthiya Thalaimurai (576p)" tvg-logo="" group-title="亚洲/印度",Puthiya Thalaimurai (576p)
 https://mumbai-edge.smartplaytv.in/Puthiyathalaimurai/index.m3u8
-#EXTINF:-1 tvg-id="QTV.in@SD" tvg-name="Q TV (576p)" tvg-logo="" group-title="亚洲/印度",Q TV (576p)
-http://163.61.226.31:9981/stream/channelid/359164420?profile=pass
-# 备份1 | 时延 9999ms | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="QTV.in@SD" tvg-name="Q TV (576p) [Geo-blocked]" tvg-logo="" group-title="亚洲/印度",Q TV (576p) [Geo-blocked]
 https://tvsen6.aynaott.com/3PjZZahm/index.m3u8
 #EXTINF:-1 tvg-id="RTIndia.in@HD" tvg-name="RT India (1080p)" tvg-logo="" group-title="亚洲/印度",RT India (1080p)
 https://mumbai-edge.smartplaytv.in/RTIndia/index.m3u8
 #EXTINF:-1 tvg-id="Rengoni.in@SD" tvg-name="Rengoni (576p)" tvg-logo="" group-title="亚洲/印度",Rengoni (576p)
 https://fta.ektv.in/live/709/master.m3u8
-#EXTINF:-1 tvg-id="RepublicBharat.in@SD" tvg-name="Republic Bharat (576p)" tvg-logo="" group-title="亚洲/印度",Republic Bharat (576p)
-http://163.61.226.31:9981/stream/channelid/1090287783?profile=pass
-# 备份1 | 时延 9999ms | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="RepublicBharat.in@SD" tvg-name="Republic Bharat (576p)" tvg-logo="" group-title="亚洲/印度",Republic Bharat (576p)
 https://mumt06.tangotv.in/qYyB8fXVREPUBLICBHARAT/index.m3u8
 #EXTINF:-1 tvg-id="Rongeen.TV.in" tvg-name="Rongeen TV (720p)" tvg-logo="" group-title="亚洲/印度" tvg-id-orig="RongeenTV.in@SD",Rongeen TV (720p)
@@ -260,16 +230,8 @@ https://mumt01.tangotv.in/O5aw8Zn3SHALOMTVINDIA/index.m3u8
 https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8
 #EXTINF:-1 tvg-id="Sony.aath.in" tvg-name="Sony Aath (1080p)" tvg-logo="" group-title="亚洲/印度" tvg-id-orig="SonyAath.in@SD",Sony Aath (1080p)
 http://27.124.71.27/Sony_Aath/index.m3u8
-#EXTINF:-1 tvg-id="SonyPal.in@SD" tvg-name="Sony Pal (576p)" tvg-logo="" group-title="亚洲/印度",Sony Pal (576p)
-http://163.61.226.31:9981/stream/channelid/1571254341?profile=pass
-#EXTINF:-1 tvg-id="SonyWah.in@SD" tvg-name="Sony Wah (576p)" tvg-logo="" group-title="亚洲/印度",Sony Wah (576p)
-http://163.61.226.31:9981/stream/channelid/1743466790?profile=pass
 #EXTINF:-1 tvg-id="Spondon.in" tvg-name="Spondon (1080p)" tvg-logo="" group-title="亚洲/印度" tvg-id-orig="Spondon.in@SD",Spondon (1080p)
 https://stream.ottlive.co.in/spondon/index.m3u8
-#EXTINF:-1 tvg-id="StarUtsav.in@SD" tvg-name="Star Utsav (576p)" tvg-logo="" group-title="亚洲/印度",Star Utsav (576p)
-http://163.61.226.31:9981/stream/channelid/894286890?profile=pass
-#EXTINF:-1 tvg-id="StarUtsavMovies.in@SD" tvg-name="Star Utsav Movies (576p)" tvg-logo="" group-title="亚洲/印度",Star Utsav Movies (576p)
-http://163.61.226.31:9981/stream/channelid/1225596390?profile=pass
 #EXTINF:-1 tvg-id="SubhavaarthaTV.in@SD" tvg-name="Subhavaartha TV (576p)" tvg-logo="" group-title="亚洲/印度",Subhavaartha TV (576p)
 https://fta.ektv.in/live/301/master.m3u8
 #EXTINF:-1 tvg-id="SubinTV.in@SD" tvg-name="Subin TV (1080p)" tvg-logo="" group-title="亚洲/印度",Subin TV (1080p)
@@ -278,8 +240,6 @@ https://stream.ottlive.co.in/subintvtamil/index.m3u8
 https://stream.ottlive.co.in/sudarshannews/index.m3u8
 #EXTINF:-1 tvg-id="SuriyaTV.in@SD" tvg-name="Suriya TV (1080p)" tvg-logo="" group-title="亚洲/印度",Suriya TV (1080p)
 https://stream.ottlive.co.in/suryatvtamil/index.m3u8
-#EXTINF:-1 tvg-id="SwatantraTV.in@SD" tvg-name="Swatantra TV (1080p)" tvg-logo="" group-title="亚洲/印度",Swatantra TV (1080p)
-https://mumbai-edge.smartplaytv.in/SwatantraTV/index.m3u8
 #EXTINF:-1 tvg-id="TNP.News.in" tvg-name="TNP News (1080p)" tvg-logo="" group-title="亚洲/印度" tvg-id-orig="TNPNews.in@SD",TNP News (1080p)
 https://stream.ottlive.co.in/tnpnews/index.m3u8
 #EXTINF:-1 tvg-id="TV.100.in" tvg-name="TV 100 (576p)" tvg-logo="" group-title="亚洲/印度" tvg-id-orig="TV100.in@SD",TV 100 (576p)
@@ -325,8 +285,6 @@ https://stream.ottlive.co.in/ubangla/index.m3u8
 http://45.122.122.61:8080/UPNOW/video.m3u8
 #EXTINF:-1 tvg-id="UltimateTV.in@SD" tvg-name="Ultimate TV (1080p)" tvg-logo="" group-title="亚洲/印度",Ultimate TV (1080p)
 https://stream.ottlive.co.in/utvtamil/index.m3u8
-#EXTINF:-1 tvg-id="Unique.Tv.in" tvg-name="Unique TV (576p)" tvg-logo="" group-title="亚洲/印度" tvg-id-orig="UniqueTV.in@SD",Unique TV (576p)
-http://163.61.226.31:9981/stream/channelid/1687023184?profile=pass
 #EXTINF:-1 tvg-id="V6.News.in" tvg-name="V6 News (576p)" tvg-logo="" group-title="亚洲/印度" tvg-id-orig="V6News.in@SD",V6 News (576p)
 https://d1rc86nwwc9fag.cloudfront.net/140622/v6newsdev/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="VCV.in@SD" tvg-name="VCV (720p) [Not 24/7]" tvg-logo="" group-title="亚洲/印度",VCV (720p) [Not 24/7]
