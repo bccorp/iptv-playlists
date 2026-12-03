@@ -1,11 +1,11 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
 # 北美电视直播 — us.m3u
-# 生成时间: 2026-12-02 06:25:34
+# 生成时间: 2026-12-03 10:53:25
 # 信源: iptv-org/iptv, vbskycn/iptv, hujingguang/ChinaIPTV, zhi35/iptv, CCSH/IPTV, akiralereal/iptv
 # 目录: group-title 采用两级路径，国内=省/市，国外=洲/国（以 / 分隔，播放器可显示为树状分组）
 # 线路: 同一频道首个为首选，其后为备份；仅保留已验证白名单链接，按画质排序
 # EPG: https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz
-# 统计: 418 个频道 / 479 条有效线路
+# 统计: 417 个频道 / 478 条有效线路
 
 
 # ==================== 北美洲/其他 ====================
@@ -141,8 +141,6 @@ http://45.228.234.9:8000/play/a06i/index.m3u8
 # 备份2 | 时延 9999ms | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="ClaroSports.mx@SD" tvg-name="Claro Sports (1080p)" tvg-logo="" group-title="北美洲/墨西哥",Claro Sports (1080p)
 http://168.196.127.137:6001/play/a08r/index.m3u8
-#EXTINF:-1 tvg-id="ConcertChannel.us@SD" tvg-name="Concert Channel (720p)" tvg-logo="" group-title="北美洲/墨西哥",Concert Channel (720p)
-http://45.167.1.138:8000/play/a04i
 #EXTINF:-1 tvg-id="DePeliculaLatinAmerica.mx@SD" tvg-name="De Pelicula Latin America (1080p)" tvg-logo="" group-title="北美洲/墨西哥",De Pelicula Latin America (1080p)
 http://15.204.196.147:22880/RECEPCION-DPELICULA-LATAM-FHD/video.m3u8
 # 备份1 | 时延 9999ms | 画质 1080p/FHD | 来源 iptv-org
@@ -487,6 +485,8 @@ https://rpn.bozztv.com/gusa/gusa-classiccinema/index.m3u8
 http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
 #EXTINF:-1 tvg-id="ComercioTV.us@SD" tvg-name="Comercio TV (1080p)" tvg-logo="" group-title="北美洲/美国",Comercio TV (1080p)
 http://45.70.201.81:8000/play/a014/index.m3u8
+#EXTINF:-1 tvg-id="ConcertChannel.us@SD" tvg-name="Concert Channel (720p)" tvg-logo="" group-title="北美洲/美国",Concert Channel (720p)
+http://45.167.1.138:8000/play/a04i
 #EXTINF:-1 tvg-id="Cooking.Channel.HD.us2" tvg-name="Cooking Channel (720p)" tvg-logo="" group-title="北美洲/美国" tvg-id-orig="CookingChannel.us@SD",Cooking Channel (720p)
 http://23.237.104.106:8080/USA_COOKING/index.m3u8
 #EXTINF:-1 tvg-id="Cowboy Movie Channel (1080p)" tvg-name="Cowboy Movie Channel (1080p)" tvg-logo="" group-title="北美洲/美国",Cowboy Movie Channel (1080p)
@@ -535,8 +535,6 @@ http://168.196.127.137:6001/play/a097/index.m3u8
 http://190.14.10.19:16000/play/a06z/index.m3u8
 #EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@North" tvg-name="Disney Jr. Latin America (1080p)" tvg-logo="" group-title="北美洲/美国",Disney Jr. Latin America (1080p)
 http://190.14.10.19:16000/play/a02d/index.m3u8
-#EXTINF:-1 tvg-id="Disney.XD.HD.us2" tvg-name="Disney XD (720p)" tvg-logo="" group-title="北美洲/美国" tvg-id-orig="DisneyXD.us@East",Disney XD (720p)
-http://89.187.179.148:826/1368/gXwiagaXda/1672
 #EXTINF:-1 tvg-id="Docu Vision (1080p)" tvg-name="Docu Vision (1080p)" tvg-logo="" group-title="北美洲/美国",Docu Vision (1080p)
 https://streams2.sofast.tv/sofastplayout/7e8d2a51-985d-4e76-bf7e-91edf0aa6e5f_0_HLS/master.m3u8
 #EXTINF:-1 tvg-id="DreamWorksChannelLatinAmerica.us@SD" tvg-name="DreamWorks Channel Latin America (1080p)" tvg-logo="" group-title="北美洲/美国",DreamWorks Channel Latin America (1080p)
