@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_KR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SG1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TH1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ID1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PH1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_VN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz"
 # 亚洲电视直播 — asia.m3u
-# 生成时间: 2026-12-03 10:53:25
+# 生成时间: 2026-12-04 17:36:36
 # 信源: iptv-org/iptv, vbskycn/iptv, hujingguang/ChinaIPTV, zhi35/iptv, CCSH/IPTV, akiralereal/iptv
 # 目录: group-title 采用两级路径，国内=省/市，国外=洲/国（以 / 分隔，播放器可显示为树状分组）
 # 线路: 同一频道首个为首选，其后为备份；仅保留已验证白名单链接，按画质排序
@@ -446,11 +446,6 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
 # 备份1 | 时延 9999ms | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="MİNİKA.GO.tr" tvg-name="Minika Go (576p)" tvg-logo="" group-title="亚洲/土耳其" tvg-id-orig="MinikaGo.tr@SD",Minika Go (576p)
 http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
-#EXTINF:-1 tvg-id="NTV.bd@SD" tvg-name="NTV (720p)" tvg-logo="" group-title="亚洲/土耳其",NTV (720p)
-https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8
-# 备份1 | 时延 9999ms | 画质 HD | 来源 iptv-org
-#EXTINF:-1 tvg-id="NTV.mn@SD" tvg-name="NTV (720p)" tvg-logo="" group-title="亚洲/土耳其",NTV (720p)
-https://cdn4.skygo.mn/live/disk1/NTVHD/HLSv3-FTA/NTVHD.m3u8
 #EXTINF:-1 tvg-id="OlayTurkTV.tr@SD" tvg-name="Olay Türk TV Kayseri (720p) [Geo-blocked]" tvg-logo="" group-title="亚洲/土耳其",Olay Türk TV Kayseri (720p) [Geo-blocked]
 https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
 #EXTINF:-1 tvg-id="POWER.TV.HD.tr" tvg-name="Power TV (720p)" tvg-logo="" group-title="亚洲/土耳其" tvg-id-orig="PowerTV.tr@SD",Power TV (720p)
@@ -615,11 +610,6 @@ https://live-us1.thaimomo.com/live-as/ch3hd-3/playlist.m3u8
 https://cdn-live.dltv.ac.th/dltv14.m3u8
 #EXTINF:-1 tvg-id="DLTV.6.th" tvg-name="DLTV 6 (1080p)" tvg-logo="" group-title="亚洲/泰国" tvg-id-orig="DLTV6.th@SD",DLTV 6 (1080p)
 https://cdn-live.dltv.ac.th/dltv06.m3u8
-#EXTINF:-1 tvg-id="ETV.mn@SD" tvg-name="ETV (1080p)" tvg-logo="" group-title="亚洲/泰国",ETV (1080p)
-https://cdn4.skygo.mn/live/disk1/ETV/DASH-FTA/ETV.mpd
-# 备份1 | 时延 9999ms | 画质 HD | 来源 iptv-org
-#EXTINF:-1 tvg-id="ETV.mn@SD" tvg-name="ETV (720p)" tvg-logo="" group-title="亚洲/泰国",ETV (720p)
-https://cdn4.skygo.mn/live/disk1/ETV/HLSv3-FTA/ETV.m3u8
 #EXTINF:-1 tvg-id="LanthungTV.th@SD" tvg-name="Lanthung TV (576p)" tvg-logo="" group-title="亚洲/泰国",Lanthung TV (576p)
 https://live-us1.thaimomo.com/live-as/chlantung-2/playlist.m3u8
 #EXTINF:-1 tvg-id="RChannel.th@SD" tvg-name="R Channel" tvg-logo="" group-title="亚洲/泰国",R Channel
@@ -707,6 +697,11 @@ https://cdn4.skygo.mn/live/disk1/Dreambox/DASH-FTA/Dreambox.mpd
 # 备份1 | 时延 9999ms | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="DreamTV.mn@SD" tvg-name="Dream TV (720p)" tvg-logo="" group-title="亚洲/蒙古",Dream TV (720p)
 https://cdn4.skygo.mn/live/disk1/Dreambox/HLSv3-FTA/Dreambox.m3u8
+#EXTINF:-1 tvg-id="ETV.mn@SD" tvg-name="ETV (1080p)" tvg-logo="" group-title="亚洲/蒙古",ETV (1080p)
+https://cdn4.skygo.mn/live/disk1/ETV/DASH-FTA/ETV.mpd
+# 备份1 | 时延 9999ms | 画质 HD | 来源 iptv-org
+#EXTINF:-1 tvg-id="ETV.mn@SD" tvg-name="ETV (720p)" tvg-logo="" group-title="亚洲/蒙古",ETV (720p)
+https://cdn4.skygo.mn/live/disk1/ETV/HLSv3-FTA/ETV.m3u8
 #EXTINF:-1 tvg-id="EagleNews.mn@SD" tvg-name="Eagle News HD (1080p)" tvg-logo="" group-title="亚洲/蒙古",Eagle News HD (1080p)
 https://cdn4.skygo.mn/live/disk1/Eagle/DASH-FTA/Eagle.mpd
 # 备份1 | 时延 9999ms | 画质 HD | 来源 iptv-org
@@ -774,6 +769,11 @@ https://cdn4.skygo.mn/live/disk1/Moviebox/DASH-FTA/Moviebox.mpd
 # 备份1 | 时延 9999ms | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="MovieBox.mn@SD" tvg-name="MovieBox (720p)" tvg-logo="" group-title="亚洲/蒙古",MovieBox (720p)
 https://cdn4.skygo.mn/live/disk1/Moviebox/HLSv3-FTA/Moviebox.m3u8
+#EXTINF:-1 tvg-id="NTV.bd@SD" tvg-name="NTV (720p)" tvg-logo="" group-title="亚洲/蒙古",NTV (720p)
+https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8
+# 备份1 | 时延 9999ms | 画质 HD | 来源 iptv-org
+#EXTINF:-1 tvg-id="NTV.mn@SD" tvg-name="NTV (720p)" tvg-logo="" group-title="亚洲/蒙古",NTV (720p)
+https://cdn4.skygo.mn/live/disk1/NTVHD/HLSv3-FTA/NTVHD.m3u8
 #EXTINF:-1 tvg-id="NeiMonggolTV.cn@SD" tvg-name="Nei Monggol TV (960p)" tvg-logo="" group-title="亚洲/蒙古",Nei Monggol TV (960p)
 https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8
 #EXTINF:-1 tvg-id="ONTV.mn@SD" tvg-name="ONTV (1080p)" tvg-logo="" group-title="亚洲/蒙古",ONTV (1080p)
