@@ -1,11 +1,11 @@
 #EXTM3U x-tvg-url="https://gitee.com/taksssss/tv/raw/main/epg/112114.xml.gz,https://gitee.com/taksssss/tv/raw/main/epg/epgpw_cn.xml.gz,https://gitee.com/taksssss/tv/raw/main/epg/epgpw_hk.xml.gz,https://gitee.com/taksssss/tv/raw/main/epg/epgpw_tw.xml.gz,https://cdn.jsdelivr.net/gh/CCSH/IPTV@main/e.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz"
 # 中国电视直播 — cn.m3u
-# 生成时间: 2026-12-05 17:38:40
+# 生成时间: 2026-12-07 22:21:46
 # 信源: iptv-org/iptv, vbskycn/iptv, hujingguang/ChinaIPTV, zhi35/iptv, CCSH/IPTV, akiralereal/iptv
 # 目录: group-title 采用两级路径，国内=省/市，国外=洲/国（以 / 分隔，播放器可显示为树状分组）
 # 线路: 同一频道首个为首选，其后为备份；仅保留已验证白名单链接，按画质排序
 # EPG: https://gitee.com/taksssss/tv/raw/main/epg/112114.xml.gz,https://gitee.com/taksssss/tv/raw/main/epg/epgpw_cn.xml.gz,https://gitee.com/taksssss/tv/raw/main/epg/epgpw_hk.xml.gz,https://gitee.com/taksssss/tv/raw/main/epg/epgpw_tw.xml.gz,https://cdn.jsdelivr.net/gh/CCSH/IPTV@main/e.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz
-# 统计: 236 个频道 / 374 条有效线路
+# 统计: 239 个频道 / 377 条有效线路
 
 
 # ==================== 中国/上海市/省级频道 ====================
@@ -220,8 +220,8 @@ http://183.237.95.108:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=0&authid=
 http://39.164.143.66:13994/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/延边卫视.png" group-title="中国/中央/卫视",延边卫视
 https://srs.iyb983.cn:443/video/CYS/index.m3u8
-# 备份1 | 时延 9999ms | 画质 SD | 来源 CCSH
-#EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/延边卫视.png" group-title="中国/中央/卫视",延边卫视
+# 备份1 | 时延 9999ms | 画质 SD | 来源 vbskycn
+#EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/延边卫视.png" group-title="中国/中央/卫视",延边卫视
 https://srs.iyb983.cn/video/CYS/index.m3u8
 #EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/海峡卫视.png" group-title="中国/中央/卫视",海峡卫视
 http://183.250.156.180:9999/newlive/live/hls/27/live.m3u8
@@ -315,11 +315,11 @@ http://39.165.39.49:85/tsfile/live/1090_1.m3u8?key=txiptv&playlive=0&authid=0
 http://183.11.239.36:808/hls/122/index.m3u8
 #EXTINF:-1 tvg-id="545954" tvg-name="CETV2" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV2.png" group-title="中国/中央/央视" tvg-id-orig="CETV2",CETV2
 http://183.11.239.36:808/hls/78/index.m3u8
+# 备份1 | 时延 9999ms | 画质 SD | 来源 CCSH
+#EXTINF:-1 tvg-id="545954" tvg-name="CETV2" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV2.png" group-title="中国/中央/央视" tvg-id-orig="CETV2",CETV2
+http://61.138.99.166:10080/hls/18/index.m3u8
 #EXTINF:-1 tvg-id="545956" tvg-name="CETV4" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV4.png" group-title="中国/中央/央视" tvg-id-orig="CETV4",CETV4
 http://183.11.239.36:808/hls/79/index.m3u8
-# 备份1 | 时延 9999ms | 画质 SD | 来源 CCSH
-#EXTINF:-1 tvg-id="545956" tvg-name="CETV4" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV4.png" group-title="中国/中央/央视" tvg-id-orig="CETV4",CETV4
-http://39.77.158.179:4002/rtp/239.253.254.116:8000
 #EXTINF:-1 tvg-id="583701" tvg-name="世界地理" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/世界地理.png" group-title="中国/中央/央视" tvg-id-orig="世界地理",世界地理
 http://173.208.212.130:8181/720p/sjdl.m3u8
 # 备份1 | 时延 9999ms | 画质 SD | 来源 CCSH
@@ -360,6 +360,9 @@ http://173.208.212.130:8181/720p/hjjc.m3u8
 http://111.61.236.247:9081/hls/67/index.m3u8
 #EXTINF:-1 tvg-id="izbds" tvg-name="支持作者" tvg-logo="" group-title="中国/中央/央视",支持作者
 https://vd2.bdstatic.com/mda-sctj0f6r4u1bpebc/1080p/cae_h264/1774706523506678171/mda-sctj0f6r4u1bpebc.mp4
+#EXTINF:-1 tvg-id="电视指南" tvg-name="电视指南" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/电视指南.png" group-title="中国/中央/央视",电视指南
+http://173.208.212.130:8181/720p/dszn.m3u8
+# 备份1 | 时延 9999ms | 画质 SD | 来源 CCSH
 #EXTINF:-1 tvg-id="电视指南" tvg-name="电视指南" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/电视指南.png" group-title="中国/中央/央视",电视指南
 http://183.11.239.36:808/hls/13/index.m3u8
 #EXTINF:-1 tvg-id="583699" tvg-name="第一剧场" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/第一剧场.png" group-title="中国/中央/央视" tvg-id-orig="第一剧场",第一剧场
@@ -428,8 +431,8 @@ http://139.211.217.79:9004/hls/75/index.m3u8
 https://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8
 #EXTINF:-1 tvg-id="之江纪录" tvg-name="之江纪录" tvg-logo="" group-title="中国/中央/央视与卫视",之江纪录
 https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
-# 备份1 | 时延 9999ms | 画质 HD | 来源 CCSH
-#EXTINF:-1 tvg-id="之江纪录" tvg-name="之江纪录" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/之江纪录.png" group-title="中国/中央/央视与卫视",之江纪录
+# 备份1 | 时延 9999ms | 画质 HD | 来源 vbskycn
+#EXTINF:-1 tvg-id="之江纪录" tvg-name="之江纪录" tvg-logo="https://www.xn--rgv465a.top/tvlogo/之江纪录.png" group-title="中国/中央/央视与卫视",之江纪录
 https://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8
 #EXTINF:-1 tvg-id="583714" tvg-name="凤凰中文" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/凤凰中文.png" group-title="中国/中央/央视与卫视" tvg-id-orig="凤凰中文 (720p)",凤凰中文
 http://31.43.191.125:8080/restream/restream/34629
@@ -507,10 +510,6 @@ http://61.162.52.6:8088/newlive/live/hls/60/live.m3u8
 #EXTINF:-1 tvg-id="淘电影" tvg-name="淘电影" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/淘电影.png" group-title="中国/中央/电影",淘电影
 http://114.254.36.150:8888/rtp/239.3.1.250:8001
 
-# ==================== 中国/中央/电影频道 ====================
-#EXTINF:-1 tvg-id="CHC电影" tvg-name="CHC电影" tvg-logo="https://livecdn.zbds.org/logo/CHC电影.png" group-title="中国/中央/电影频道",CHC电影
-http://183.237.95.108:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=0&authid=0
-
 # ==================== 中国/中央/纪录片 ====================
 #EXTINF:-1 tvg-id="457280" tvg-name="美食星球" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/美食星球.png" group-title="中国/中央/纪录片" tvg-id-orig="美食星球",美食星球
 http://167.88.62.43:64017/0.ts
@@ -522,6 +521,10 @@ http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd
 http://222.179.155.21:1935/ch1.m3u8?zzhongqd
 #EXTINF:-1 tvg-id="玛纳斯" tvg-name="玛纳斯" tvg-logo="https://tb.zbds.top/logo/玛纳斯.png" group-title="中国/中央/纪录频道",玛纳斯
 http://218.84.127.245:1026/hls/main1/playlist.m3u8?zxinjd
+
+# ==================== 中国/中央/音乐频道 ====================
+#EXTINF:-1 tvg-id="AMC音乐" tvg-name="AMC音乐" tvg-logo="https://tb.zbds.top/logo/AMC音乐.png" group-title="中国/中央/音乐频道",AMC音乐
+https://AMChls.wns.live/hls/stream.m3u8
 
 # ==================== 中国/云南省/省级频道 ====================
 #EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/云南卫视.png" group-title="中国/云南省/省级频道",云南卫视
@@ -542,6 +545,8 @@ http://222.71.55.147:85/tsfile/live/0109_1.m3u8?key=txiptv&playlive=0&authid=0
 # 备份2 | 时延 9999ms | 画质 SD | 来源 CCSH
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙古卫视.png" group-title="中国/内蒙古自治区/省级频道",内蒙古卫视
 http://183.11.239.36:808/hls/60/index.m3u8
+#EXTINF:-1 tvg-id="内蒙少儿" tvg-name="内蒙少儿" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙少儿.png" group-title="中国/内蒙古自治区/省级频道",内蒙少儿
+http://61.138.99.166:10080/hls/36/index.m3u8
 
 # ==================== 中国/北京市/省级频道 ====================
 #EXTINF:-1 tvg-id="539647" tvg-name="北京新闻" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京新闻.png" group-title="中国/北京市/省级频道" tvg-id-orig="北京新闻",北京新闻
@@ -579,6 +584,8 @@ https://srs.iyb983.cn/video/ybtv1/index.m3u8
 https://livepgc.chinamcache.com/pgc/d849e3b837e34409b46124c267a8a1cf.m3u8?auth_key=1719565624-0-0-c80453df5f2edc88776ce766e497b52b
 
 # ==================== 中国/四川省/省级频道 ====================
+#EXTINF:-1 tvg-id="四川科教" tvg-name="四川科教" tvg-logo="https://gitee.com/suxuang/epglogo/raw/master/sichuan/Sichuan7.png" group-title="中国/四川省/省级频道",四川科教
+http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8
 #EXTINF:-1 tvg-id="大竹新闻综合" tvg-name="大竹新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/大竹新闻综合.png" group-title="中国/四川省/省级频道",大竹新闻综合
 https://lmt.dazhutv.cn/live1/live1.m3u8
 #EXTINF:-1 tvg-id="渠县新闻综合" tvg-name="渠县新闻综合" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/渠县新闻综合.png" group-title="中国/四川省/省级频道",渠县新闻综合
@@ -878,6 +885,8 @@ http://218.77.84.102:85/tsfile/live/147/2003_1.m3u8?key=txiptv
 # 备份1 | 时延 9999ms | 画质 SD | 来源 CCSH
 #EXTINF:-1 tvg-id="湖南都市" tvg-name="湖南都市" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖南都市.png" group-title="中国/湖南省/省级频道",湖南都市
 http://110.53.235.13:19901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="湖南金鹰纪实" tvg-name="湖南金鹰纪实" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖南金鹰纪实.png" group-title="中国/湖南省/省级频道",湖南金鹰纪实
+http://114.254.36.150:8888/rtp/239.3.1.58:8156
 #EXTINF:-1 tvg-id="金鹰纪实" tvg-name="金鹰纪实" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/金鹰纪实.png" group-title="中国/湖南省/省级频道",金鹰纪实
 http://218.77.84.102:85/tsfile/live/152/2008_1.m3u8?key=txiptv
 # 备份1 | 时延 9999ms | 画质 SD | 来源 CCSH
@@ -918,9 +927,6 @@ http://222.71.55.147:85/tsfile/live/0111_1.m3u8?key=txiptv&playlive=0&authid=0
 # 备份1 | 时延 9999ms | 画质 SD | 来源 CCSH
 #EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/西藏卫视.png" group-title="中国/西藏自治区/省级频道",西藏卫视
 http://222.71.55.147:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=0&authid=0
-# 备份2 | 时延 9999ms | 画质 SD | 来源 vbskycn
-#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/西藏卫视.png" group-title="中国/西藏自治区/省级频道",西藏卫视
-http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
 
 # ==================== 中国/贵州省/省级频道 ====================
 #EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/贵州卫视.png" group-title="中国/贵州省/省级频道",贵州卫视
