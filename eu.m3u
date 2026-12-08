@@ -1,11 +1,11 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BE2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AT1.xml.gz"
 # 欧洲电视直播 — eu.m3u
-# 生成时间: 2026-12-07 22:21:46
+# 生成时间: 2026-12-08 21:03:40
 # 信源: iptv-org/iptv, vbskycn/iptv, hujingguang/ChinaIPTV, zhi35/iptv, CCSH/IPTV, akiralereal/iptv
 # 目录: group-title 采用两级路径，国内=省/市，国外=洲/国（以 / 分隔，播放器可显示为树状分组）
 # 线路: 同一频道首个为首选，其后为备份；仅保留已验证白名单链接，按画质排序
 # EPG: https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BE2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AT1.xml.gz
-# 统计: 636 个频道 / 728 条有效线路
+# 统计: 630 个频道 / 719 条有效线路
 
 
 # ==================== 欧洲/丹麦 ====================
@@ -61,14 +61,6 @@ http://89.104.114.24:8080/art/index.m3u8
 # 备份1 | 时延 9999ms | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="ART.ru@SD" tvg-name="ART (576p)" tvg-logo="" group-title="欧洲/俄罗斯",ART (576p)
 http://185.23.80.23:8080/ART/index.m3u8
-#EXTINF:-1 tvg-id="Animal.Planet.cz" tvg-name="Animal Planet" tvg-logo="" group-title="欧洲/俄罗斯" tvg-id-orig="AnimalPlanet.cz@SD",Animal Planet
-http://88.212.15.50/live/test_animal_planet_hd_hevc/playlist.m3u8
-# 备份1 | 时延 9999ms | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Animal.Planet.HD.pl" tvg-name="Animal Planet" tvg-logo="" group-title="欧洲/俄罗斯" tvg-id-orig="AnimalPlanet.bg@SD",Animal Planet
-http://213.91.179.28:8000/play/a05r
-# 备份2 | 时延 9999ms | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Animal.Planet.HD.pl" tvg-name="Animal Planet" tvg-logo="" group-title="欧洲/俄罗斯" tvg-id-orig="AnimalPlanet.hu@SD",Animal Planet
-http://88.212.7.14/live/animal_hun/index.m3u8
 #EXTINF:-1 tvg-id="BRIDGE.ru@SD" tvg-name="BRIDGE (576p)" tvg-logo="" group-title="欧洲/俄罗斯",BRIDGE (576p)
 http://178.134.1.158:8081/BRIDGE/index.m3u8
 # 备份1 | 时延 9999ms | 画质 SD | 来源 iptv-org
@@ -123,14 +115,6 @@ https://stream8.cinerama.uz/1060/tracks-v1a1/mono.m3u8
 # 备份1 | 时延 9999ms | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="IndiyskoyeKino.ru@SD" tvg-name="Indiyskoye Kino (576p)" tvg-logo="" group-title="欧洲/俄罗斯",Indiyskoye Kino (576p)
 http://188.113.190.12/329/index.m3u8
-#EXTINF:-1 tvg-id="Investigation.Discovery.dk" tvg-name="Investigation Discovery" tvg-logo="" group-title="欧洲/俄罗斯" tvg-id-orig="InvestigationDiscovery.cz@SD",Investigation Discovery
-http://88.212.15.50/live/test_id_hevc_atktv/playlist.m3u8
-# 备份1 | 时延 9999ms | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Investigation.Discovery.dk" tvg-name="Investigation Discovery" tvg-logo="" group-title="欧洲/俄罗斯" tvg-id-orig="InvestigationDiscovery.fr@SD",Investigation Discovery
-http://192.99.186.30/stream/81/index.m3u8
-# 备份2 | 时延 9999ms | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Investigation.Discovery.dk" tvg-name="Investigation Discovery" tvg-logo="" group-title="欧洲/俄罗斯" tvg-id-orig="InvestigationDiscovery.hu@SD",Investigation Discovery
-http://88.212.7.14/live/id_hun/index.m3u8
 #EXTINF:-1 tvg-id="Kino.TV.HD.pl" tvg-name="Kino TV HD (1080p)" tvg-logo="" group-title="欧洲/俄罗斯" tvg-id-orig="KinoTV.ru@HD",Kino TV HD (1080p)
 http://176.118.197.101/KinoTvHD/playlist.m3u8
 #EXTINF:-1 tvg-id="Kinomix.ru@SD" tvg-name="Kinomix (576p)" tvg-logo="" group-title="欧洲/俄罗斯",Kinomix (576p)
@@ -304,14 +288,6 @@ http://217.114.191.150/Subbota/index.m3u8
 http://109.94.1.3:8080/132/index.m3u8
 #EXTINF:-1 tvg-id="ČT24.cz" tvg-name="T24 (576p)" tvg-logo="" group-title="欧洲/俄罗斯" tvg-id-orig="T24.ru@SD",T24 (576p)
 http://178.134.1.158:8081/t24/index.m3u8
-#EXTINF:-1 tvg-id="TLC.de" tvg-name="TLC (576p)" tvg-logo="" group-title="欧洲/俄罗斯" tvg-id-orig="TLC.de@SD",TLC (576p)
-https://s6.hopslan.com/tlcX/index.m3u8
-# 备份1 | 时延 9999ms | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="TLC.cz" tvg-name="TLC" tvg-logo="" group-title="欧洲/俄罗斯" tvg-id-orig="TLC.cz@SD",TLC
-http://88.212.15.50/live/test_tlc_1200_atk/playlist.m3u8
-# 备份2 | 时延 9999ms | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="TLC.HD..gr" tvg-name="TLC" tvg-logo="" group-title="欧洲/俄罗斯" tvg-id-orig="TLC.hu@SD",TLC
-http://88.212.7.14/live/tlc_hungary/index.m3u8
 #EXTINF:-1 tvg-id="TVBRICSRussian.ru@SD" tvg-name="TV BRICS Russian (1080p)" tvg-logo="" group-title="欧洲/俄罗斯",TV BRICS Russian (1080p)
 http://185.23.80.23:8080/TVBRICS/index.m3u8
 #EXTINF:-1 tvg-id="TVCentr.ru@SD" tvg-name="TV Centr (576p)" tvg-logo="" group-title="欧洲/俄罗斯",TV Centr (576p)
@@ -327,14 +303,6 @@ http://88.212.15.50/live/test_telecafe_tv/playlist.m3u8
 https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8
 #EXTINF:-1 tvg-id="Tonus.ru@SD" tvg-name="Tonus (576p)" tvg-logo="" group-title="欧洲/俄罗斯",Tonus (576p)
 http://194.143.148.28:8080/Mir24/index.m3u8
-#EXTINF:-1 tvg-id="Travel.Channel.cz" tvg-name="Travel Channel" tvg-logo="" group-title="欧洲/俄罗斯" tvg-id-orig="TravelChannel.cz@SD",Travel Channel
-http://88.212.15.50/live/test_travel_channel_hd_hevc/playlist.m3u8
-# 备份1 | 时延 9999ms | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Travel.Channel.HD.pl" tvg-name="Travel Channel" tvg-logo="" group-title="欧洲/俄罗斯" tvg-id-orig="TravelChannel.hu@SD",Travel Channel
-http://88.212.7.14/live/travel_hun/index.m3u8
-# 备份2 | 时延 9999ms | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Travel.Channel.HD.pl" tvg-name="Travel Channel (576i)" tvg-logo="" group-title="欧洲/俄罗斯" tvg-id-orig="TravelChannel.pl@SD",Travel Channel (576i)
-http://92.114.85.87:8011/play/a00d/index.m3u8
 #EXTINF:-1 tvg-id="U.ru@SD" tvg-name="U (576p)" tvg-logo="" group-title="欧洲/俄罗斯",U (576p)
 http://178.134.1.158:8081/U/index.m3u8
 #EXTINF:-1 tvg-id="UnknownRussia.ru@HD" tvg-name="Unknown Russia HD (1080p)" tvg-logo="" group-title="欧洲/俄罗斯",Unknown Russia HD (1080p)
@@ -712,9 +680,6 @@ http://92.114.85.87:8014/play/a00h/index.m3u8
 http://92.114.85.87:8014/play/a004/index.m3u8
 #EXTINF:-1 tvg-id="CiraTV.de@SD" tvg-name="Cira TV (1080p)" tvg-logo="" group-title="欧洲/德国",Cira TV (1080p)
 https://hlspackager.akamaized.net/live/DB/CIRA_TV/HLS/CIRA_TV.m3u8
-#EXTINF:-1 tvg-id="DMAX.de" tvg-name="DMAX HD (576p)" tvg-logo="" group-title="欧洲/德国" tvg-id-orig="DMAX.de@HD",DMAX HD (576p)
-https://s6.hopslan.com/dmaxX/index.m3u8
-# 备份1 | 时延 9999ms | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="DMAX.it" tvg-name="DMAX HD (720p)" tvg-logo="" group-title="欧洲/德国" tvg-id-orig="DMAX.it@HD",DMAX HD (720p)
 http://102.129.186.182:81/dmax/index.m3u8
 #EXTINF:-1 tvg-id="DW.-.DE.pl" tvg-name="DW English (720p)" tvg-logo="" group-title="欧洲/德国" tvg-id-orig="DW.de@English",DW English (720p)
@@ -730,8 +695,6 @@ https://h056.video-stream-hosting.de/easycast11-live/_definst_/mp4:livestreamhd2
 http://90.183.52.46:4000/play/a046/index.m3u8
 #EXTINF:-1 tvg-id="NITRO.de" tvg-name="Nitro" tvg-logo="" group-title="欧洲/德国" tvg-id-orig="Nitro.de@SD",Nitro
 https://dash4.antik.sk/live/test_rtl_nitro_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="ProSieben.MAXX.de" tvg-name="ProSieben Maxx (576p)" tvg-logo="" group-title="欧洲/德国" tvg-id-orig="ProSiebenMaxx.de@SD",ProSieben Maxx (576p)
-https://s6.hopslan.com/pro7maxxX/index.m3u8
 #EXTINF:-1 tvg-id="RFH.de@SD" tvg-name="RFH (1080p)" tvg-logo="" group-title="欧洲/德国",RFH (1080p)
 https://h056.video-stream-hosting.de/medienasa-live/_definst_/mp4:RFH_high/index.m3u8
 #EXTINF:-1 tvg-id="RTL.de" tvg-name="RTL" tvg-logo="" group-title="欧洲/德国" tvg-id-orig="RTL.de@SD",RTL
@@ -741,14 +704,8 @@ https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8
 http://88.212.7.14/live/test_rtl_klub_hungary_1200_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="RTLSuper.de@SD" tvg-name="RTL Super" tvg-logo="" group-title="欧洲/德国",RTL Super
 https://dash4.antik.sk/live/test_super_rtl_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="RTLSuper.de@HD" tvg-name="RTL Super HD (576p)" tvg-logo="" group-title="欧洲/德国",RTL Super HD (576p)
-https://s6.hopslan.com/superX/index.m3u8
 #EXTINF:-1 tvg-id="RTLZWEI.de" tvg-name="RTL Zwei" tvg-logo="" group-title="欧洲/德国" tvg-id-orig="RTLZwei.de@SD",RTL Zwei
 https://dash4.antik.sk/live/test_rtl_zwei_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="RTLZWEI.de" tvg-name="RTL Zwei HD (576p)" tvg-logo="" group-title="欧洲/德国" tvg-id-orig="RTLZwei.de@HD",RTL Zwei HD (576p)
-https://s6.hopslan.com/rtl2q/index.m3u8
-#EXTINF:-1 tvg-id="RTLup.de" tvg-name="RTLup (576p)" tvg-logo="" group-title="欧洲/德国" tvg-id-orig="RTLup.de@SD",RTLup (576p)
-https://s6.hopslan.com/rtltupz/index.m3u8
 #EXTINF:-1 tvg-id="RiC.de" tvg-name="RiC (1080p)" tvg-logo="" group-title="欧洲/德国" tvg-id-orig="RiC.de@SD",RiC (1080p)
 https://rictv.iptv-playoutcenter.de/rictv/rictv-web/playlist.m3u8
 #EXTINF:-1 tvg-id="RiCtoday.de@HD" tvg-name="RiC.today" tvg-logo="" group-title="欧洲/德国",RiC.today
@@ -757,25 +714,18 @@ http://88.212.7.14/live/test_ric_international_avc_25p/playlist.m3u8
 https://dash4.antik.sk/live/test_swr_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="Seenluft24.de@SD" tvg-name="Seenluft24 (1080p)" tvg-logo="" group-title="欧洲/德国",Seenluft24 (1080p)
 https://h056.video-stream-hosting.de/easycast7-live/_definst_/mp4:livestreamhd20/playlist.m3u8?ref=
-#EXTINF:-1 tvg-id="Tele.5.de" tvg-name="TELE 5 (576p)" tvg-logo="" group-title="欧洲/德国" tvg-id-orig="TELE5.de@SD",TELE 5 (576p)
-https://s6.hopslan.com/tele5X/index.m3u8
-# 备份1 | 时延 9999ms | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Tele.5.HD.pl" tvg-name="Tele5 (576i)" tvg-logo="" group-title="欧洲/德国" tvg-id-orig="Tele5.pl@SD",Tele5 (576i)
 http://92.114.85.87:8012/play/a005/index.m3u8
 #EXTINF:-1 tvg-id="TVRUS.de@SD" tvg-name="TVRUS" tvg-logo="" group-title="欧洲/德国",TVRUS
 http://213.91.179.28:8000/play/a082
 #EXTINF:-1 tvg-id="VOX.de" tvg-name="VOX" tvg-logo="" group-title="欧洲/德国" tvg-id-orig="VOX.de@SD",VOX
 https://dash4.antik.sk/live/test_vox_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="VOXup.de" tvg-name="Voxup (576p)" tvg-logo="" group-title="欧洲/德国" tvg-id-orig="Voxup.de@SD",Voxup (576p)
-https://s6.hopslan.com/voxupz/index.m3u8
 #EXTINF:-1 tvg-id="WELT.de" tvg-name="WELT" tvg-logo="" group-title="欧洲/德国" tvg-id-orig="WELT.de@SD",WELT
 https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="Wicked Tuna Germany (1080p)" tvg-name="Wicked Tuna Germany (1080p)" tvg-logo="" group-title="欧洲/德国",Wicked Tuna Germany (1080p)
 https://amg00353-amg00353c28-rakuten-us-4895.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ZDF.de" tvg-name="ZDF" tvg-logo="" group-title="欧洲/德国" tvg-id-orig="ZDF.de@SD",ZDF
 https://dash4.antik.sk/live/test_zdf_avc_25p/playlist.m3u8
-#EXTINF:-1 tvg-id="kabel.eins.Doku.de" tvg-name="kabel eins Doku (720p)" tvg-logo="" group-title="欧洲/德国" tvg-id-orig="kabeleinsDoku.de@SD",kabel eins Doku (720p)
-https://s6.hopslan.com/dokuX/index.m3u8
 #EXTINF:-1 tvg-id="teltOwkanal.de@SD" tvg-name="teltOwkanal (1080p)" tvg-logo="" group-title="欧洲/德国",teltOwkanal (1080p)
 https://h056.video-stream-hosting.de/easycast8-live/_definst_/mp4:livestreamhd8/playlist.m3u8
 
@@ -796,11 +746,11 @@ http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="Discovery.Channel.HD.pl" tvg-name="Discovery Channel" tvg-logo="" group-title="欧洲/意大利" tvg-id-orig="DiscoveryChannel.bg@SD",Discovery Channel
 http://213.91.179.28:8000/play/a044
 # 备份2 | 时延 9999ms | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Discovery.Channel.fr" tvg-name="Discovery Channel" tvg-logo="" group-title="欧洲/意大利" tvg-id-orig="DiscoveryChannel.fr@SD",Discovery Channel
-http://192.99.186.30/stream/68/index.m3u8
-# 备份3 | 时延 9999ms | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Discovery.Channel.HD.pl" tvg-name="Discovery Channel" tvg-logo="" group-title="欧洲/意大利" tvg-id-orig="DiscoveryChannel.hu@SD",Discovery Channel
 http://88.212.7.14/live/discovery_hungary/index.m3u8
+# 备份3 | 时延 9999ms | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Discovery.Channel.fr" tvg-name="Discovery Channel" tvg-logo="" group-title="欧洲/意大利" tvg-id-orig="DiscoveryChannel.fr@SD",Discovery Channel
+http://192.99.186.30/stream/68/index.m3u8
 #EXTINF:-1 tvg-id="Discovery.Channel.it" tvg-name="Discovery Channel HD (720p)" tvg-logo="" group-title="欧洲/意大利" tvg-id-orig="DiscoveryChannel.it@HD",Discovery Channel HD (720p)
 http://102.129.186.182:81/discovery/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryTurbo.it@SD" tvg-name="Discovery Turbo (1080p)" tvg-logo="" group-title="欧洲/意大利",Discovery Turbo (1080p)
@@ -872,6 +822,14 @@ https://5a1178b42cc03.streamlock.net/telepacetrento/telepacetrento/playlist.m3u8
 http://185.19.191.171:8090/NRK1/index.m3u8
 
 # ==================== 欧洲/捷克 ====================
+#EXTINF:-1 tvg-id="Animal.Planet.cz" tvg-name="Animal Planet" tvg-logo="" group-title="欧洲/捷克" tvg-id-orig="AnimalPlanet.cz@SD",Animal Planet
+http://88.212.15.50/live/test_animal_planet_hd_hevc/playlist.m3u8
+# 备份1 | 时延 9999ms | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Animal.Planet.HD.pl" tvg-name="Animal Planet" tvg-logo="" group-title="欧洲/捷克" tvg-id-orig="AnimalPlanet.bg@SD",Animal Planet
+http://213.91.179.28:8000/play/a05r
+# 备份2 | 时延 9999ms | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Animal.Planet.HD.pl" tvg-name="Animal Planet" tvg-logo="" group-title="欧洲/捷克" tvg-id-orig="AnimalPlanet.hu@SD",Animal Planet
+http://88.212.7.14/live/animal_hun/index.m3u8
 #EXTINF:-1 tvg-id="Barrandov.Krimi.cz" tvg-name="Barrandov Krimi (1080p)" tvg-logo="" group-title="欧洲/捷克" tvg-id-orig="BarrandovKrimi.cz@SD",Barrandov Krimi (1080p)
 https://dash4.antik.sk/live/test_barrandov_plus_atk_1200/playlist.m3u8
 #EXTINF:-1 tvg-id="CNN.Prima.News.cz" tvg-name="CNN Prima News (1080p)" tvg-logo="" group-title="欧洲/捷克" tvg-id-orig="CNNPrimaNews.cz@SD",CNN Prima News (1080p)
@@ -895,6 +853,14 @@ https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8
 http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="History2.cz" tvg-name="History2" tvg-logo="" group-title="欧洲/捷克" tvg-id-orig="History2.cz@SD",History2
 http://88.212.15.50/live/test_h2/playlist.m3u8
+#EXTINF:-1 tvg-id="Investigation.Discovery.dk" tvg-name="Investigation Discovery" tvg-logo="" group-title="欧洲/捷克" tvg-id-orig="InvestigationDiscovery.cz@SD",Investigation Discovery
+http://88.212.15.50/live/test_id_hevc_atktv/playlist.m3u8
+# 备份1 | 时延 9999ms | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Investigation.Discovery.dk" tvg-name="Investigation Discovery" tvg-logo="" group-title="欧洲/捷克" tvg-id-orig="InvestigationDiscovery.hu@SD",Investigation Discovery
+http://88.212.7.14/live/id_hun/index.m3u8
+# 备份2 | 时延 9999ms | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Investigation.Discovery.dk" tvg-name="Investigation Discovery" tvg-logo="" group-title="欧洲/捷克" tvg-id-orig="InvestigationDiscovery.fr@SD",Investigation Discovery
+http://192.99.186.30/stream/81/index.m3u8
 #EXTINF:-1 tvg-id="KinoBarrandov.cz@SD" tvg-name="Kino Barrandov" tvg-logo="" group-title="欧洲/捷克",Kino Barrandov
 http://88.212.15.50/live/test_kino_barrandov_sd_hevc50/playlist.m3u8
 #EXTINF:-1 tvg-id="MinimaxCEE.cz@SD" tvg-name="Minimax (576p) (576p)" tvg-logo="" group-title="欧洲/捷克",Minimax (576p) (576p)
@@ -946,6 +912,11 @@ http://88.212.7.14/live/spektrum_home_hun/index.m3u8
 http://88.212.7.14/live/sport1_cz_avc_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="Sport2.cz" tvg-name="Sport2 HD" tvg-logo="" group-title="欧洲/捷克" tvg-id-orig="Sport2.cz@HD",Sport2 HD
 http://88.212.7.14/live/sport2_cz_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-id="TLC.cz" tvg-name="TLC" tvg-logo="" group-title="欧洲/捷克" tvg-id-orig="TLC.cz@SD",TLC
+http://88.212.15.50/live/test_tlc_1200_atk/playlist.m3u8
+# 备份1 | 时延 9999ms | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="TLC.HD..gr" tvg-name="TLC" tvg-logo="" group-title="欧洲/捷克" tvg-id-orig="TLC.hu@SD",TLC
+http://88.212.7.14/live/tlc_hungary/index.m3u8
 #EXTINF:-1 tvg-id="TVBarrandov.cz@SD" tvg-name="TV Barrandov" tvg-logo="" group-title="欧洲/捷克",TV Barrandov
 http://88.212.15.50/live/test_barrandov/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPaprika.cz@SD" tvg-name="TV Paprika" tvg-logo="" group-title="欧洲/捷克",TV Paprika
@@ -955,6 +926,14 @@ http://88.212.15.50/live/test_parpika_tv_sd_hevc/playlist.m3u8
 http://88.212.7.14/live/parpika_hun/index.m3u8
 #EXTINF:-1 tvg-id="TelevizeSeznam.cz@SD" tvg-name="Televize Seznam (1080p)" tvg-logo="" group-title="欧洲/捷克",Televize Seznam (1080p)
 http://88.212.15.50/live/test_seznam_hevc_25p/playlist.m3u8
+#EXTINF:-1 tvg-id="Travel.Channel.cz" tvg-name="Travel Channel" tvg-logo="" group-title="欧洲/捷克" tvg-id-orig="TravelChannel.cz@SD",Travel Channel
+http://88.212.15.50/live/test_travel_channel_hd_hevc/playlist.m3u8
+# 备份1 | 时延 9999ms | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Travel.Channel.HD.pl" tvg-name="Travel Channel" tvg-logo="" group-title="欧洲/捷克" tvg-id-orig="TravelChannel.hu@SD",Travel Channel
+http://88.212.7.14/live/travel_hun/index.m3u8
+# 备份2 | 时延 9999ms | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Travel.Channel.HD.pl" tvg-name="Travel Channel (576i)" tvg-logo="" group-title="欧洲/捷克" tvg-id-orig="TravelChannel.pl@SD",Travel Channel (576i)
+http://92.114.85.87:8011/play/a00d/index.m3u8
 #EXTINF:-1 tvg-id="Warner.TV.cz" tvg-name="Warner TV" tvg-logo="" group-title="欧洲/捷克" tvg-id-orig="WarnerTV.cz@SD",Warner TV
 http://88.212.15.50/live/warner_tv/index.m3u8
 #EXTINF:-1 tvg-id="CT.1.pl" tvg-name="ČT 1" tvg-logo="" group-title="欧洲/捷克" tvg-id-orig="CT1.cz@SD",ČT 1
@@ -1190,7 +1169,7 @@ https://stream8.cinerama.uz/1274/tracks-v1a1/mono.m3u8
 # ==================== 欧洲/波兰 ====================
 #EXTINF:-1 tvg-id="4FUN.DANCE.pl" tvg-name="4 Fun Dance" tvg-logo="" group-title="欧洲/波兰" tvg-id-orig="4FunDance.pl@SD",4 Fun Dance
 http://92.114.85.87:8018/play/a00k/index.m3u8
-#EXTINF:-1 tvg-id="ATMRozrywkaREWORK.pl" tvg-name="ATM Rozrywka REWORK (1080p)" tvg-logo="" group-title="欧洲/波兰",ATM Rozrywka REWORK (1080p)
+#EXTINF:-1 tvg-id="ATMRozrywka.pl@HD" tvg-name="ATM Rozrywka (1080p)" tvg-logo="" group-title="欧洲/波兰",ATM Rozrywka (1080p)
 https://183.giatvcdn.com/giatvplayout7/giatv-211353/playlist.m3u8
 #EXTINF:-1 tvg-id="AXNPoland.pl@SD" tvg-name="AXN Poland (1080p)" tvg-logo="" group-title="欧洲/波兰",AXN Poland (1080p)
 http://92.114.85.87:8015/play/a00f/index.m3u8
