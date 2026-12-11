@@ -1,18 +1,12 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_KR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SG1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TH1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ID1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PH1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_VN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz"
 # 亚洲电视直播 — asia.m3u
-# 生成时间: 2026-12-09 23:49:33
+# 生成时间: 2026-12-11 02:14:18
 # 信源: iptv-org/iptv, vbskycn/iptv, hujingguang/ChinaIPTV, zhi35/iptv, CCSH/IPTV, akiralereal/iptv
 # 目录: group-title 采用两级路径，国内=省/市，国外=洲/国（以 / 分隔，播放器可显示为树状分组）
 # 线路: 同一频道首个为首选，其后为备份；仅保留已验证白名单链接，按画质排序
 # EPG: https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_KR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SG1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TH1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ID1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PH1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_VN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz
-# 统计: 360 个频道 / 414 条有效线路
+# 统计: 355 个频道 / 409 条有效线路
 
-
-# ==================== 亚洲/乌兹别克斯坦 ====================
-#EXTINF:-1 tvg-id="NavoiyMTRK.uz@SD" tvg-name="Navoiy MTRK (576i)" tvg-logo="" group-title="亚洲/乌兹别克斯坦",Navoiy MTRK (576i)
-https://stream8.cinerama.uz/1460/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="Ozbekiston24.uz@SD" tvg-name="O'zbekiston 24 (1080p)" tvg-logo="" group-title="亚洲/乌兹别克斯坦",O'zbekiston 24 (1080p)
-https://stream8.cinerama.uz/1011/tracks-v1a1/playlist.m3u8
 
 # ==================== 亚洲/以色列 ====================
 #EXTINF:-1 tvg-id="BacKanTV.vn" tvg-name="Bac Kan TV" tvg-logo="https://i.imgur.com/zSX0sZC.png" group-title="亚洲/以色列",Bac Kan TV
@@ -89,8 +83,6 @@ https://stream.ottlive.co.in/argus/index.m3u8
 https://stream.ottlive.co.in/asiannews/index.m3u8
 #EXTINF:-1 tvg-id="B4UBhojpuri.in@SD" tvg-name="B4U Bhojpuri (576p)" tvg-logo="" group-title="亚洲/印度",B4U Bhojpuri (576p)
 http://163.61.226.31:9981/stream/channelid/1866402338?profile=pass
-#EXTINF:-1 tvg-id="B4UKadak.in@SD" tvg-name="B4U Kadak (576p)" tvg-logo="" group-title="亚洲/印度",B4U Kadak (576p)
-http://163.61.226.31:9981/stream/channelid/282021969?profile=pass
 #EXTINF:-1 tvg-id="B4UMovies.in@India" tvg-name="B4U Movies (576p)" tvg-logo="" group-title="亚洲/印度",B4U Movies (576p)
 http://163.61.226.31:9981/stream/channelid/1547127176?profile=pass
 #EXTINF:-1 tvg-id="B4U.Music.in" tvg-name="B4U Music (576p)" tvg-logo="" group-title="亚洲/印度" tvg-id-orig="B4UMusic.in@India",B4U Music (576p)
@@ -861,12 +853,8 @@ https://sunplay-cdn.bitratelabs.com/live/local-channel/vtv-7a0f24809c234ea78d972
 http://118.107.85.4:1935/live/smil:DNTV1.smil/chunklist.m3u8
 
 # ==================== 亚洲/阿塞拜疆 ====================
-#EXTINF:-1 tvg-id="AzTV.az@SD" tvg-name="Az TV" tvg-logo="" group-title="亚洲/阿塞拜疆",Az TV
-https://stream8.cinerama.uz/1455/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="BalacanTV.az@SD" tvg-name="Balacan TV" tvg-logo="" group-title="亚洲/阿塞拜疆",Balacan TV
 https://v2.catcast.tv/content/50634/seg-25745099-v1-a1/index.m3u8
-#EXTINF:-1 tvg-id="FTV(HD).vn" tvg-name="FTV (576p)" tvg-logo="" group-title="亚洲/阿塞拜疆" tvg-id-orig="FTV.uz@SD",FTV (576p)
-https://stream8.cinerama.uz/1018/playlist.m3u8
 #EXTINF:-1 tvg-id="KNMusicTV.az@SD" tvg-name="KN Music TV (1080p)" tvg-logo="" group-title="亚洲/阿塞拜疆",KN Music TV (1080p)
 https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Kanal65Music.az@SD" tvg-name="Kanal 65 Music" tvg-logo="" group-title="亚洲/阿塞拜疆",Kanal 65 Music
