@@ -1,11 +1,11 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BE2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AT1.xml.gz"
 # 欧洲电视直播 — eu.m3u
-# 生成时间: 2026-12-13 00:48:08
+# 生成时间: 2026-12-14 00:23:17
 # 信源: iptv-org/iptv, vbskycn/iptv, hujingguang/ChinaIPTV, zhi35/iptv, CCSH/IPTV, akiralereal/iptv
 # 目录: group-title 采用两级路径，国内=省/市，国外=洲/国（以 / 分隔，播放器可显示为树状分组）
 # 线路: 同一频道首个为首选，其后为备份；仅保留已验证白名单链接，按画质排序
 # EPG: https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BE2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AT1.xml.gz
-# 统计: 612 个频道 / 693 条有效线路
+# 统计: 609 个频道 / 690 条有效线路
 
 
 # ==================== 欧洲/丹麦 ====================
@@ -70,8 +70,6 @@ http://194.143.148.28:8080/RT_DOC/index.m3u8
 http://178.134.1.158:8081/BRIDGEROCK/index.m3u8
 #EXTINF:-1 tvg-id="Bober.cz" tvg-name="Bober (576p)" tvg-logo="" group-title="欧洲/俄罗斯" tvg-id-orig="Bober.ru@SD",Bober (576p)
 http://88.212.15.50/live/test_bober/playlist.m3u8
-#EXTINF:-1 tvg-id="Bollywood.HD.pl" tvg-name="Bollywood HD (576p)" tvg-logo="" group-title="欧洲/俄罗斯" tvg-id-orig="Bollywood.ru@HD",Bollywood HD (576p)
-http://176.118.197.101/Bollywood_HD/index.m3u8
 #EXTINF:-1 tvg-id="CGTNRussian.cn@SD" tvg-name="CGTN Russian" tvg-logo="" group-title="欧洲/俄罗斯",CGTN Russian
 https://dash3.antik.sk/live/test_cgtn_rus_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="Carousel.cz" tvg-name="Carousel (720p)" tvg-logo="" group-title="欧洲/俄罗斯" tvg-id-orig="Carousel.ru@Plus4",Carousel (720p)
@@ -82,8 +80,6 @@ http://31.148.5.241/kanal_8/index.m3u8
 # 备份2 | 时延 9999ms | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Carousel.cz" tvg-name="Carousel (576p)" tvg-logo="" group-title="欧洲/俄罗斯" tvg-id-orig="Carousel.ru@SD",Carousel (576p)
 http://88.212.15.50/live/test_karusel/playlist.m3u8
-#EXTINF:-1 tvg-id="CartoonClassics.ru@SD" tvg-name="Cartoon Classics" tvg-logo="" group-title="欧洲/俄罗斯",Cartoon Classics
-http://88.218.242.237:8001/Cartoon_Classics
 #EXTINF:-1 tvg-id="Channel5International.ru@SD" tvg-name="Channel 5 International (576i)" tvg-logo="" group-title="欧洲/俄罗斯",Channel 5 International (576i)
 https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8
 #EXTINF:-1 tvg-id="ChannelOne.ru@SD" tvg-name="Channel One (576p)" tvg-logo="" group-title="欧洲/俄罗斯",Channel One (576p)
@@ -1117,6 +1113,8 @@ http://92.114.85.87:8017/play/a004/index.m3u8
 http://92.114.85.87:8019/play/a008/index.m3u8
 #EXTINF:-1 tvg-id="CanalPlusKuchnia.pl@SD" tvg-name="Canal+ Kuchnia (576i)" tvg-logo="" group-title="欧洲/波兰",Canal+ Kuchnia (576i)
 http://92.114.85.87:8019/play/a009/index.m3u8
+#EXTINF:-1 tvg-id="CartoonClassics.ru@SD" tvg-name="Cartoon Classics" tvg-logo="" group-title="欧洲/波兰",Cartoon Classics
+http://88.218.242.237:8001/Cartoon_Classics
 #EXTINF:-1 tvg-id="CrimePlusInvestigationPolsat.pl@SD" tvg-name="Crime + Investigation Polsat (576i)" tvg-logo="" group-title="欧洲/波兰",Crime + Investigation Polsat (576i)
 http://92.114.85.87:8015/play/a00d/index.m3u8
 #EXTINF:-1 tvg-id="Disco.Polo.Music.pl" tvg-name="Disco Polo Music (1080p)" tvg-logo="" group-title="欧洲/波兰" tvg-id-orig="DiscoPoloMusic.pl@SD",Disco Polo Music (1080p)
@@ -1308,6 +1306,8 @@ http://86.57.147.236/HLS/ctvby/playlist.m3u8
 http://89.201.163.244:8080/hls/hdmi.m3u8
 
 # ==================== 欧洲/罗马尼亚 ====================
+#EXTINF:-1 tvg-id="Bollywood.HD.pl" tvg-name="Bollywood HD (576p)" tvg-logo="" group-title="欧洲/罗马尼亚" tvg-id-orig="Bollywood.ru@HD",Bollywood HD (576p)
+http://176.118.197.101/Bollywood_HD/index.m3u8
 #EXTINF:-1 tvg-id="Exploris.ro@SD" tvg-name="Exploris (576i)" tvg-logo="" group-title="欧洲/罗马尼亚",Exploris (576i)
 http://89.38.8.130:39419
 #EXTINF:-1 tvg-id="KissTV.ro@SD" tvg-name="Kiss TV (1080p)" tvg-logo="" group-title="欧洲/罗马尼亚",Kiss TV (1080p)
@@ -1366,8 +1366,6 @@ http://138.121.15.230:9002/BABY-TV/index.m3u8
 # 备份1 | 时延 9999ms | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="BabyTV.uk" tvg-name="BabyTV Latin America (480p)" tvg-logo="" group-title="欧洲/英国" tvg-id-orig="BabyTV.uk@LatinAmerica",BabyTV Latin America (480p)
 http://181.78.12.119:16123/play/ch01/index.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@Hungary" tvg-name="Cartoon Network CEE" tvg-logo="" group-title="欧洲/英国",Cartoon Network CEE
-http://193.33.39.108:9007/play/a00l
 #EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@Bulgary" tvg-name="Cartoon Network CEE Bulgary" tvg-logo="" group-title="欧洲/英国",Cartoon Network CEE Bulgary
 http://213.91.179.28:8000/play/a08g
 #EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@CzechRepublic" tvg-name="Cartoon Network CEE Czech Republic" tvg-logo="" group-title="欧洲/英国",Cartoon Network CEE Czech Republic
@@ -1376,8 +1374,6 @@ http://88.212.7.14/live/test_cartoon_network_tizen/playlist.m3u8
 http://92.114.85.87:8007/play/a009
 #EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@Ukraine" tvg-name="Cartoon Network CEE Ukraine (576p)" tvg-logo="" group-title="欧洲/英国",Cartoon Network CEE Ukraine (576p)
 http://45.132.87.69:8080/cartoon_network/index.m3u8
-#EXTINF:-1 tvg-id="CartoonitoCEE.uk@SD" tvg-name="Cartoonito CEE" tvg-logo="" group-title="欧洲/英国",Cartoonito CEE
-http://193.33.39.108:9019/play/a00t
 #EXTINF:-1 tvg-id="CartoonitoCEE.uk@Bulgary" tvg-name="Cartoonito CEE Bulgary" tvg-logo="" group-title="欧洲/英国",Cartoonito CEE Bulgary
 http://213.91.179.28:8000/play/a0c7
 #EXTINF:-1 tvg-id="CartoonitoCEE.uk@Czechia" tvg-name="Cartoonito CEE Czechia" tvg-logo="" group-title="欧洲/英国",Cartoonito CEE Czechia
@@ -1412,8 +1408,6 @@ http://195.189.60.253/118/index.m3u8
 https://tvsen6.aynaott.com/talkSPORT/index.m3u8
 
 # ==================== 欧洲/荷兰 ====================
-#EXTINF:-1 tvg-id="CanalPlusActionEurope.nl@Magyar" tvg-name="Canal+ Action Europe Magyar" tvg-logo="" group-title="欧洲/荷兰",Canal+ Action Europe Magyar
-http://193.33.39.108:9016/play/a02n
 #EXTINF:-1 tvg-id="FILMBOXPlusComedy.pl@Czechia" tvg-name="FILMBOX+ Comedy Czechia" tvg-logo="" group-title="欧洲/荷兰",FILMBOX+ Comedy Czechia
 http://88.212.15.50/live/test_filmbox_family_atk_1200/playlist.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusComedy.pl@Magyar" tvg-name="FILMBOX+ Comedy Magyar (576p)" tvg-logo="" group-title="欧洲/荷兰",FILMBOX+ Comedy Magyar (576p)
