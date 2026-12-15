@@ -1,11 +1,11 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
 # 北美电视直播 — us.m3u
-# 生成时间: 2026-12-14 00:23:17
+# 生成时间: 2026-12-15 05:58:04
 # 信源: iptv-org/iptv, vbskycn/iptv, hujingguang/ChinaIPTV, zhi35/iptv, CCSH/IPTV, akiralereal/iptv
 # 目录: group-title 采用两级路径，国内=省/市，国外=洲/国（以 / 分隔，播放器可显示为树状分组）
 # 线路: 同一频道首个为首选，其后为备份；仅保留已验证白名单链接，按画质排序
 # EPG: https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz
-# 统计: 415 个频道 / 476 条有效线路
+# 统计: 414 个频道 / 471 条有效线路
 
 
 # ==================== 北美洲/其他 ====================
@@ -386,6 +386,8 @@ https://aegis-cloudfront-1.tubi.video/0094c1fc-7c41-45d0-af7a-6bbb62d6cd6e/playl
 http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
 #EXTINF:-1 tvg-id="AntiquesRoadTrip.us@SD" tvg-name="Antiques Road Trip (720p)" tvg-logo="" group-title="北美洲/美国",Antiques Road Trip (720p)
 https://aegis-cloudfront-1.tubi.video/b42ac280-5300-4db0-8a63-2ec2e52c5b5c/playlist.m3u8
+#EXTINF:-1 tvg-id="KBSV231.us@SD" tvg-name="AssyriaSat (720p) [Not 24/7]" tvg-logo="" group-title="北美洲/美国",AssyriaSat (720p) [Not 24/7]
+http://66.242.170.53/hls/live/temp/index.m3u8
 #EXTINF:-1 tvg-id="WATCDT571.us@HD" tvg-name="Atlanta's 57 WATC 57.1 (720p)" tvg-logo="" group-title="北美洲/美国",Atlanta's 57 WATC 57.1 (720p)
 https://uni01rtmp.tulix.tv/watc57/watc57/playlist.m3u8
 #EXTINF:-1 tvg-id="WATCDT572.us@HD" tvg-name="Atlanta's 57 WATC TOO 57.2 (720p)" tvg-logo="" group-title="北美洲/美国",Atlanta's 57 WATC TOO 57.2 (720p)
@@ -739,14 +741,11 @@ https://aegis-cloudfront-1.tubi.video/1f4cbb33-cb23-40ab-b54b-2965cc551b32/playl
 #EXTINF:-1 tvg-id="Naija Gold Reels (1080p)" tvg-name="Naija Gold Reels (1080p)" tvg-logo="" group-title="北美洲/美国",Naija Gold Reels (1080p)
 https://streams2.sofast.tv/WiseM3U8_11/sofast/cleanhls/master.m3u8
 #EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us@Panregional" tvg-name="National Geographic Latin America (1080p)" tvg-logo="" group-title="北美洲/美国",National Geographic Latin America (1080p)
-http://45.173.231.22:8000/play/a05z/index.m3u8
+http://181.78.12.119:16123/play/ch30
 # 备份1 | 时延 9999ms | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us@Panregional" tvg-name="National Geographic Latin America (1080p)" tvg-logo="" group-title="北美洲/美国",National Geographic Latin America (1080p)
-http://181.78.12.119:16123/play/ch30
-# 备份2 | 时延 9999ms | 画质 1080p/FHD | 来源 iptv-org
-#EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us@Panregional" tvg-name="National Geographic Latin America (1080p)" tvg-logo="" group-title="北美洲/美国",National Geographic Latin America (1080p)
 http://190.93.224.42/NAT-GEO/index.m3u8
-# 备份3 | 时延 9999ms | 画质 SD | 来源 iptv-org
+# 备份2 | 时延 9999ms | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us@Panregional" tvg-name="National Geographic Latin America" tvg-logo="" group-title="北美洲/美国",National Geographic Latin America
 http://181.78.79.131:8000/play/a0pt
 #EXTINF:-1 tvg-id="NauticalChannel.it@SD" tvg-name="Nautical Channel (720p)" tvg-logo="" group-title="北美洲/美国",Nautical Channel (720p)
@@ -775,8 +774,6 @@ http://23.237.104.106:8080/USA_OAN/index.m3u8
 http://23.237.104.106:8080/USA_OUTDOOR/index.m3u8
 #EXTINF:-1 tvg-id="Paramount.Network.HD.us2" tvg-name="Paramount Network (1080p)" tvg-logo="" group-title="北美洲/美国" tvg-id-orig="ParamountNetwork.us@East",Paramount Network (1080p)
 http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
-#EXTINF:-1 tvg-id="PasionesLatinAmerica.us@SD" tvg-name="Pasiones Latin America (1080p)" tvg-logo="" group-title="北美洲/美国",Pasiones Latin America (1080p)
-http://45.173.231.22:8000/play/a06n/index.m3u8
 #EXTINF:-1 tvg-id="PayvandTV.us@SD" tvg-name="Payvand TV (720p)" tvg-logo="" group-title="北美洲/美国",Payvand TV (720p)
 https://tgn.bozztv.com/cus01/ucur1/Payvand/index.m3u8
 #EXTINF:-1 tvg-id="PeekFlick (1080p)" tvg-name="PeekFlick (1080p)" tvg-logo="" group-title="北美洲/美国",PeekFlick (1080p)
@@ -922,17 +919,11 @@ https://rpn.bozztv.com/gusa/gusa-ConsumerDirect/index.m3u8
 #EXTINF:-1 tvg-id="Telecyan.us@HD" tvg-name="Telecyan (720p)" tvg-logo="" group-title="北美洲/美国",Telecyan (720p)
 https://183.giatvcdn.com/giatvplayout7/giatv-211227/playlist.m3u8
 #EXTINF:-1 tvg-id="TelemundoInternacional.us@South" tvg-name="Telemundo Internacional (1080p)" tvg-logo="" group-title="北美洲/美国",Telemundo Internacional (1080p)
-http://45.173.231.22:8000/play/a01h/index.m3u8
+http://138.121.15.230:9002/TELEMUNDO/index.m3u8
 # 备份1 | 时延 9999ms | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="TelemundoInternacional.us@South" tvg-name="Telemundo Internacional (1080p)" tvg-logo="" group-title="北美洲/美国",Telemundo Internacional (1080p)
-http://45.173.231.22:8000/play/a097/index.m3u8
-# 备份2 | 时延 9999ms | 画质 1080p/FHD | 来源 iptv-org
-#EXTINF:-1 tvg-id="TelemundoInternacional.us@South" tvg-name="Telemundo Internacional (1080p)" tvg-logo="" group-title="北美洲/美国",Telemundo Internacional (1080p)
-http://138.121.15.230:9002/TELEMUNDO/index.m3u8
-# 备份3 | 时延 9999ms | 画质 1080p/FHD | 来源 iptv-org
-#EXTINF:-1 tvg-id="TelemundoInternacional.us@South" tvg-name="Telemundo Internacional (1080p)" tvg-logo="" group-title="北美洲/美国",Telemundo Internacional (1080p)
 http://168.196.127.137:6001/play/a05t/index.m3u8
-# 备份4 | 时延 9999ms | 画质 SD | 来源 iptv-org
+# 备份2 | 时延 9999ms | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="TelemundoInternacional.us@South" tvg-name="Telemundo Internacional" tvg-logo="" group-title="北美洲/美国",Telemundo Internacional
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/54.m3u8
 #EXTINF:-1 tvg-id="TelemundoInternacional.us@CentralAmerica" tvg-name="Telemundo Internacional Central America (1080p)" tvg-logo="" group-title="北美洲/美国",Telemundo Internacional Central America (1080p)
@@ -961,9 +952,6 @@ http://181.224.255.210:8001/play/a0ou/index.m3u8?hls
 http://45.134.141.161:2200/ARG/Tooncast/index.m3u8
 #EXTINF:-1 tvg-id="Tooncast.us@SouthAmerica" tvg-name="Tooncast SouthAmerica (480p)" tvg-logo="" group-title="北美洲/美国",Tooncast SouthAmerica (480p)
 http://190.61.42.218:9000/play/a06i/index.m3u8
-# 备份1 | 时延 9999ms | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Tooncast.us@SouthAmerica" tvg-name="Tooncast SouthAmerica" tvg-logo="" group-title="北美洲/美国",Tooncast SouthAmerica
-http://45.173.231.22:8000/play/a01i/index.m3u8
 #EXTINF:-1 tvg-id="Total.Crime.us2" tvg-name="Total Crime (1080p)" tvg-logo="" group-title="北美洲/美国" tvg-id-orig="TotalCrime.ca@CA",Total Crime (1080p)
 https://aegis-cloudfront-1.tubi.video/b062c287-a170-47df-99e4-f5dcd441ee59/playlist.m3u8
 #EXTINF:-1 tvg-id="USANetworkLatinAmerica.us@Panregional" tvg-name="USA Network Latin America (1080p)" tvg-logo="" group-title="北美洲/美国",USA Network Latin America (1080p)
@@ -1023,8 +1011,6 @@ https://aegis-cloudfront-1.tubi.video/e974981b-bbcd-42a3-a6c1-6c25e14f10bd/playl
 https://streams2.sofast.tv/vglive-sk-461164/index.m3u8
 #EXTINF:-1 tvg-id="Yes.Network.us2" tvg-name="Yes Network (720p)" tvg-logo="" group-title="北美洲/美国" tvg-id-orig="YesNetwork.us@SD",Yes Network (720p)
 http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8
-#EXTINF:-1 tvg-id="beIN.Sports.USA.HD.us2" tvg-name="beIN Sports USA (576p)" tvg-logo="" group-title="北美洲/美国" tvg-id-orig="beINSportsUSA.us@SD",beIN Sports USA (576p)
-https://tvsen6.aynaott.com/beinsports/index.m3u8
 #EXTINF:-1 tvg-id="Roar.us@KCWX" tvg-name="myTV San Antonio TX (KCWX-TV) (720p) [Not 24/7]" tvg-logo="" group-title="北美洲/美国",myTV San Antonio TX (KCWX-TV) (720p) [Not 24/7]
 http://65.36.6.216:1935/live/kcwx.smil/playlist.m3u8
 
