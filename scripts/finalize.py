@@ -1,11 +1,23 @@
 #!/usr/bin/env python3
-"""按验证结果生成最终 4 份 m3u：删除失效链路、按时延排序、嵌入 EPG。"""
-import json, os, gzip, datetime, collections, re
+"""按验证结果生成最终 m3u：线路分三档（实测/近期验证/未验证）、按时延排序、嵌入 EPG。
+
+相对旧版的改动：
+  1. `validated_urls.json.gz` 从「硬门禁」降级为「优先级信号」——
+     不在白名单的线路不再直接丢弃，而是排到同频道最后并标注「未验证」；
+  2. 白名单带 TTL（WHITELIST_TTL_DAYS，默认 7 天），过期条目降级为未验证，
+     避免继续无条件信任一个月前的快照；
+  3. 额外产出 cn.verified.m3u（只含实测/近期验证线路），供需要严格语义的用户；
+  4. 统计里输出必保频道覆盖率，缺台不再靠人肉发现。
+"""
+import json, os, gzip, datetime, collections, re, sys
 
 WORK = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(WORK)
+sys.path.insert(0, WORK)
+from cn_groups import channel_sort_key, canonical  # noqa: E402
 OUT = {
     "cn": os.path.join(ROOT, "cn.m3u"),
+    "cn_verified": os.path.join(ROOT, "cn.verified.m3u"),
     "asia": os.path.join(ROOT, "asia.m3u"),
     "eu": os.path.join(ROOT, "eu.m3u"),
     "us": os.path.join(ROOT, "us.m3u"),
@@ -26,6 +38,15 @@ EPG = {
 }
 TITLE = {"cn": "中国电视直播", "asia": "亚洲电视直播", "eu": "欧洲电视直播", "us": "北美电视直播"}
 QLABEL = {4: "4K", 3: "1080p/FHD", 2: "HD", 1: "SD"}
+
+# 线路状态 -> 排序权重（0 优先）
+STATE_ORDER = {"verified": 0, "recent": 1, "stale": 2, "unverified": 3}
+STATE_LABEL = {"verified": "实测可用", "recent": "近期验证",
+               "stale": "历史可用(白名单已过期)", "unverified": "未验证"}
+
+KEEP_UNVERIFIED = os.environ.get("KEEP_UNVERIFIED", "1") == "1"
+MAX_UNVERIFIED = int(os.environ.get("MAX_UNVERIFIED", "3"))
+WL_TTL_DAYS = int(os.environ.get("WHITELIST_TTL_DAYS", "7"))
 
 # EPG id 映射：把 m3u 的 tvg-id 改写为 EPG 的 channel id，提升播放器自动匹配率
 COUNTRY_SUFFIX = (r"(us2|us|uk|ca2|ca|mx1|mx|de|fr|es|it|nl|pl|se|no|fi|dk|cz|gr|ch|at|"
@@ -52,6 +73,15 @@ except Exception as e:
 
 TRAD_TO_SIMP = {"頻": "频", "華": "华", "劇": "剧", "視": "视", "東": "东", "衛": "卫",
                 "體": "体", "國": "国", "興": "兴", "灣": "湾", "臺": "台"}
+
+# 必保频道：这些台缺了就算回归
+MUST_CCTV = [f"CCTV-{i}" for i in range(1, 18)] + ["CCTV-5+", "CCTV-4K", "CCTV-8K"]
+MUST_SAT = ["北京卫视", "东方卫视", "天津卫视", "重庆卫视", "河北卫视", "山西卫视",
+            "内蒙古卫视", "辽宁卫视", "吉林卫视", "黑龙江卫视", "江苏卫视", "浙江卫视",
+            "安徽卫视", "东南卫视", "江西卫视", "山东卫视", "河南卫视", "湖北卫视",
+            "湖南卫视", "广东卫视", "广西卫视", "海南卫视", "四川卫视", "贵州卫视",
+            "云南卫视", "西藏卫视", "陕西卫视", "甘肃卫视", "青海卫视", "宁夏卫视",
+            "新疆卫视", "深圳卫视", "兵团卫视"]
 
 
 def esc(s):
@@ -123,13 +153,32 @@ def load_validation():
 
 
 def load_whitelist():
+    """返回 (url 集合, 生成时间 datetime|None)。生成时间存放在同名 .meta.json 里。"""
     path = os.environ.get("VALID_URLS_FILE")
     if not path or not os.path.exists(path):
-        return None
+        return None, None
     if path.endswith(".gz"):
         with gzip.open(path, "rt", encoding="utf-8") as f:
-            return set(json.load(f))
-    return set(json.load(open(path, encoding="utf-8")))
+            urls = set(json.load(f))
+    else:
+        urls = set(json.load(open(path, encoding="utf-8")))
+
+    built_at = None
+    meta_path = re.sub(r"\.json(\.gz)?$", ".meta.json", path)
+    if os.path.exists(meta_path):
+        try:
+            built_at = datetime.datetime.fromisoformat(
+                json.load(open(meta_path, encoding="utf-8"))["built_at"])
+        except Exception:
+            built_at = None
+    return urls, built_at
+
+
+def whitelist_is_fresh(built_at):
+    if built_at is None:
+        return False
+    age = datetime.datetime.now() - built_at
+    return age.days <= WL_TTL_DAYS
 
 
 def load_skipped_regions():
@@ -141,97 +190,197 @@ def load_skipped_regions():
     return set()
 
 
-def main():
-    channels = json.load(open(os.path.join(WORK, "channels_raw.json"), encoding="utf-8"))
-    best = load_validation()
-    whitelist = load_whitelist()
-    skipped = load_skipped_regions()
-    print(f"[final] validated usable urls: {len(best)}, whitelist: "
-          f"{len(whitelist) if whitelist is not None else 'off'}, skipped: {sorted(skipped)}")
-
+def collect(channels, best, whitelist, wl_fresh, skipped):
+    """给每条线路打状态标签，并按「实测 > 近期验证 > 未验证」排序。"""
     kept = collections.defaultdict(list)
-    dropped_channels = 0
-    dropped_sources = 0
+    dropped_channels = dropped_sources = 0
+    state_count = collections.Counter()
+
     for ch in channels:
         srcs = []
         for s in ch["sources"]:
-            if whitelist is not None and s["url"] not in whitelist:
-                dropped_sources += 1
-                continue
-            if s["url"] in best:
-                s2 = dict(s)
-                s2["latency"] = best[s["url"]]
-                srcs.append(s2)
-            elif ch["region"] in skipped or whitelist is not None:
-                s2 = dict(s)
-                s2["latency"] = 9999
-                srcs.append(s2)
+            url = s["url"]
+            if url in best:
+                state, lat = "verified", best[url]
+            elif whitelist and url in whitelist:
+                state, lat = ("recent" if wl_fresh else "stale"), 9999
+            elif ch["region"] in skipped:
+                state, lat = "unverified", 9999
+            elif KEEP_UNVERIFIED:
+                state, lat = "unverified", 9999
             else:
                 dropped_sources += 1
+                continue
+            srcs.append({**s, "state": state, "latency": lat})
+
         if not srcs:
             dropped_channels += 1
             continue
-        srcs.sort(key=lambda x: (x["latency"], -x["quality"]))
-        kept[ch["region"]].append((ch, srcs))
+
+        srcs.sort(key=lambda x: (STATE_ORDER[x["state"]], x["latency"], -x["quality"]))
+        # 每个频道的未验证线路限量，避免一条频道挂 20 条死链
+        limited, unverified = [], 0
+        for s in srcs:
+            if s["state"] == "unverified":
+                if unverified >= MAX_UNVERIFIED:
+                    continue
+                unverified += 1
+            limited.append(s)
+        for s in limited:
+            state_count[s["state"]] += 1
+        kept[ch["region"]].append((ch, limited))
+
+    return kept, dropped_channels, dropped_sources, state_count
+
+
+def ordered(items):
+    """按「央视 -> 教育台 -> 卫视 -> 港澳台 -> 省台 -> 市台 -> 付费 -> 类型 -> 其他」排序。"""
+    return sorted(items, key=lambda it: channel_sort_key(
+        it[0]["group"], it[0].get("canon") or it[0]["name"]))
+
+
+def write_m3u(path, region, items, now, verified_only=False, note=""):
+    rows = []
+    for ch, srcs in items:
+        if verified_only:
+            srcs = [s for s in srcs if s["state"] in ("verified", "recent", "stale")]
+            if not srcs:
+                continue
+        rows.append((ch, srcs))
+    if not rows and not verified_only:
+        return None
+
+    nsrc = sum(len(s) for _, s in rows)
+    n_verified = sum(1 for _, ss in rows for s in ss if s["state"] == "verified")
+    n_unverified = sum(1 for _, ss in rows for s in ss if s["state"] == "unverified")
+
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        f.write(f'#EXTM3U x-tvg-url="{EPG[region]}"\n')
+        f.write(f"# {TITLE[region]} — {os.path.basename(path)}\n")
+        f.write(f"# 生成时间: {now}\n")
+        f.write(f"# 信源: iptv-org/iptv, vbskycn/iptv, hujingguang/ChinaIPTV, zhi35/iptv, CCSH/IPTV, akiralereal/iptv\n")
+        f.write(f"# 目录: 央视/卫视/港澳台/省台/市台/数字付费/类型频道；group-title 以 / 分隔，播放器可显示为树状分组\n")
+        if note:
+            f.write(f"# 线路: {note}\n")
+        f.write(f"# EPG: {EPG[region]}\n")
+        f.write(f"# 统计: {len(rows)} 个频道 / {nsrc} 条线路"
+                f"（实测 {n_verified} 条，未验证 {n_unverified} 条）\n\n")
+
+        last_group = None
+        mapped = 0
+        for ch, srcs in rows:
+            if ch["group"] != last_group:
+                f.write(f"\n# ==================== {ch['group']} ====================\n")
+                last_group = ch["group"]
+            for i, s in enumerate(srcs):
+                if i:
+                    tag = STATE_LABEL.get(s["state"], "")
+                    lat = f"{s['latency']}ms" if s["state"] == "verified" else "-"
+                    f.write(f"# 备份{i} | {tag} | 时延 {lat} | 画质 "
+                            f"{QLABEL.get(s['quality'], 'SD')} | 来源 {s['origin']}\n")
+                a = s.get("attrs", {})
+                name = ch.get("canon") or ch["name"]
+                orig_id = a.get("tvg-id") or name
+                epg_id = lookup_epg_id(region, [orig_id, name, s.get("name"), ch["name"]])
+                if not epg_id:
+                    epg_id = lookup_epg_name(region, [name, s.get("name"), ch["name"], orig_id])
+                tvg_id = epg_id or orig_id
+                if epg_id:
+                    mapped += 1
+                tvg_logo = a.get("tvg-logo", "")
+                extra = f' tvg-id-orig="{esc(orig_id)}"' if epg_id and orig_id != epg_id else ""
+                f.write(f'#EXTINF:-1 tvg-id="{esc(tvg_id)}" tvg-name="{esc(name)}" '
+                        f'tvg-logo="{esc(tvg_logo)}" group-title="{esc(ch["group"])}"{extra},{name}\n')
+                f.write(s["url"] + "\n")
+
+    return {
+        "file": os.path.basename(path),
+        "channels": len(rows),
+        "sources": nsrc,
+        "verified_sources": n_verified,
+        "unverified_sources": n_unverified,
+        "epg_mapped": mapped,
+        "epg_mapped_pct": round(100 * mapped / nsrc, 1) if nsrc else 0,
+    }
+
+
+def coverage_report(items):
+    present = {(ch.get("canon") or canonical(ch["name"])) for ch, _ in items}
+    required = MUST_CCTV + MUST_SAT
+    missing = [t for t in required if canonical(t) not in present]
+    return {
+        "required": len(required),
+        "present": len(required) - len(missing),
+        "missing": missing,
+        "cctv": f"{len([t for t in MUST_CCTV if t in present])}/{len(MUST_CCTV)}",
+        "satellite": f"{len([t for t in MUST_SAT if t in present])}/{len(MUST_SAT)}",
+    }
+
+
+def main():
+    channels = json.load(open(os.path.join(WORK, "channels_raw.json"), encoding="utf-8"))
+    best = load_validation()
+    whitelist, wl_built_at = load_whitelist()
+    wl_fresh = whitelist_is_fresh(wl_built_at)
+    skipped = load_skipped_regions()
+    print(f"[final] validated urls: {len(best)}, whitelist: "
+          f"{len(whitelist) if whitelist is not None else 'off'}"
+          f"（built_at={wl_built_at}, fresh={wl_fresh}, ttl={WL_TTL_DAYS}d）, "
+          f"keep_unverified={KEEP_UNVERIFIED}, max_unverified={MAX_UNVERIFIED}, "
+          f"skipped={sorted(skipped)}")
+
+    kept, dropped_channels, dropped_sources, state_count = collect(
+        channels, best, whitelist, wl_fresh, skipped)
+    print(f"[final] line states: {dict(state_count)}; "
+          f"dropped channels={dropped_channels}, dropped lines={dropped_sources}")
 
     now = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+    if whitelist is not None:
+        note = "实测可用排最前，其后为近期验证/未验证线路；未验证线路带注释"
+    elif any(r in skipped for r in ("cn", "asia", "eu", "us")):
+        note = "未做链路验证（CI 跳过验证模式），线路按画质排序"
+    else:
+        note = "已按实测时延升序排列，失效链路(连接超时5秒)已剔除"
+
     stats = {}
     for region, items in kept.items():
-        items.sort(key=lambda x: (x[0]["group"], x[0]["name"]))
+        items = ordered(items)
         path = OUT[region]
-        nsrc = sum(len(s) for _, s in items)
-        with open(path, "w", encoding="utf-8", newline="\n") as f:
-            f.write(f'#EXTM3U x-tvg-url="{EPG[region]}"\n')
-            f.write(f"# {TITLE[region]} — {region}.m3u\n")
-            f.write(f"# 生成时间: {now}\n")
-            f.write(f"# 信源: iptv-org/iptv, vbskycn/iptv, hujingguang/ChinaIPTV, zhi35/iptv, CCSH/IPTV, akiralereal/iptv\n")
-            f.write(f"# 目录: group-title 采用两级路径，国内=省/市，国外=洲/国（以 / 分隔，播放器可显示为树状分组）\n")
-            if whitelist is not None:
-                line_note = "仅保留已验证白名单链接，按画质排序"
-            elif region in skipped:
-                line_note = "未做链路验证（CI 跳过验证模式），线路按画质排序"
-            else:
-                line_note = "已按实测时延升序排列，失效链路(连接超时5秒)已剔除"
-            f.write(f"# 线路: 同一频道首个为首选，其后为备份；{line_note}\n")
-            f.write(f"# EPG: {EPG[region]}\n")
-            f.write(f"# 统计: {len(items)} 个频道 / {nsrc} 条有效线路\n\n")
-            last_group = None
-            mapped = 0
-            for ch, srcs in items:
-                if ch["group"] != last_group:
-                    f.write(f"\n# ==================== {ch['group']} ====================\n")
-                    last_group = ch["group"]
-                for i, s in enumerate(srcs):
-                    if i:
-                        f.write(f"# 备份{i} | 时延 {s['latency']}ms | 画质 {QLABEL.get(s['quality'], 'SD')} | 来源 {s['origin']}\n")
-                    a = s.get("attrs", {})
-                    name = s.get("name") or ch["name"]
-                    orig_id = a.get("tvg-id") or ch["name"]
-                    # 先用 tvg-id 别名表查询；未命中则按频道显示名反查 EPG channel id
-                    epg_id = lookup_epg_id(region, [orig_id, name, s.get("name"), ch["name"]])
-                    if not epg_id:
-                        epg_id = lookup_epg_name(region, [name, s.get("name"), ch["name"], orig_id])
-                    tvg_id = epg_id or orig_id
-                    if epg_id:
-                        mapped += 1
-                    tvg_logo = a.get("tvg-logo", "")
-                    extra = f' tvg-id-orig="{esc(orig_id)}"' if epg_id and orig_id != epg_id else ""
-                    f.write(f'#EXTINF:-1 tvg-id="{esc(tvg_id)}" tvg-name="{esc(name)}" '
-                            f'tvg-logo="{esc(tvg_logo)}" group-title="{esc(ch["group"])}"{extra},{name}\n')
-                    f.write(s["url"] + "\n")
-        stats[region] = {"channels": len(items), "sources": nsrc,
-                         "epg_mapped": mapped,
-                         "epg_mapped_pct": round(100 * mapped / nsrc, 1) if nsrc else 0,
-                         "file": path}
-        print(f"  {region}: {len(items)} channels / {nsrc} sources -> {path} "
-              f"(EPG mapped {mapped}/{nsrc} = {stats[region]['epg_mapped_pct']}%)")
+        info = write_m3u(path, region, items, now, note=note)
+        if info:
+            stats[region] = info
+            print(f"  {region}: {info['channels']} channels / {info['sources']} sources "
+                  f"(verified {info['verified_sources']}, unverified {info['unverified_sources']}) "
+                  f"-> {info['file']} (EPG mapped {info['epg_mapped_pct']}%)")
+
+    # cn 的严格版本：只保留实测/近期验证线路
+    if "cn" in kept:
+        info = write_m3u(OUT["cn_verified"], "cn", ordered(kept["cn"]), now,
+                         verified_only=True,
+                         note="只保留有过验证记录的线路（本轮实测/近期验证/历史白名单），未验证线路已剔除")
+        if info:
+            stats["cn_verified"] = info
+            print(f"  cn_verified: {info['channels']} channels / {info['sources']} sources"
+                  f" -> {info['file']}")
+
+    cov = coverage_report(kept.get("cn", []))
+    stats["coverage"] = cov
+    print(f"[final] 必保覆盖 {cov['present']}/{cov['required']} "
+          f"(央视 {cov['cctv']}, 卫视 {cov['satellite']})；missing={cov['missing']}")
+    json.dump(cov, open(os.path.join(WORK, "coverage.json"), "w", encoding="utf-8"),
+              ensure_ascii=False, indent=2)
 
     stats["_meta"] = {
         "generated": now,
         "candidate_channels": len(channels),
-        "dropped_channels_no_valid_source": dropped_channels,
-        "dropped_invalid_sources": dropped_sources,
+        "dropped_channels_no_usable_source": dropped_channels,
+        "dropped_lines": dropped_sources,
+        "line_states": dict(state_count),
         "validated_urls": len(best),
+        "whitelist": len(whitelist) if whitelist is not None else None,
+        "whitelist_built_at": str(wl_built_at) if wl_built_at else None,
+        "whitelist_fresh": wl_fresh,
+        "keep_unverified": KEEP_UNVERIFIED,
     }
     json.dump(stats, open(os.path.join(WORK, "final_stats.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=2)

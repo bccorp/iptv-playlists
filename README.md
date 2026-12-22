@@ -6,48 +6,100 @@
 
 - **汇聚 6 个上游信源**：`iptv-org/iptv`、`vbskycn/iptv`、`hujingguang/ChinaIPTV`、`zhi35/iptv`、`CCSH/IPTV`、`akiralereal/iptv`
 - **按地区分流**：`cn.m3u`（中国）、`asia.m3u`（亚洲）、`eu.m3u`（欧洲）、`us.m3u`（北美），其他地区丢弃
-- **两级树状目录**：国内按「省 / 市」，国外按「洲 / 国家」，通过 `group-title` 中的 `/` 分隔
-- **多源备份与排序**：同一频道多个线路保留为备份；具备 4K / 1080p / FHD 标签的源优先
-- **链路验证**：连接超时 5 秒判为失效；HLS 要求能取到 playlist 和首个视频分片，DASH 要求能取到 MPD；失效线路剔除，剩余线路按时延重排
-- **EPG 嵌入**：在 `#EXTM3U` 中写入 `x-tvg-url`；国内使用 112114 + epg.pw 大陆/港澳台 XMLTV，并按频道名把 `tvg-id` 预对齐到 EPG channel id（约 65% 线路可自动匹配），境外使用 epgshare01 分区域 XMLTV
+- **树状目录**：国内按「央视 / 卫视 / 港澳台 / 省台 / 市台 / 数字付费 / 类型频道」，国外按「洲 / 国家」，通过 `group-title` 中的 `/` 分隔
+- **台名规范化**：`CCTV1`、`CCTV-1 (720p)`、`CCTV1 HD` 归并为同一个 `CCTV-1`，同一频道的不同画质线路互为备份
+- **多源备份与排序**：实测可用 > 近期验证 > 历史可用 > 未验证，同档内按时延、画质排序
+- **链路验证**：连接超时 5 秒判为失效；HLS 要求能取到 playlist 和首个视频分片，DASH 要求能取到 MPD
+- **必保频道覆盖检查**：央视 1–17 / 5+ / 4K / 8K 与 33 家省级卫视每天核对，缺台会打印在运行日志与 `scripts/coverage.json`
+- **EPG 嵌入**：在 `#EXTM3U` 中写入 `x-tvg-url`；国内使用 112114 + epg.pw 大陆/港澳台 XMLTV，并按频道名把 `tvg-id` 预对齐到 EPG channel id，境外使用 epgshare01 分区域 XMLTV
+
+## 分组结构
+
+```
+中国/央视/综合        CCTV-1 … CCTV-17、CCTV-5+
+中国/央视/超高清      CCTV-4K、CCTV-8K
+中国/央视/国际        CGTN 各语种
+中国/教育台           CETV-1 … CETV-4
+中国/卫视/省级        北京卫视 … 兵团卫视（按行政区划序）
+中国/卫视/其他        厦门/海峡/延边/三沙/南方/大湾区/农林/康巴/安多等
+中国/港澳台/香港      凤凰、TVB、ViuTV…
+中国/港澳台/台湾
+中国/港澳台/澳门
+中国/省台/<省>
+中国/市台/<省>/<市>
+中国/数字付费         CHC、风云、睛彩、第一剧场…
+中国/类型频道/…       体育、少儿卡通、影视剧、纪录、戏曲、音乐
+中国/其他             无地域线索的轮播源（剧集、明星专辑等）
+```
+
+分组规则：**先判断「是什么台」（央视/卫视/港澳台/教育/付费）→ 再判断「在哪」（省/市）→ 最后才是「播什么」（类型）**。认不出来的进 `中国/其他`，不再冒充「中央」。
+
+## 线路状态
+
+每条线路带一个状态，写在 `# 备份N` 注释里，排序也按它来：
+
+| 状态 | 含义 | 来源 |
+|---|---|---|
+| 实测可用 | 本轮验证通过，注释里带真实时延 | `validation_results_*.jsonl` |
+| 近期验证 | 白名单内且在 TTL（默认 7 天）以内 | `validated_urls.json.gz` |
+| 历史可用 | 白名单内但已过期，保留但排在后面 | 同上 |
+| 未验证 | 没进过白名单；保留在最后，每个频道最多 `MAX_UNVERIFIED` 条 | — |
+
+白名单不再当硬门禁：不在白名单里的线路不会被丢弃，只是排到同频道最后。
 
 ## 文件说明
 
 | 路径 | 说明 |
-| --- | --- |
-| `cn.m3u` / `asia.m3u` / `eu.m3u` / `us.m3u` | 最终订阅文件，由 workflow 自动生成并提交 |
-| `validated_urls.json.gz` | 已实测可用的 URL 白名单（基线模式使用） |
-| `scripts/aggregate.py` | 抓取 6 个仓库、分类去重、生成两级分组 |
+|---|---|
+| `cn.m3u` | 中国区订阅（含未验证兜底线路，按状态排序） |
+| `cn.verified.m3u` | 中国区严格版：只保留有过验证记录的线路（等价于此前的 `cn.m3u` 口径） |
+| `asia.m3u` / `eu.m3u` / `us.m3u` | 其余分区订阅文件 |
+| `validated_urls.json.gz` | 已验证可用的 URL 白名单（每日刷新） |
+| `validated_urls.meta.json` | 白名单生成时间，用于 TTL 判断 |
+| `scripts/aggregate.py` | 抓取 6 个仓库、分类去重、生成分组 |
+| `scripts/cn_groups.py` | 国内台名规范化 + 分组规则（央视/卫视/港澳台/省市/类型） |
+| `scripts/geo.py` | 国家/省/市映射表，含拼音城市与区县别名 |
 | `scripts/validate.py` | 并发链路验证，记录时延 |
-| `scripts/finalize.py` | 过滤失效线路、按时延排序、嵌入 EPG、输出 m3u |
-| `scripts/geo.py` | 国家 / 省 / 市映射表 |
-| `scripts/check_m3u.py` | 输出文件结构自检 |
+| `scripts/finalize.py` | 线路分档、排序、嵌入 EPG、输出 m3u、必保覆盖统计 |
+| `scripts/update_whitelist.py` | 把本轮验证结果写回白名单 |
+| `scripts/check_m3u.py` | 输出文件结构自检 + 必保频道覆盖检查 |
 | `.github/workflows/update.yml` | 定时任务与自动提交 |
 
 ## 自动刷新
 
-workflow 在 **UTC 09:00（北京时间 17:00）** 每天运行一次；推送 `scripts/**`、workflow、`validated_urls.json.gz` 或 `requirements.txt` 时也会自动触发一次。自动提交带 `[skip ci]`，不会造成循环。
+workflow 在 **UTC 09:00（北京时间 17:00）** 每天运行一次；推送 `scripts/**`、workflow、`validated_urls*.json*` 或 `requirements.txt` 时也会自动触发一次。自动提交带 `[skip ci]`，不会造成循环。
 
-由于 GitHub 官方 runner 在境外，用它验证中国内地 IPTV 源会误杀大量可用线路，因此默认使用 `baseline` 模式：只输出白名单中已验证过的链接。可在仓库 Variables 中设置 `VALIDATION_MODE` 切换：
+由于 GitHub 官方 runner 在境外，用它验证中国内地 IPTV 源会误杀大量可用线路，因此默认使用 `baseline` 模式：不实时验证中国源，改用仓库内的白名单做「已知可用」参考。可在仓库 Variables 中设置 `VALIDATION_MODE` 切换：
 
-- `baseline`（默认）：使用 `validated_urls.json.gz` 白名单，最稳
+- `baseline`（默认）：使用 `validated_urls.json.gz`，最稳
 - `overseas`：只验证亚洲 / 欧洲 / 北美，中国源不验证
 - `full`：全量验证（中国源会大量误杀）
 - `skip`：不验证，会保留失效链接
 
+`overseas` / `full` 模式会把本轮验证结果写回 `validated_urls.json.gz`（`full` 为整体重建），白名单因此能自我更新；`validated_urls.meta.json` 记录生成时间，超过 `WHITELIST_TTL_DAYS`（默认 7 天）的条目会降级为「历史可用」而不是继续当成已验证。
+
 若需每天全量准确验证，建议把 workflow 的 `runs-on` 改为部署在中国大陆的 `self-hosted` runner。
+
+可用环境变量（workflow 里已给默认值）：
+
+| 变量 | 默认 | 作用 |
+|---|---|---|
+| `KEEP_UNVERIFIED` | `1` | 保留未验证线路（`0` 则退回只输出验证过的线路） |
+| `MAX_UNVERIFIED` | `3` | 每个频道最多保留几条未验证线路 |
+| `WHITELIST_TTL_DAYS` | `7` | 白名单有效期 |
+| `COVERAGE_GATE` | `warn` | 设为 `enforce` 时，必保频道缺失会让 CI 失败 |
 
 ## 订阅地址
 
 仓库为公开仓库，播放器直接填 raw 链接即可（把 `<owner>` / `<repo>` 替换为实际值）：
 
 ```
-https://raw.githubusercontent.com/<owner>/<repo>/main/cn.m3u
+https://raw.githubusercontent.com/<owner>/<repo>/main/cn.m3u            # 完整版（含未验证兜底）
+https://raw.githubusercontent.com/<owner>/<repo>/main/cn.verified.m3u   # 严格版（只留验证过的线路）
 https://raw.githubusercontent.com/<owner>/<repo>/main/asia.m3u
 https://raw.githubusercontent.com/<owner>/<repo>/main/eu.m3u
 https://raw.githubusercontent.com/<owner>/<repo>/main/us.m3u
 ```
-
 若播放器缓存，可在末尾追加 `?t=20260101` 之类的参数强制刷新。
 
 ## xTeVe 自动匹配
@@ -60,11 +112,11 @@ https://gitee.com/taksssss/tv/raw/main/epg/epgpw_cn.xml.gz
 https://gitee.com/taksssss/tv/raw/main/epg/epgpw_hk.xml.gz
 https://gitee.com/taksssss/tv/raw/main/epg/epgpw_tw.xml.gz
 ```
-
 已有 active 映射不会被覆盖；如需让旧频道重新匹配，在 Mapping → Bulk Edit 中取消激活并清空分配，再触发更新重建。`tvg-id-orig` 保留了原始 id 便于核对。
 
 ## 说明
 
 - GitHub 定时任务可能延迟数分钟；仓库连续 60 天无活动会自动停用调度。
 - raw 链接有约几分钟的 CDN 缓存，刚刷新后可能不会立刻生效。
+- `cn.m3u` 含未验证兜底线路（同一频道的实测线路永远排在前面），在意纯净度请用 `cn.verified.m3u`。
 - 本项目仅聚合公开信源，不提供任何内容托管；请遵守所在地法律法规。

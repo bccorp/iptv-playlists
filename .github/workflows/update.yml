@@ -11,6 +11,7 @@ on:
       - 'scripts/**'
       - '.github/workflows/update.yml'
       - 'validated_urls.json.gz'
+      - 'validated_urls.meta.json'
       - 'requirements.txt'
 
 permissions:
@@ -19,6 +20,13 @@ permissions:
 concurrency:
   group: iptv-playlist-refresh
   cancel-in-progress: false
+
+env:
+  # 线路三档：实测 > 近期验证 > 历史可用 > 未验证；未验证线路保留但排在最后
+  KEEP_UNVERIFIED: '1'
+  MAX_UNVERIFIED: '3'
+  # 白名单超过这么多天就降级为「历史可用」，不再当成已验证
+  WHITELIST_TTL_DAYS: '7'
 
 jobs:
   refresh:
@@ -45,7 +53,7 @@ jobs:
         run: |
           case "$VALIDATION_MODE" in
             full)
-              echo "Validating all regions from GitHub runner"
+              echo "Validating all regions from runner"
               VAL_MODE=direct python scripts/validate.py
               ;;
             overseas)
@@ -63,16 +71,35 @@ jobs:
               ;;
           esac
 
+      # 把本轮验证结果沉淀进白名单，否则基线模式永远在用一张越来越旧的快照
+      - name: Refresh whitelist from this run
+        if: vars.VALIDATION_MODE == 'full' || vars.VALIDATION_MODE == 'overseas'
+        env:
+          WHITELIST_REBUILD: ${{ vars.VALIDATION_MODE == 'full' && '1' || '0' }}
+        run: python scripts/update_whitelist.py
+
       - name: Finalize playlists with EPG
         run: |
           python scripts/finalize.py
           python scripts/check_m3u.py cn.m3u asia.m3u eu.m3u us.m3u
 
+      - name: Coverage summary
+        if: always()
+        run: |
+          if [ -f scripts/coverage.json ]; then
+            echo '### 必保频道覆盖' >> "$GITHUB_STEP_SUMMARY"
+            echo '```' >> "$GITHUB_STEP_SUMMARY"
+            cat scripts/coverage.json >> "$GITHUB_STEP_SUMMARY"
+            echo '```' >> "$GITHUB_STEP_SUMMARY"
+          fi
+
       - name: Commit refreshed playlists
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add cn.m3u asia.m3u eu.m3u us.m3u
+          for f in cn.m3u cn.verified.m3u asia.m3u eu.m3u us.m3u validated_urls.json.gz validated_urls.meta.json; do
+            [ -f "$f" ] && git add "$f"
+          done
           if git diff --cached --quiet; then
             echo "No changes to commit"
           else
