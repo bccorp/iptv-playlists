@@ -2,11 +2,12 @@
 """汇聚 6 个 IPTV 信源 -> 4 个分区 m3u（验证前草稿）"""
 import json, os, re, sys, time, urllib.request, urllib.parse
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from collections import defaultdict
+from collections import Counter, defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from geo import (CODE_REGION, COUNTRY_CN, REGION_CN, PROVINCES, CITY_PROVINCE,
                  EN_PROVINCE, KEYWORD_COUNTRY)
+from cn_groups import canonical, cn_group, is_foreign, is_junk
 
 WORK = os.path.dirname(os.path.abspath(__file__))
 JSD = "https://cdn.jsdelivr.net/gh/"
@@ -82,15 +83,20 @@ def ensure_repo_tree():
 def parse_m3u(text, origin, code=None):
     out = []
     extinf = None
+    extgrp = ""
     for raw in text.splitlines():
         line = raw.strip()
-        if line.startswith("#EXTINF:"):
+        if line.startswith("#EXTGRP:"):
+            extgrp = line[len("#EXTGRP:"):].strip()
+        elif line.startswith("#EXTINF:"):
             info = line[len("#EXTINF:"):]
             if "," in info:
                 attrs_part, name = info.rsplit(",", 1)
             else:
                 attrs_part, name = info, ""
             attrs = dict(re.findall(r'([\w\-]+)="([^"]*)"', attrs_part))
+            if not attrs.get("group-title") and extgrp:
+                attrs["group-title"] = extgrp   # 部分清单用 #EXTGRP 代替 group-title
             extinf = {"name": name.strip(), "attrs": attrs}
         elif line and not line.startswith("#") and extinf and line.lower().startswith(("http://", "https://")):
             e = dict(extinf)
@@ -122,10 +128,18 @@ def norm_name(s):
 
 
 def find_country(text):
+    """按台标关键词判断洲/国；英文短词按词边界匹配，避免 mbc/sbs 之类误命中。"""
     t = text.lower()
     for keys, region, country in KEYWORD_COUNTRY:
         for k in keys:
-            if k in t:
+            k = k.strip()
+            if not k:
+                continue
+            if k.isascii() and len(k) <= 4:
+                hit = re.search(rf"(?<![a-z]){re.escape(k)}(?![a-z])", t)
+            else:
+                hit = k in t
+            if hit:
                 return region, country
     return None
 
@@ -152,29 +166,9 @@ def city_from(text, province):
 
 def make_group(region, code, name, group, origin):
     if region == "cn":
-        prov = province_from(group) or province_from(name)
-        if code in ("hk", "mo", "tw"):
-            prov = COUNTRY_CN[code]
-        if not prov and any(k in name for k in ("香港", "澳门", "台湾")):
-            prov = province_from(name)
-        if not prov and "港澳台" in group:
-            # 名称无明确地区，放在港澳台/其他
-            return "中国/中国港澳台/其他"
-        if not prov:
-            # 央视/卫视/分类频道
-            if "卫星" in group or "卫视" in name or group == "卫视频道":
-                sub = "卫视"
-            elif "央视" in group or "CCTV" in name.upper() or group == "央视频道":
-                sub = "央视"
-            elif group and group not in ("默认", "Default", "其他"):
-                sub = group[:12]
-            else:
-                sub = "央视与卫视"
-            return f"中国/中央/{sub}"
-        city = city_from(name, prov)
-        if city:
-            return f"中国/{prov}/{city}"
-        return f"中国/{prov}/省级频道"
+        # 国内统一交给 cn_groups.cn_group：央视/卫视/港澳台/省台/市台/类型频道
+        g, _kind = cn_group(name, group, code)
+        return g or "中国/其他"
     # 洲/国两级
     country = COUNTRY_CN.get(code)
     if not country:
@@ -186,25 +180,45 @@ def make_group(region, code, name, group, origin):
 def classify(e):
     code = (e.get("code") or "").lower().split("_")[0]
     region = CODE_REGION.get(code)
-    text = e["name"] + " " + e["attrs"].get("group-title", "")
+    name = e["name"]
+    group = e["attrs"].get("group-title", "")
+    text = name + " " + group
+
+    if is_junk(name):
+        e["drop"] = "junk"
+        return None
+
     if not region:
-        if re.search(r"[\u4e00-\u9fff]", text):
+        if is_foreign(name):
+            # 境外台混在国内清单里：按台标重新归属，认不出来就丢弃
+            found = find_country(name)
+            if not found:
+                e["drop"] = "foreign"
+                return None
+            region = found[0]
+        elif re.search(r"[\u4e00-\u9fff]", text):
             region = "cn"
         else:
             found = find_country(text)
             region = found[0] if found else None
+
     if not region:
+        e["drop"] = "region"
         return None
+
     e["region"] = region
-    e["group"] = make_group(region, code, e["name"], e["attrs"].get("group-title", ""), e["origin"])
+    e["group"] = make_group(region, code, name, group, e["origin"])
+    e["canon"] = canonical(name)
+    if region == "cn" and e["group"] == "中国/其他" and is_foreign(e["canon"]):
+        e["drop"] = "foreign"
+        return None
     e["quality"] = quality_score(e["name"] + " " + " ".join(e["attrs"].values()) + " " + e["url"])
-    e["key"] = (region, norm_name(e["name"]))
+    # 去重键用「规范台名」：CCTV1 / CCTV-1 (720p) / CCTV1 HD 属于同一个频道
+    e["key"] = (region, e["canon"])
     return e
 
 
-def main():
-    ensure_repo_tree()
-    tree = json.load(open(os.path.join(WORK, "repo_tree.json"), encoding="utf-8"))
+def collect_tasks(tree):
     tasks = []
 
     # 1) iptv-org: 目标洲/国家的所有分国家文件
@@ -232,11 +246,12 @@ def main():
         tasks.append((p, "CCSH", None))
     for p in ["IPTV.m3u", "IPTV-overseas.m3u", "from-the-web/from-the-web.m3u"]:
         tasks.append((p, "akiralereal", None))
+    return tasks
 
-    print(f"[fetch] {len(tasks)} files from 6 repos", flush=True)
-    entries = []
-    failed = []
-    with ThreadPoolExecutor(max_workers=16) as ex:
+
+def fetch_all(tasks, workers=16):
+    entries, failed = [], []
+    with ThreadPoolExecutor(max_workers=workers) as ex:
         futs = {ex.submit(fetch, SOURCES[src] + p): (p, src, code) for p, src, code in tasks}
         for i, fut in enumerate(as_completed(futs), 1):
             p, src, code = futs[fut]
@@ -246,18 +261,23 @@ def main():
                 failed.append((src, p, str(e)[:100]))
             if i % 25 == 0:
                 print(f"  fetched {i}/{len(tasks)}, entries={len(entries)}", flush=True)
+    return entries, failed
 
-    print(f"[parse] raw entries={len(entries)}, failed files={len(failed)}", flush=True)
-    for f in failed[:20]:
-        print("  FAILED", f)
 
-    ok = [e for e in entries if classify(e)]
-    print(f"[classify] kept={len(ok)} dropped={len(entries)-len(ok)}", flush=True)
+def build_pool(entries, out_path=None):
+    """分类 + 去重 + 聚合，产出 channels_raw.json（供 validate/finalize 使用）。"""
+    ok, drops = [], Counter()
+    for e in entries:
+        if classify(e):
+            ok.append(e)
+        else:
+            drops[e.get("drop", "unknown")] += 1
+    print(f"[classify] kept={len(ok)} dropped={len(entries)-len(ok)} "
+          f"reasons={dict(drops)}", flush=True)
 
-    # 去重：URL 全局唯一；同频道多源聚合
     seen_urls = set()
     channels = defaultdict(list)
-    region_count = defaultdict(int)
+    region_count = Counter()
     for e in ok:
         u = e["url"].strip()
         if not u or u in seen_urls:
@@ -269,21 +289,41 @@ def main():
     print(f"[dedup] unique urls={len(seen_urls)}, channels={len(channels)}", flush=True)
     print("  by region:", dict(region_count), flush=True)
 
-    # 写中间 JSON 供验证阶段使用
     payload = []
     for key, srcs in channels.items():
         srcs.sort(key=lambda x: (-x["quality"], x["origin"]))
         payload.append({
-            "region": key[0], "name": srcs[0]["name"], "key": list(key),
+            "region": key[0],
+            "name": srcs[0]["canon"],          # 展示名用规范名，避免 "(720p)" 堆在台名里
+            "key": list(key),
             "group": srcs[0]["group"],
+            "canon": srcs[0]["canon"],
             "sources": [{
                 "url": s["url"], "origin": s["origin"], "quality": s["quality"],
                 "name": s["name"], "attrs": s["attrs"],
             } for s in srcs],
         })
-    with open(os.path.join(WORK, "channels_raw.json"), "w", encoding="utf-8") as f:
+    payload.sort(key=lambda c: (c["region"], c["group"], c["name"]))
+
+    path = out_path or os.path.join(WORK, "channels_raw.json")
+    with open(path, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=1)
-    print("[write] channels_raw.json", flush=True)
+    print(f"[write] {os.path.basename(path)} channels={len(payload)}", flush=True)
+    return payload
+
+
+def main():
+    ensure_repo_tree()
+    tree = json.load(open(os.path.join(WORK, "repo_tree.json"), encoding="utf-8"))
+    tasks = collect_tasks(tree)
+    print(f"[fetch] {len(tasks)} files from 6 repos", flush=True)
+
+    entries, failed = fetch_all(tasks)
+    print(f"[parse] raw entries={len(entries)}, failed files={len(failed)}", flush=True)
+    for f in failed[:20]:
+        print("  FAILED", f)
+
+    build_pool(entries)
 
 
 if __name__ == "__main__":
