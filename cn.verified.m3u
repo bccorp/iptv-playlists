@@ -1,11 +1,11 @@
 #EXTM3U x-tvg-url="https://gitee.com/taksssss/tv/raw/main/epg/112114.xml.gz,https://gitee.com/taksssss/tv/raw/main/epg/epgpw_cn.xml.gz,https://gitee.com/taksssss/tv/raw/main/epg/epgpw_hk.xml.gz,https://gitee.com/taksssss/tv/raw/main/epg/epgpw_tw.xml.gz,https://cdn.jsdelivr.net/gh/CCSH/IPTV@main/e.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz"
 # 中国电视直播 — cn.verified.m3u
-# 生成时间: 2026-12-22 03:38:00
+# 生成时间: 2026-12-22 16:23:58
 # 信源: iptv-org/iptv, vbskycn/iptv, hujingguang/ChinaIPTV, zhi35/iptv, CCSH/IPTV, akiralereal/iptv
 # 目录: 央视/卫视/港澳台/省台/市台/数字付费/类型频道；group-title 以 / 分隔，播放器可显示为树状分组
 # 线路: 只保留有过验证记录的线路（本轮实测/近期验证/历史白名单），未验证线路已剔除
 # EPG: https://gitee.com/taksssss/tv/raw/main/epg/112114.xml.gz,https://gitee.com/taksssss/tv/raw/main/epg/epgpw_cn.xml.gz,https://gitee.com/taksssss/tv/raw/main/epg/epgpw_hk.xml.gz,https://gitee.com/taksssss/tv/raw/main/epg/epgpw_tw.xml.gz,https://cdn.jsdelivr.net/gh/CCSH/IPTV@main/e.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz
-# 统计: 200 个频道 / 287 条线路（实测 0 条，未验证 0 条）
+# 统计: 200 个频道 / 286 条线路（实测 0 条，未验证 0 条）
 
 
 # ==================== 中国/央视/综合 ====================
@@ -84,11 +84,11 @@ http://61.138.99.166:10080/hls/17/index.m3u8
 http://39.165.39.49:85/tsfile/live/1090_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="545954" tvg-name="CETV2" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV2.png" group-title="中国/教育台" tvg-id-orig="CETV2",CETV2
 http://183.11.239.36:808/hls/78/index.m3u8
+# 备份1 | 历史可用(白名单已过期) | 时延 - | 画质 SD | 来源 CCSH
+#EXTINF:-1 tvg-id="545954" tvg-name="CETV2" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV2.png" group-title="中国/教育台" tvg-id-orig="CETV2",CETV2
+http://114.254.36.150:8888/rtp/239.3.1.54:4120
 #EXTINF:-1 tvg-id="545956" tvg-name="CETV4" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV4.png" group-title="中国/教育台" tvg-id-orig="CETV4",CETV4
 http://183.11.239.36:808/hls/79/index.m3u8
-# 备份1 | 历史可用(白名单已过期) | 时延 - | 画质 SD | 来源 CCSH
-#EXTINF:-1 tvg-id="545956" tvg-name="CETV4" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV4.png" group-title="中国/教育台" tvg-id-orig="CETV4",CETV4
-http://61.138.99.166:10080/hls/19/index.m3u8
 
 # ==================== 中国/卫视/省级 ====================
 #EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",天津卫视
@@ -127,8 +127,8 @@ http://183.11.239.36:808/hls/124/index.m3u8
 http://58.56.162.102:4466/newlive/live/hls/45/live.m3u8
 #EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%94%98%E8%82%83%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",甘肃卫视
 http://183.11.239.36:808/hls/119/index.m3u8
-# 备份1 | 历史可用(白名单已过期) | 时延 - | 画质 SD | 来源 vbskycn
-#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/甘肃卫视.png" group-title="中国/卫视/省级" tvg-id-orig="14",甘肃卫视
+# 备份1 | 历史可用(白名单已过期) | 时延 - | 画质 SD | 来源 CCSH
+#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%94%98%E8%82%83%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",甘肃卫视
 http://218.13.170.98:9901/tsfile/live/0141_1.m3u8
 #EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",三沙卫视
 http://221.226.51.220:50081/newlive/live/hls/38/live.m3u8
@@ -367,7 +367,7 @@ https://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8
 # 备份2 | 历史可用(白名单已过期) | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="浙江新闻" tvg-name="浙江新闻" tvg-logo="" group-title="中国/省台/浙江省",浙江新闻
 https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
-# 备份3 | 历史可用(白名单已过期) | 时延 - | 画质 1080p/FHD | 来源 zhi35
+# 备份3 | 历史可用(白名单已过期) | 时延 - | 画质 1080p/FHD | 来源 vbskycn
 #EXTINF:-1 tvg-id="浙江新闻频道" tvg-name="浙江新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江新闻.png" group-title="中国/省台/浙江省",浙江新闻
 https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8?
 # 备份4 | 历史可用(白名单已过期) | 时延 - | 画质 SD | 来源 CCSH
@@ -375,7 +375,7 @@ https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8?
 http://124.90.45.52:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="浙江民生" tvg-name="浙江民生" tvg-logo="" group-title="中国/省台/浙江省",浙江民生
 https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
-# 备份1 | 历史可用(白名单已过期) | 时延 - | 画质 1080p/FHD | 来源 zhi35
+# 备份1 | 历史可用(白名单已过期) | 时延 - | 画质 1080p/FHD | 来源 vbskycn
 #EXTINF:-1 tvg-id="浙江民生" tvg-name="浙江民生" tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江民生.png" group-title="中国/省台/浙江省",浙江民生
 https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8?
 #EXTINF:-1 tvg-id="浙江民生休闲" tvg-name="浙江民生休闲" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%99%E6%B1%9F%E6%B0%91%E7%94%9F%E4%BC%91%E9%97%B2.png" group-title="中国/省台/浙江省",浙江民生休闲
@@ -468,11 +468,6 @@ http://222.179.155.21:1935/ch0.m3u8
 http://183.64.215.48:1002/1.m3u8
 #EXTINF:-1 tvg-id="璧山综合" tvg-name="璧山综合" tvg-logo="https://livecdn.zbds.org/logo/璧山综合.png" group-title="中国/省台/重庆市",璧山综合
 http://222.179.42.129:8181/hls1.m3u8
-#EXTINF:-1 tvg-id="荣昌综合" tvg-name="荣昌综合" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%8D%A3%E6%98%8C%E7%BB%BC%E5%90%88.png" group-title="中国/省台/重庆市",荣昌综合
-http://183.64.181.25:40023/rongchang01.m3u8?zzhongqd
-# 备份1 | 历史可用(白名单已过期) | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="荣昌综合" tvg-name="荣昌综合" tvg-logo="" group-title="中国/省台/重庆市",荣昌综合
-http://183.64.181.25:40023/rongchang01.m3u8
 #EXTINF:-1 tvg-id="重庆汽摩" tvg-name="重庆汽摩" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%87%8D%E5%BA%86%E6%B1%BD%E6%91%A9.png" group-title="中国/省台/重庆市",重庆汽摩
 http://183.64.181.25:40023/rongchang01.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 # 备份1 | 历史可用(白名单已过期) | 时延 - | 画质 SD | 来源 CCSH
@@ -764,6 +759,8 @@ https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
 https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8
 #EXTINF:-1 tvg-id="朝鲜中央台" tvg-name="朝鲜中央台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%9C%9D%E9%B2%9C%E4%B8%AD%E5%A4%AE%E5%8F%B0.png" group-title="中国/其他",朝鲜中央台
 http://119.77.96.184:1935/chn05/chn05/chunklist_w644291506.m3u8
+#EXTINF:-1 tvg-id="荣昌综合" tvg-name="荣昌综合" tvg-logo="" group-title="中国/其他",荣昌综合
+http://183.64.181.25:40023/rongchang01.m3u8
 #EXTINF:-1 tvg-id="萬州三峽移民" tvg-name="萬州三峽移民" tvg-logo="" group-title="中国/其他",萬州三峽移民
 http://123.146.162.24:8017/c2F0hmi/1000/live.m3u8
 #EXTINF:-1 tvg-id="蕭山生活频道" tvg-name="蕭山生活频道" tvg-logo="" group-title="中国/其他",蕭山生活频道
