@@ -56,12 +56,14 @@
 | `asia.m3u` / `eu.m3u` / `us.m3u` | 其余分区订阅文件 |
 | `validated_urls.json.gz` | 已验证可用的 URL 白名单（每日刷新） |
 | `validated_urls.meta.json` | 白名单生成时间，用于 TTL 判断 |
+| `blocked_hosts.json` | 通配回吐主机黑名单（`audit_hosts.py` 生成），这些主机上的线路一律剔除 |
 | `scripts/aggregate.py` | 抓取 6 个仓库、分类去重、生成分组 |
 | `scripts/cn_groups.py` | 国内台名规范化 + 分组规则（央视/卫视/港澳台/省市/类型） |
 | `scripts/geo.py` | 国家/省/市映射表，含拼音城市与区县别名 |
 | `scripts/validate.py` | 并发链路验证：连通性 + 内容体检（假活源、同流去重），记录时延 |
 | `scripts/finalize.py` | 线路分档、排序、嵌入 EPG、输出 m3u、必保覆盖统计 |
 | `scripts/update_whitelist.py` | 把本轮验证结果写回白名单 |
+| `scripts/audit_hosts.py` | 审计候选主机，把通配回吐站点写进 `blocked_hosts.json` |
 | `scripts/check_m3u.py` | 输出文件结构自检 + 必保频道覆盖检查 |
 | `.github/workflows/update.yml` | 定时任务与自动提交 |
 
@@ -95,6 +97,16 @@ workflow 在 **UTC 09:00（北京时间 17:00）** 每天运行一次；推送 `
 `shared-stream` 只在**跨频道**时生效：同一频道的多条备份线路命中同一路流属于正常情况，不会被误判。
 
 每轮体检会写出 `scripts/validation_stats_<mode>.json`（失败原因分布、探测到多少台通配主机）和 `scripts/stream_duplicates_<mode>.json`（哪些台名共用了一路流），这两个文件只用于排查，不提交。
+
+### 主机黑名单：blocked_hosts.json
+
+上面这些判定只在**真的跑了 `validate.py`** 的模式（`full` / `overseas`）下生效。仓库默认的 `baseline` 模式不跑验证，只按 `validated_urls.json.gz` 排序，所以坏站点会继续留在清单里（也会进 `cn.verified.m3u`）。
+
+为了让坏站点在任何模式下都进不来，`scripts/audit_hosts.py` 会独立审计候选主机并维护 `blocked_hosts.json`：对**同一主机用两个不同的随机文件名**各请求一次，两次都返回 200 + 可解析且至少含一个分片的 m3u8，才认定该主机是通配回吐站点。`finalize.py` 会直接剔除这些主机上的所有线路，`cn.m3u` 和 `cn.verified.m3u` 都生效。
+
+workflow 在聚合之后就会跑这一步，结果随每日提交一起更新；主机恢复正常后，下一次审计不再命中，会自动从名单里移除。
+
+误伤时把主机名加进 `blocked_hosts.json` 的 `allow` 数组即可（`allow` 里的主机永不拉黑）。
 
 可用环境变量（workflow 里已给默认值）：
 

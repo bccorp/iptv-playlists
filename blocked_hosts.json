@@ -1,0 +1,9 @@
+{
+ "note": "catchall = 任意路径都返回同一份 playlist 的站点，所有频道名实际是同一路流，直接剔除",
+ "generated_at": "2026-12-23T16:33:14",
+ "hosts": {
+  "173.208.212.130:8181": "catchall",
+  "wtvlive.b-cdn.net": "catchall"
+ },
+ "allow": []
+}

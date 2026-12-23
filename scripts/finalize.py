@@ -10,6 +10,7 @@
   4. 统计里输出必保频道覆盖率，缺台不再靠人肉发现。
 """
 import json, os, gzip, datetime, collections, re, sys
+from urllib.parse import urlsplit
 
 WORK = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(WORK)
@@ -190,16 +191,40 @@ def load_skipped_regions():
     return set()
 
 
-def collect(channels, best, whitelist, wl_fresh, skipped):
+def load_blocked_hosts():
+    """blocked_hosts.json 里列出的主机一律不用：它们是「任意路径都回吐同一份 playlist」的站点，
+    所有频道名实际是同一路流（常见表现就是每个台都在播同一个广告）。"""
+    path = os.environ.get("BLOCKED_HOSTS_FILE") or os.path.join(ROOT, "blocked_hosts.json")
+    if not os.path.exists(path):
+        return set()
+    try:
+        d = json.load(open(path, encoding="utf-8"))
+    except Exception:
+        return set()
+    return {h.lower() for h, why in (d.get("hosts") or {}).items() if why}
+
+
+def host_of(url):
+    try:
+        return urlsplit(url).netloc.lower()
+    except Exception:
+        return ""
+
+
+def collect(channels, best, whitelist, wl_fresh, skipped, blocked=None):
     """给每条线路打状态标签，并按「实测 > 近期验证 > 未验证」排序。"""
+    blocked = blocked or set()
     kept = collections.defaultdict(list)
-    dropped_channels = dropped_sources = 0
+    dropped_channels = dropped_sources = blocked_sources = 0
     state_count = collections.Counter()
 
     for ch in channels:
         srcs = []
         for s in ch["sources"]:
             url = s["url"]
+            if blocked and host_of(url) in blocked:
+                blocked_sources += 1
+                continue
             if url in best:
                 state, lat = "verified", best[url]
             elif whitelist and url in whitelist:
@@ -230,7 +255,7 @@ def collect(channels, best, whitelist, wl_fresh, skipped):
             state_count[s["state"]] += 1
         kept[ch["region"]].append((ch, limited))
 
-    return kept, dropped_channels, dropped_sources, state_count
+    return kept, dropped_channels, dropped_sources, blocked_sources, state_count
 
 
 def ordered(items):
@@ -323,16 +348,18 @@ def main():
     whitelist, wl_built_at = load_whitelist()
     wl_fresh = whitelist_is_fresh(wl_built_at)
     skipped = load_skipped_regions()
+    blocked = load_blocked_hosts()
     print(f"[final] validated urls: {len(best)}, whitelist: "
           f"{len(whitelist) if whitelist is not None else 'off'}"
           f"（built_at={wl_built_at}, fresh={wl_fresh}, ttl={WL_TTL_DAYS}d）, "
           f"keep_unverified={KEEP_UNVERIFIED}, max_unverified={MAX_UNVERIFIED}, "
-          f"skipped={sorted(skipped)}")
+          f"blocked_hosts={len(blocked)}, skipped={sorted(skipped)}")
 
-    kept, dropped_channels, dropped_sources, state_count = collect(
-        channels, best, whitelist, wl_fresh, skipped)
+    kept, dropped_channels, dropped_sources, blocked_sources, state_count = collect(
+        channels, best, whitelist, wl_fresh, skipped, blocked)
     print(f"[final] line states: {dict(state_count)}; "
-          f"dropped channels={dropped_channels}, dropped lines={dropped_sources}")
+          f"dropped channels={dropped_channels}, dropped lines={dropped_sources}, "
+          f"blocked(假活主机) lines={blocked_sources}")
 
     now = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     if whitelist is not None:
@@ -375,6 +402,8 @@ def main():
         "candidate_channels": len(channels),
         "dropped_channels_no_usable_source": dropped_channels,
         "dropped_lines": dropped_sources,
+        "blocked_lines_catchall_host": blocked_sources,
+        "blocked_hosts": len(blocked),
         "line_states": dict(state_count),
         "validated_urls": len(best),
         "whitelist": len(whitelist) if whitelist is not None else None,
