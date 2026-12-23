@@ -59,7 +59,7 @@
 | `scripts/aggregate.py` | 抓取 6 个仓库、分类去重、生成分组 |
 | `scripts/cn_groups.py` | 国内台名规范化 + 分组规则（央视/卫视/港澳台/省市/类型） |
 | `scripts/geo.py` | 国家/省/市映射表，含拼音城市与区县别名 |
-| `scripts/validate.py` | 并发链路验证，记录时延 |
+| `scripts/validate.py` | 并发链路验证：连通性 + 内容体检（假活源、同流去重），记录时延 |
 | `scripts/finalize.py` | 线路分档、排序、嵌入 EPG、输出 m3u、必保覆盖统计 |
 | `scripts/update_whitelist.py` | 把本轮验证结果写回白名单 |
 | `scripts/check_m3u.py` | 输出文件结构自检 + 必保频道覆盖检查 |
@@ -80,6 +80,22 @@ workflow 在 **UTC 09:00（北京时间 17:00）** 每天运行一次；推送 `
 
 若需每天全量准确验证，建议把 workflow 的 `runs-on` 改为部署在中国大陆的 `self-hosted` runner。
 
+### 线路体检：能播 ≠ 播的是这个台
+
+有一类源不是"失效"而是"假活"：HTTP 200、playlist 结构合法、客户端确实能出画面，但所有台名指向同一路流，画面往往是推广片或广告循环。`validate.py` 除了连通性，还会拦掉这几种：
+
+| 判定 | 命中条件 | 典型成因 |
+|---|---|---|
+| `bad-host(catchall)` | 对该主机随便请求一个不存在的 `*.m3u8`，仍返回合法 playlist | 废弃/未配置的转发面板，vhost 把所有路径映射到同一份滚动 playlist |
+| `playlist-loop(n)` | 分片位置连续 `n` 次返回 playlist，始终拿不到媒体 | 同上，或 CDN 链式 playlist 中断 |
+| `segment-too-small(Nb)` | 分片小于 `VAL_MIN_SEG` 字节 | 用几百字节的占位页冒充 `.ts` |
+| `segment-not-media(...)` | 分片既没有 TS 同步字节，也不是 fMP4/音频 | 错误页、JSON、跳转页 |
+| `shared-stream(kch)` | 不同频道名的首个分片内容指纹相同 | 同一路流被贴上多个台名 |
+
+`shared-stream` 只在**跨频道**时生效：同一频道的多条备份线路命中同一路流属于正常情况，不会被误判。
+
+每轮体检会写出 `scripts/validation_stats_<mode>.json`（失败原因分布、探测到多少台通配主机）和 `scripts/stream_duplicates_<mode>.json`（哪些台名共用了一路流），这两个文件只用于排查，不提交。
+
 可用环境变量（workflow 里已给默认值）：
 
 | 变量 | 默认 | 作用 |
@@ -88,6 +104,9 @@ workflow 在 **UTC 09:00（北京时间 17:00）** 每天运行一次；推送 `
 | `MAX_UNVERIFIED` | `3` | 每个频道最多保留几条未验证线路 |
 | `WHITELIST_TTL_DAYS` | `7` | 白名单有效期 |
 | `COVERAGE_GATE` | `warn` | 设为 `enforce` 时，必保频道缺失会让 CI 失败 |
+| `VAL_CATCHALL` | `1` | 每台主机发一个随机路径探针，识别通配回吐站点 |
+| `VAL_MIN_SEG` | `4096` | 分片小于该字节数视为占位页，判为不可用 |
+| `VAL_SDT` | `0` | 解析 TS 的 SDT 台名，只记录不否决；每条要多下约 0.5MB |
 
 ## 订阅地址
 

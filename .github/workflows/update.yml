@@ -27,6 +27,11 @@ env:
   MAX_UNVERIFIED: '3'
   # 白名单超过这么多天就降级为「历史可用」，不再当成已验证
   WHITELIST_TTL_DAYS: '7'
+  # 验证阶段的内容级体检：通配回吐站点、分片体积、同流去重
+  VAL_CATCHALL: '1'
+  VAL_MIN_SEG: '4096'
+  # 读 TS 里 SDT 台名（软信号，只记录不否决）；每条约多下 0.5MB，默认关闭
+  VAL_SDT: '0'
 
 jobs:
   refresh:
