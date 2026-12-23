@@ -128,6 +128,10 @@ def is_junk(name):
         return True
     if JUNK_RE.match(s):
         return True
+    # 只有台系前缀没有编号（"CCTV-"、"CCTV"、"央视"）：无法归属任何频道，且会
+    # 在排序里挤进央视区块最前面，直接丢掉
+    if re.match(r"^(cctv|央视|中央电视台)[-\s]*$", s, re.I):
+        return True
     return s.lower() in JUNK_NAMES
 
 
@@ -208,6 +212,17 @@ def cctv_sort_key(canon_name):
     if not m:
         return (99, 0)
     return (int(m.group(1)), 1 if m.group(2) else 0)
+
+
+# 必保频道：这些台缺了就算回归。放在这里是为了 validate/finalize/报告共用同一份名单
+MUST_CCTV = [f"CCTV-{i}" for i in range(1, 18)] + ["CCTV-5+", "CCTV-4K", "CCTV-8K"]
+MUST_SAT = ["北京卫视", "东方卫视", "天津卫视", "重庆卫视", "河北卫视", "山西卫视",
+            "内蒙古卫视", "辽宁卫视", "吉林卫视", "黑龙江卫视", "江苏卫视", "浙江卫视",
+            "安徽卫视", "东南卫视", "江西卫视", "山东卫视", "河南卫视", "湖北卫视",
+            "湖南卫视", "广东卫视", "广西卫视", "海南卫视", "四川卫视", "贵州卫视",
+            "云南卫视", "西藏卫视", "陕西卫视", "甘肃卫视", "青海卫视", "宁夏卫视",
+            "新疆卫视", "深圳卫视", "兵团卫视"]
+MUST_ALL = set(MUST_CCTV) | set(MUST_SAT)
 
 
 # 一级目录顺序：先「是什么台」，再「在哪」，最后「播什么」

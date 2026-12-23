@@ -21,6 +21,17 @@ ROOT = os.path.dirname(WORK)
 TARGET = os.environ.get("VALID_URLS_FILE") or os.path.join(ROOT, "validated_urls.json.gz")
 REBUILD = os.environ.get("WHITELIST_REBUILD") == "1"
 
+# 与网络位置无关、可以据此把线路从白名单里剔掉的失败原因
+PRUNABLE_REASONS = (
+    "segment-404", "not-media", "segment-too-small", "vod-not-live",
+    "shared-stream", "bad-host", "playlist-loop", "playlist no segment",
+)
+
+
+def prunable(reason):
+    r = str(reason or "")
+    return any(r.startswith(p) for p in PRUNABLE_REASONS)
+
 
 def load_old():
     if REBUILD or not os.path.exists(TARGET):
@@ -36,7 +47,15 @@ def load_old():
 
 
 def load_new():
-    urls = set()
+    """返回 (本轮可用 url 集合, 本轮可判定死亡的 url 集合)。
+
+    只把「内容层证据」当作死亡判据：分片 404、不是媒体、VOD、假活主机等。
+    timeout / ClientOSError / DNS / SSL / 403 这类是「从这台机器连不上」，
+    换个网络（尤其是境内/境外互换）结论就会翻转，不能据此把线路从白名单里
+    删掉——否则 GitHub 的境外 runner 每跑一次就会把境内可用的源清掉一批。
+    """
+    urls, bad = set(), set()
+    unreachable = 0
     for path in sorted(glob.glob(os.path.join(WORK, "validation_results_*.jsonl"))):
         ok = total = 0
         for line in open(path, encoding="utf-8"):
@@ -48,16 +67,24 @@ def load_new():
             if d.get("ok"):
                 urls.add(d["url"])
                 ok += 1
+            elif prunable(d.get("reason")):
+                bad.add(d["url"])
+            else:
+                unreachable += 1
         print(f"[whitelist] {os.path.basename(path)}: {ok}/{total} ok")
-    return urls
+    return urls, bad, unreachable
 
 
 def main():
-    old, new = load_old(), load_new()
-    if not new:
+    old = load_old()
+    new, bad, unreachable = load_new()
+    if not new and not bad:
         print("[whitelist] 本轮没有验证结果，保持原样")
         return
-    merged = new if REBUILD else (old | new)
+    # 增量模式要能「剔除」：本轮实测失败的旧条目必须从白名单里拿掉，否则它会被
+    # 重新盖上新的 built_at，继续躺在 cm.verified 里冒充「实测可用」
+    pruned = (old - bad) if not REBUILD else set()
+    merged = new if REBUILD else (pruned | new)
     with gzip.open(TARGET, "wt", encoding="utf-8") as f:
         json.dump(sorted(merged), f, ensure_ascii=False)
 
@@ -66,10 +93,14 @@ def main():
         "built_at": datetime.datetime.now().isoformat(timespec="seconds"),
         "urls": len(merged),
         "this_run_ok": len(new),
+        "this_run_failed": len(bad),
+        "this_run_unreachable": unreachable,
+        "pruned": len(old) - len(pruned) if not REBUILD else len(old),
         "rebuilt": REBUILD,
     }, open(meta_path, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
-    print(f"[whitelist] {len(old)} -> {len(merged)} urls（本轮新增 {len(new - old)}），"
-          f"meta -> {os.path.basename(meta_path)}")
+    print(f"[whitelist] {len(old)} -> {len(merged)} urls（本轮新增 {len(new - old)}，"
+          f"本轮判死并剔除 {len(old) - len(pruned) if not REBUILD else len(old)}，"
+          f"连不上但保留 {unreachable}），meta -> {os.path.basename(meta_path)}")
 
 
 if __name__ == "__main__":

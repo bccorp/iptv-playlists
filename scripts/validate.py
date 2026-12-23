@@ -14,6 +14,9 @@ import aiohttp
 from urllib.parse import urljoin, urlsplit
 
 WORK = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, WORK)
+from cn_groups import MUST_ALL  # noqa: E402
+
 MODE = os.environ.get("VAL_MODE", "direct")  # direct | proxy
 RESULT = os.path.join(WORK, f"validation_results_{MODE}.jsonl")
 DUP_REPORT = os.path.join(WORK, f"stream_duplicates_{MODE}.json")
@@ -31,6 +34,15 @@ SDT_ENABLED = os.environ.get("VAL_SDT", "0") != "0"            # 顺带读 TS �
 SDT_SAMPLE = int(os.environ.get("VAL_SDT_BYTES", "524288"))
 PLAYLIST_MAX_DEPTH = 3                                        # 允许 CDN 链式 playlist，超过即判死循环
 PROBE_CONC = 32
+# 必保频道定向实测：只测央视/省级卫视的线路，让 baseline 模式也能拿到真实覆盖，
+# 成本约 300 条，几分钟内跑完，不必全量验证 6000+ 条
+PRIORITY_ONLY = os.environ.get("VAL_PRIORITY_ONLY", "0") == "1"
+PRIORITY_MAX_PER_CH = int(os.environ.get("VAL_PRIORITY_MAX_PER_CH", "6"))
+# 直播清单里出现 ENDLIST / PLAYLIST-TYPE:VOD，说明是点播文件（短视频/回放/切片），
+# 能播但不是台——这类地址是「播出来不是这个台」的头号来源
+REJECT_VOD = os.environ.get("VAL_REJECT_VOD", "1") != "0"
+# 分片顺序：直播 playlist 的第一个分片常常已过期（面板缓存住了旧清单），末分片才是当前位置
+SEG_LAST_FIRST = os.environ.get("VAL_SEG_LAST_FIRST", "1") != "0"
 
 
 def parse_urls(body, base):
@@ -152,16 +164,29 @@ async def get_bytes(session, url, limit=65536):
 
 
 async def probe_host(session, host):
-    """随便请求一个不存在的文件名：还回 playlist 就说明这个站点会把所有路径映射到同一路流。"""
+    """随便请求一个不存在的文件名，看它是否回吐兜底流。返回 (判定, 兜底流的指纹)。
+
+    只有拿到指纹才能真正判断：很多站点对未知路径返回默认 playlist，但真实频道各有各的流。
+    """
     try:
-        data, status, _ = await get_bytes(session, f"{host}/__vl{uuid.uuid4().hex[:12]}.m3u8", 4096)
+        data, status, _ = await get_bytes(session, f"{host}/__vl{uuid.uuid4().hex[:12]}.m3u8", 65536)
         if status == 200 and data and is_playlist(data):
-            return "catchall"
+            segs = parse_urls(data, f"{host}/")
+            fp = None
+            for seg in (segs[-1:] + segs[:1]) if segs else []:
+                try:
+                    d, st, _ = await get_bytes(session, seg, 16384)
+                    if d and st in (200, 206) and len(d) >= 1024:
+                        fp = hashlib.sha1(d[:8192]).hexdigest()
+                        break
+                except Exception:
+                    continue
+            return "catchall", fp
         if status == 200 and data and b"<html" in data[:64].lower():
-            return "html-index"
+            return "html-index", None
     except Exception:
-        return None
-    return None
+        return None, None
+    return None, None
 
 
 async def check(session, url, sem, host_cache, probe_sem):
@@ -175,11 +200,14 @@ async def check(session, url, sem, host_cache, probe_sem):
 
         try:
             host = f"{urlsplit(url).scheme}://{urlsplit(url).netloc}"
+            host_kind = host_fp = None
             if CHECK_CATCHALL:
                 if host not in host_cache:
                     async with probe_sem:
                         host_cache[host] = await probe_host(session, host)
-                if host_cache[host] == "catchall":
+                host_kind, host_fp = host_cache.get(host, (None, None))
+                if host_kind == "catchall" and not host_fp:
+                    # 探针拿不到兜底流指纹，无法区分「同一路流」和「按路径分流」，保守判死
                     return bad("bad-host(catchall)")
 
             data, status, ctype = await get_bytes(session, url)
@@ -202,18 +230,25 @@ async def check(session, url, sem, host_cache, probe_sem):
                 depth = 0
                 seg, seg_ct = b"", ""
                 while is_playlist(data) and depth < PLAYLIST_MAX_DEPTH:
+                    if REJECT_VOD:
+                        low = data.upper()
+                        if b"#EXT-X-ENDLIST" in low or b"PLAYLIST-TYPE:VOD" in low:
+                            return bad("vod-not-live")   # 点播/切片/回放，不是电视台直播
                     segs = parse_urls(data, url)
                     if not segs:
                         return bad("playlist no segment")
-                    nxt = segs[0]
-                    d3, st3, c3 = await get_bytes(session, nxt, SDT_SAMPLE if SDT_ENABLED else 262144)
+                    seg, seg_ct, st3 = b"", "", None
+                    for nxt in ((segs[-1:] + segs[:1]) if SEG_LAST_FIRST else segs[:1]):
+                        d3, st3, c3 = await get_bytes(session, nxt, SDT_SAMPLE if SDT_ENABLED else 262144)
+                        if d3 and st3 in (200, 206):
+                            seg, seg_ct = d3, c3
+                            url = nxt
+                            break
                     depth += 1
-                    if not d3 or st3 not in (200, 206):
+                    if not seg:
                         return bad(f"segment-{st3}")
-                    seg, seg_ct = d3, c3
-                    if is_playlist(d3) and depth < PLAYLIST_MAX_DEPTH:
-                        url = nxt
-                        data = d3
+                    if is_playlist(seg) and depth < PLAYLIST_MAX_DEPTH:
+                        data = seg
                         continue
                     break
                 if is_playlist(seg):
@@ -223,6 +258,8 @@ async def check(session, url, sem, host_cache, probe_sem):
                 if not is_media_bytes(seg, seg_ct):
                     return bad(f"segment-not-media({seg_ct[:20]})")
                 res["fp"] = hashlib.sha1(seg[:8192]).hexdigest()
+                if host_kind == "catchall" and host_fp and res["fp"] == host_fp:
+                    return bad("bad-host(same-as-default)")
                 if SDT_ENABLED and len(seg) >= 200_000:
                     sdt = sdt_service_name(seg)
                     if sdt:
@@ -246,7 +283,12 @@ async def check(session, url, sem, host_cache, probe_sem):
 
 
 def mark_shared_streams(path):
-    """收尾：不同频道名命中同一段分片字节，说明这些台其实是同一路流，全部降为不可用。"""
+    """收尾：不同频道名命中同一段分片字节，说明这些台其实是同一路流。
+
+    以前的做法是不管三七二十一全部判死，结果是「一个错标的源把两个台都带走」。
+    现在先看身份证据：URL 自带台号且与台名一致的（identity=agree）优先保留，
+    其余判死；一条 agree 都没有时才退回全判死（此时确实无法判断谁对）。
+    """
     if not os.path.exists(path):
         return 0
     rows = []
@@ -267,12 +309,16 @@ def mark_shared_streams(path):
         keys = {json.dumps(r.get("key"), ensure_ascii=False) for r in items}
         if len(keys) < 2:
             continue
-        dup[fp] = [{"key": r.get("key"), "url": r["url"]} for r in items]
+        agree = [r for r in items if r.get("identity") == "agree"]
+        keep = agree[0] if agree else None
+        dup[fp] = [{"key": r.get("key"), "url": r["url"], "identity": r.get("identity"),
+                    "kept": r is keep} for r in items]
         for r in items:
-            if r.get("ok"):
-                r["ok"] = False
-                r["reason"] = f"shared-stream({len(keys)}ch)"
-                flipped += 1
+            if r is keep or not r.get("ok"):
+                continue
+            r["ok"] = False
+            r["reason"] = f"shared-stream({len(keys)}ch)"
+            flipped += 1
     if flipped:
         tmp = path + ".tmp"
         with open(tmp, "w", encoding="utf-8") as f:
@@ -286,9 +332,11 @@ def mark_shared_streams(path):
 async def main():
     channels = json.load(open(os.path.join(WORK, "channels_raw.json"), encoding="utf-8"))
     urls = []
+    ident = {}
     for ch in channels:
         for s in ch["sources"]:
             urls.append((ch["key"], s["url"]))
+            ident[s["url"]] = s.get("identity", "unknown")
     only = os.environ.get("VAL_URLS")
     if only:
         wanted = set(json.load(open(only, encoding="utf-8")))
@@ -297,6 +345,21 @@ async def main():
     if regions:
         want = set(x.strip() for x in regions.split(",") if x.strip())
         urls = [(k, u) for k, u in urls if k[0] in want]
+    if PRIORITY_ONLY:
+        # 只测必保频道（央视 + 省级卫视），每台最多 N 条：让 baseline 模式也能拿到真实覆盖
+        per = {}
+        picked = []
+        for k, u in urls:
+            canon = k[1]
+            if canon not in MUST_ALL:
+                continue
+            if per.get(canon, 0) >= PRIORITY_MAX_PER_CH:
+                continue
+            per[canon] = per.get(canon, 0) + 1
+            picked.append((k, u))
+        print(f"[validate] priority-only: {len(per)}/{len(MUST_ALL)} 个必保频道，{len(picked)} 条线路",
+              flush=True)
+        urls = picked
     print(f"[validate] {len(urls)} urls, concurrency={CONCURRENCY}", flush=True)
 
     done = set()
@@ -322,7 +385,8 @@ async def main():
         nonlocal ok, fail
         r = await check(session, url, sem, host_cache, probe_sem)
         f.write(json.dumps({"url": url, "key": key, "ok": r["ok"], "latency": r["latency"],
-                            "reason": r["reason"], "fp": r["fp"], "sdt": r["sdt"]},
+                            "reason": r["reason"], "fp": r["fp"], "sdt": r["sdt"],
+                            "identity": ident.get(url, "unknown")},
                            ensure_ascii=False) + "\n")
         state["n"] += 1
         if state["n"] % 200 == 0:
@@ -346,7 +410,8 @@ async def main():
     flipped = mark_shared_streams(RESULT)
     stats = {"ok": ok - flipped, "fail": fail + flipped, "shared_stream": flipped,
              "hosts_probed": len(host_cache),
-             "catchall_hosts": sum(1 for v in host_cache.values() if v == "catchall")}
+             "catchall_hosts": sum(1 for v in host_cache.values() if v and v[0] == "catchall"),
+             "priority_only": PRIORITY_ONLY}
     try:
         rows = [json.loads(l) for l in open(RESULT, encoding="utf-8") if l.strip()]
         reasons = {}

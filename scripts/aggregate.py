@@ -8,6 +8,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from geo import (CODE_REGION, COUNTRY_CN, REGION_CN, PROVINCES, CITY_PROVINCE,
                  EN_PROVINCE, KEYWORD_COUNTRY)
 from cn_groups import canonical, cn_group, is_foreign, is_junk
+from channel_id import check as id_check
 
 WORK = os.path.dirname(os.path.abspath(__file__))
 JSD = "https://cdn.jsdelivr.net/gh/"
@@ -21,6 +22,9 @@ SOURCES = {
     "zhi35": "zhi35/iptv@master/",
     "CCSH": "CCSH/IPTV@main/",
     "akiralereal": "akiralereal/iptv@main/",
+    # 国内可播率明显高于前六个仓库的一项：它自己会做国内测速，产出的 result.m3u
+    # 里带有运营商/百视通一类国内 CDN 源（实测 6 个省级卫视可直连）
+    "guovin": "Guovin/iptv-api@gd/",
 }
 
 
@@ -209,6 +213,18 @@ def classify(e):
     e["region"] = region
     e["group"] = make_group(region, code, name, group, e["origin"])
     e["canon"] = canonical(name)
+
+    # 台名是上游抄来的，URL 才是物理地址：URL 自带台号/台名缩写且与台名冲突时，以 URL 为准。
+    # 典型：?id=cctv14hd 被标成 CCTV-13、scwshd（四川卫视）被标成 CCTV-3。
+    e["identity"] = "unknown"
+    if region == "cn":
+        verdict, ident, _why = id_check(e["canon"], e["url"])
+        e["identity"] = verdict
+        if verdict == "conflict" and ident:
+            e["relabeled_from"] = e["canon"]
+            e["canon"] = canonical(ident)
+            e["group"] = make_group(region, code, e["canon"], group, e["origin"])
+
     if region == "cn" and e["group"] == "中国/其他" and is_foreign(e["canon"]):
         e["drop"] = "foreign"
         return None
@@ -246,6 +262,9 @@ def collect_tasks(tree):
         tasks.append((p, "CCSH", None))
     for p in ["IPTV.m3u", "IPTV-overseas.m3u", "from-the-web/from-the-web.m3u"]:
         tasks.append((p, "akiralereal", None))
+    # 国内测速过的聚合清单：补的就是「海外 runner 测着通、国内播不了」那块缺口
+    for p in ["output/result.m3u"]:
+        tasks.append((p, "guovin", None))
     return tasks
 
 
@@ -274,6 +293,12 @@ def build_pool(entries, out_path=None):
             drops[e.get("drop", "unknown")] += 1
     print(f"[classify] kept={len(ok)} dropped={len(entries)-len(ok)} "
           f"reasons={dict(drops)}", flush=True)
+    ident_stat = Counter(e.get("identity", "unknown") for e in ok)
+    relabeled = Counter(e["relabeled_from"] for e in ok if e.get("relabeled_from"))
+    print(f"[identity] {dict(ident_stat)}", flush=True)
+    if relabeled:
+        print(f"[identity] 台名与 URL 冲突、已按 URL 改名 {sum(relabeled.values())} 条："
+              f"{dict(relabeled.most_common(8))}", flush=True)
 
     seen_urls = set()
     channels = defaultdict(list)
@@ -301,6 +326,8 @@ def build_pool(entries, out_path=None):
             "sources": [{
                 "url": s["url"], "origin": s["origin"], "quality": s["quality"],
                 "name": s["name"], "attrs": s["attrs"],
+                "identity": s.get("identity", "unknown"),
+                **({"relabeled_from": s["relabeled_from"]} if s.get("relabeled_from") else {}),
             } for s in srcs],
         })
     payload.sort(key=lambda c: (c["region"], c["group"], c["name"]))
@@ -316,7 +343,7 @@ def main():
     ensure_repo_tree()
     tree = json.load(open(os.path.join(WORK, "repo_tree.json"), encoding="utf-8"))
     tasks = collect_tasks(tree)
-    print(f"[fetch] {len(tasks)} files from 6 repos", flush=True)
+    print(f"[fetch] {len(tasks)} files from {len(SOURCES)} repos", flush=True)
 
     entries, failed = fetch_all(tasks)
     print(f"[parse] raw entries={len(entries)}, failed files={len(failed)}", flush=True)
