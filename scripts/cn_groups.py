@@ -100,6 +100,13 @@ def canonical(name):
     统一后同一频道的不同画质线路会合并成一个频道，互为备份；
     否则 CCTV1、CCTV-1 (720p)、CCTV1 HD 会变成三个各自只有一条线路的频道。
     """
+    # 4K/8K 是独立频道，必须在 strip_quality 之前认出来：去掉 "4K" 之后
+    # "CCTV-4K" 会变成 "CCTV-"，既丢了频道身份又会掉进「中国/其他」
+    raw = str(name or "").upper().replace(" ", "").replace("_", "-")
+    if re.match(r"^CCTV-?4K", raw):
+        return "CCTV-4K"
+    if re.match(r"^CCTV-?8K", raw):
+        return "CCTV-8K"
     n = strip_quality(name)
     up = n.upper().replace(" ", "").replace("_", "-")
     if up in ("CCTV-4K", "CCTV4K", "CCTV8K", "CCTV-8K"):
