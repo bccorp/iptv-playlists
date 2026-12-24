@@ -112,7 +112,7 @@ def lookup_epg_name(region, candidates):
 
 def sig_matches(name, epg_id):
     """EPG id 必须和频道是同一个台：CCTV-5 不能挂 CCTV-5+ 的 id（历史 bug 就这么来的）。"""
-    a, b = cctv_sig(name), cctv_sig(epg_id)
+    a, b = cctv_sig(name, strict_variant=True), cctv_sig(epg_id, strict_variant=True)
     if a and b:
         return a == b
     return True
@@ -162,10 +162,10 @@ def load_validation():
 
 
 def load_whitelist():
-    """返回 (url 集合, 生成时间 datetime|None)。生成时间存放在同名 .meta.json 里。"""
+    """返回 (url 集合, 生成时间 datetime|None, 本轮实测区域 set|None)。生成时间存放在同名 .meta.json 里。"""
     path = os.environ.get("VALID_URLS_FILE")
     if not path or not os.path.exists(path):
-        return None, None
+        return None, None, None
     if path.endswith(".gz"):
         with gzip.open(path, "rt", encoding="utf-8") as f:
             urls = set(json.load(f))
@@ -173,18 +173,24 @@ def load_whitelist():
         urls = set(json.load(open(path, encoding="utf-8")))
 
     built_at = None
+    regions = None
     meta_path = re.sub(r"\.json(\.gz)?$", ".meta.json", path)
     if os.path.exists(meta_path):
         try:
-            built_at = datetime.datetime.fromisoformat(
-                json.load(open(meta_path, encoding="utf-8"))["built_at"])
+            meta = json.load(open(meta_path, encoding="utf-8"))
+            built_at = datetime.datetime.fromisoformat(meta["built_at"])
+            if meta.get("validated_regions") is not None:
+                regions = set(meta["validated_regions"])
         except Exception:
             built_at = None
-    return urls, built_at
+    return urls, built_at, regions
 
 
-def whitelist_is_fresh(built_at):
+def whitelist_is_fresh(built_at, regions=None, region=None):
+    """白名单 TTL 按区域判断：baseline 只实测 cn，不能顺带把 asia/eu/us 的旧条目刷成「近期验证」。"""
     if built_at is None:
+        return False
+    if regions is not None and region is not None and region not in regions:
         return False
     age = datetime.datetime.now() - built_at
     return age.days <= WL_TTL_DAYS
@@ -219,15 +225,21 @@ def host_of(url):
         return ""
 
 
-def collect(channels, best, whitelist, wl_fresh, skipped, blocked=None):
+def collect(channels, best, whitelist, wl_fresh, skipped, blocked=None,
+            wl_regions=None, wl_built_at=None):
     """给每条线路打状态标签，并按「实测 > 近期验证 > 未验证」排序。"""
     blocked = blocked or set()
     kept = collections.defaultdict(list)
     dropped_channels = dropped_sources = blocked_sources = 0
     state_count = collections.Counter()
+    fresh_by_region = {}
 
     for ch in channels:
         srcs = []
+        region = ch["region"]
+        if region not in fresh_by_region:
+            fresh_by_region[region] = whitelist_is_fresh(wl_built_at, wl_regions, region) \
+                if wl_regions is not None else wl_fresh
         for s in ch["sources"]:
             url = s["url"]
             if blocked and host_of(url) in blocked:
@@ -236,7 +248,7 @@ def collect(channels, best, whitelist, wl_fresh, skipped, blocked=None):
             if url in best:
                 state, lat = "verified", best[url]
             elif whitelist and url in whitelist:
-                state, lat = ("recent" if wl_fresh else "stale"), 9999
+                state, lat = ("recent" if fresh_by_region[region] else "stale"), 9999
             elif ch["region"] in skipped:
                 state, lat = "unverified", 9999
             elif KEEP_UNVERIFIED:
@@ -355,18 +367,20 @@ def coverage_report(items):
 def main():
     channels = json.load(open(os.path.join(WORK, "channels_raw.json"), encoding="utf-8"))
     best = load_validation()
-    whitelist, wl_built_at = load_whitelist()
-    wl_fresh = whitelist_is_fresh(wl_built_at)
+    whitelist, wl_built_at, wl_regions = load_whitelist()
+    wl_fresh = whitelist_is_fresh(wl_built_at, wl_regions, "cn")
     skipped = load_skipped_regions()
     blocked = load_blocked_hosts()
     print(f"[final] validated urls: {len(best)}, whitelist: "
           f"{len(whitelist) if whitelist is not None else 'off'}"
-          f"（built_at={wl_built_at}, fresh={wl_fresh}, ttl={WL_TTL_DAYS}d）, "
+          f"（built_at={wl_built_at}, fresh_cn={wl_fresh}, "
+          f"validated_regions={sorted(wl_regions) if wl_regions is not None else 'legacy'}, "
+          f"ttl={WL_TTL_DAYS}d）, "
           f"keep_unverified={KEEP_UNVERIFIED}, max_unverified={MAX_UNVERIFIED}, "
           f"blocked_hosts={len(blocked)}, skipped={sorted(skipped)}")
 
     kept, dropped_channels, dropped_sources, blocked_sources, state_count = collect(
-        channels, best, whitelist, wl_fresh, skipped, blocked)
+        channels, best, whitelist, wl_fresh, skipped, blocked, wl_regions, wl_built_at)
     print(f"[final] line states: {dict(state_count)}; "
           f"dropped channels={dropped_channels}, dropped lines={dropped_sources}, "
           f"blocked(假活主机) lines={blocked_sources}")
@@ -418,6 +432,7 @@ def main():
         "validated_urls": len(best),
         "whitelist": len(whitelist) if whitelist is not None else None,
         "whitelist_built_at": str(wl_built_at) if wl_built_at else None,
+        "whitelist_validated_regions": sorted(wl_regions) if wl_regions is not None else None,
         "whitelist_fresh": wl_fresh,
         "keep_unverified": KEEP_UNVERIFIED,
     }

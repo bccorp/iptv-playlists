@@ -54,7 +54,7 @@ def load_new():
     换个网络（尤其是境内/境外互换）结论就会翻转，不能据此把线路从白名单里
     删掉——否则 GitHub 的境外 runner 每跑一次就会把境内可用的源清掉一批。
     """
-    urls, bad = set(), set()
+    urls, bad, regions = set(), set(), set()
     unreachable = 0
     for path in sorted(glob.glob(os.path.join(WORK, "validation_results_*.jsonl"))):
         ok = total = 0
@@ -64,6 +64,9 @@ def load_new():
             except Exception:
                 continue
             total += 1
+            key = d.get("key")
+            if isinstance(key, (list, tuple)) and key:
+                regions.add(str(key[0]))
             if d.get("ok"):
                 urls.add(d["url"])
                 ok += 1
@@ -72,12 +75,12 @@ def load_new():
             else:
                 unreachable += 1
         print(f"[whitelist] {os.path.basename(path)}: {ok}/{total} ok")
-    return urls, bad, unreachable
+    return urls, bad, unreachable, regions
 
 
 def main():
     old = load_old()
-    new, bad, unreachable = load_new()
+    new, bad, unreachable, regions = load_new()
     if not new and not bad:
         print("[whitelist] 本轮没有验证结果，保持原样")
         return
@@ -95,6 +98,7 @@ def main():
         "this_run_ok": len(new),
         "this_run_failed": len(bad),
         "this_run_unreachable": unreachable,
+        "validated_regions": sorted(regions),
         "pruned": len(old) - len(pruned) if not REBUILD else len(old),
         "rebuilt": REBUILD,
     }, open(meta_path, "w", encoding="utf-8"), ensure_ascii=False, indent=2)

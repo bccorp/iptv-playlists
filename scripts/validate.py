@@ -2,8 +2,8 @@
 """并发验证链路：连接/读取超时；HLS 需取到 playlist + 真实视频分片。
 
 除了"能不能连上"，还要识别把非视频流伪装成直播的源：
-  * bad-host          任意路径都返回同一份 playlist（废弃/未配置的转发面板，
-                      频道名只是装饰，所有台实际是同一路兜底流）
+  * bad-host(same-as-default)  真实频道的分片指纹与随机路径的兜底流一致
+                      （废弃/未配置的转发面板，频道名只是装饰，所有台实际是同一路兜底流）
   * playlist-loop     分片位置反复返回 playlist，永远拿不到媒体
   * segment-too-small 分片只有几百字节（占位页/错误页冒充 .ts）
   * segment-not-media 分片既不是 MPEG-TS/fMP4，也不是音频
@@ -14,6 +14,7 @@ import aiohttp
 from urllib.parse import urljoin, urlsplit
 
 WORK = os.path.dirname(os.path.abspath(__file__))
+ROOT_DIR = os.path.dirname(WORK)
 sys.path.insert(0, WORK)
 from cn_groups import MUST_ALL  # noqa: E402
 
@@ -181,7 +182,10 @@ async def probe_host(session, host):
                         break
                 except Exception:
                     continue
-            return "catchall", fp
+            # 拿不到兜底流指纹就没有决定性证据：不能据此判死整台主机
+            # （很多正常站点对随机路径也回吐默认 playlist，但真实频道各有各的流）
+            if fp:
+                return "catchall", fp
         if status == 200 and data and b"<html" in data[:64].lower():
             return "html-index", None
     except Exception:
@@ -206,9 +210,6 @@ async def check(session, url, sem, host_cache, probe_sem):
                     async with probe_sem:
                         host_cache[host] = await probe_host(session, host)
                 host_kind, host_fp = host_cache.get(host, (None, None))
-                if host_kind == "catchall" and not host_fp:
-                    # 探针拿不到兜底流指纹，无法区分「同一路流」和「按路径分流」，保守判死
-                    return bad("bad-host(catchall)")
 
             data, status, ctype = await get_bytes(session, url)
             if not data:
@@ -282,12 +283,15 @@ async def check(session, url, sem, host_cache, probe_sem):
             return bad(type(e).__name__)
 
 
-def mark_shared_streams(path):
+def mark_shared_streams(path, start=0):
     """收尾：不同频道名命中同一段分片字节，说明这些台其实是同一路流。
 
     以前的做法是不管三七二十一全部判死，结果是「一个错标的源把两个台都带走」。
     现在先看身份证据：URL 自带台号且与台名一致的（identity=agree）优先保留，
     其余判死；一条 agree 都没有时才退回全判死（此时确实无法判断谁对）。
+
+    start 是本轮写入结果在文件中的起始行号：诊断只基于本轮结果，
+    避免本地重复运行（RESULT 追加模式）时历史记录污染判断和统计。
     """
     if not os.path.exists(path):
         return 0
@@ -300,7 +304,7 @@ def mark_shared_streams(path):
             except Exception:
                 pass
     groups = {}
-    for r in rows:
+    for r in rows[start:]:
         if r.get("ok") and r.get("fp"):
             groups.setdefault(r["fp"], []).append(r)
     dup = {}
@@ -360,11 +364,28 @@ async def main():
         print(f"[validate] priority-only: {len(per)}/{len(MUST_ALL)} 个必保频道，{len(picked)} 条线路",
               flush=True)
         urls = picked
+    # 已被 audit_hosts.py 判定为通配回吐的主机直接跳过：finalize 也会剔除它们，
+    # 没必要再花探测流量与主机随机路径探针
+    blocked = set()
+    bp = os.environ.get("BLOCKED_HOSTS_FILE") or os.path.join(ROOT_DIR, "blocked_hosts.json")
+    if os.path.exists(bp):
+        try:
+            blocked = {h.lower() for h, why in (json.load(open(bp, encoding="utf-8")).get("hosts") or {}).items() if why}
+        except Exception:
+            pass
+    if blocked:
+        before = len(urls)
+        urls = [(k, u) for k, u in urls
+                if urlsplit(u).netloc.lower() not in blocked]
+        print(f"[validate] skip {before - len(urls)} urls on {len(blocked)} blocked hosts", flush=True)
     print(f"[validate] {len(urls)} urls, concurrency={CONCURRENCY}", flush=True)
 
+    start = 0
     done = set()
     if os.path.exists(RESULT):
         for ln in open(RESULT, encoding="utf-8"):
+            if ln.strip():
+                start += 1
             try:
                 done.add(json.loads(ln)["url"])
             except Exception:
@@ -407,13 +428,14 @@ async def main():
             await asyncio.gather(*[worker(session, sem, k, u, f) for k, u in pending],
                                  return_exceptions=True)
 
-    flipped = mark_shared_streams(RESULT)
+    flipped = mark_shared_streams(RESULT, start)
     stats = {"ok": ok - flipped, "fail": fail + flipped, "shared_stream": flipped,
              "hosts_probed": len(host_cache),
              "catchall_hosts": sum(1 for v in host_cache.values() if v and v[0] == "catchall"),
              "priority_only": PRIORITY_ONLY}
     try:
-        rows = [json.loads(l) for l in open(RESULT, encoding="utf-8") if l.strip()]
+        with open(RESULT, encoding="utf-8") as f:
+            rows = [json.loads(l) for l in list(f)[start:] if l.strip()]
         reasons = {}
         for r in rows:
             if not r.get("ok"):
