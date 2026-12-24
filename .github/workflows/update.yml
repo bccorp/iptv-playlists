@@ -76,7 +76,6 @@ jobs:
               # 永远补不进新源。现在至少把必保频道（央视+省级卫视）实测一遍：
               # 约 300 条，几分钟跑完，verified 才有真实内容可写。
               echo "baseline: validating must-keep channels only (CCTV + provincial satellites)"
-              echo "VALID_URLS_FILE=validated_urls.json.gz" >> "$GITHUB_ENV"
               VAL_MODE=direct VAL_PRIORITY_ONLY=1 VAL_REGIONS=cn python scripts/validate.py
               ;;
             *)

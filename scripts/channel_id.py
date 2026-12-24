@@ -49,13 +49,22 @@ CCTV_TOKEN = re.compile(r"^cctv[-_]?(\d{1,2})(p|plus|hd|sd|fhd|uhd)?$", re.I)
 CCTV_ULTRA = re.compile(r"^cctv[-_]?(\d{1,2})(4k|8k)$", re.I)
 
 
-def cctv_sig(text):
-    """把 'CCTV-5' / 'CCTV5+' / 'cctv5体育赛事' / 'CCTV-16 4K' 归一成签名 (号, 变体)。"""
+def cctv_sig(text, strict_variant=False):
+    """把 'CCTV-5' / 'CCTV5+' / 'cctv5体育赛事' / 'CCTV-16 4K' 归一成签名 (号, 变体)。
+
+    strict_variant=True 时把独立的 CCTV-4K / CCTV-8K 频道与 CCTV-4 / CCTV-8 区分开，
+    供 EPG 映射校验使用；URL 台名比对（check）默认保持宽松，避免面板省略 4K/8K 后缀时误判冲突。
+    """
     t = str(text or "").lower().replace(" ", "").replace("_", "-")
     m = re.search(r"cctv-?(\d{1,2})", t)
     if not m:
         return None
     n = int(m.group(1))
+    if strict_variant:
+        # 只认独立的 CCTV-4K / CCTV-8K 频道；cctv4kr（CCTV4.kr）这类后面还跟字母的不是 4K 变体
+        ultra = re.match(r"^cctv-?(4k|8k)(?![a-z0-9])", t)
+        if ultra:
+            return ("cctv", int(ultra.group(1)[0]), ultra.group(1))
     tail = t[m.end():m.end() + 6]
     if n == 5 and ("+" in tail or tail.startswith("plus") or "体育赛事" in t):
         return ("cctv", 5, "plus")

@@ -73,12 +73,12 @@ workflow 在 **UTC 09:00（北京时间 17:00）** 每天运行一次；推送 `
 
 由于 GitHub 官方 runner 在境外，用它验证中国内地 IPTV 源会误杀大量可用线路，因此默认使用 `baseline` 模式：不实时验证中国源，改用仓库内的白名单做「已知可用」参考。可在仓库 Variables 中设置 `VALIDATION_MODE` 切换：
 
-- `baseline`（默认）：使用 `validated_urls.json.gz`，最稳
+- `baseline`（默认）：使用 `validated_urls.json.gz`，并对必保频道做定向实测，最稳
 - `overseas`：只验证亚洲 / 欧洲 / 北美，中国源不验证
 - `full`：全量验证（中国源会大量误杀）
 - `skip`：不验证，会保留失效链接
 
-`overseas` / `full` 模式会把本轮验证结果写回 `validated_urls.json.gz`（`full` 为整体重建），白名单因此能自我更新；`validated_urls.meta.json` 记录生成时间，超过 `WHITELIST_TTL_DAYS`（默认 7 天）的条目会降级为「历史可用」而不是继续当成已验证。
+三种验证模式都会把本轮结果写回 `validated_urls.json.gz`（`full` 为整体重建），白名单因此能自我更新；`validated_urls.meta.json` 记录生成时间 `built_at` 和本轮实测区域 `validated_regions`，只有本轮实测过的区域在 `WHITELIST_TTL_DAYS`（默认 7 天）内被当作「近期验证」，未实测区域的旧条目会降级为「历史可用」，不会因 baseline 只测 cn 而顺带刷新全局 TTL。
 
 若需每天全量准确验证，建议把 workflow 的 `runs-on` 改为部署在中国大陆的 `self-hosted` runner。
 
@@ -88,7 +88,7 @@ workflow 在 **UTC 09:00（北京时间 17:00）** 每天运行一次；推送 `
 
 | 判定 | 命中条件 | 典型成因 |
 |---|---|---|
-| `bad-host(catchall)` | 对该主机随便请求一个不存在的 `*.m3u8`，仍返回合法 playlist | 废弃/未配置的转发面板，vhost 把所有路径映射到同一份滚动 playlist |
+| `bad-host(same-as-default)` | 真实频道的分片指纹与随机路径兜底流指纹完全一致 | 废弃/未配置的转发面板，vhost 把所有路径映射到同一份滚动 playlist；随机路径能返回 playlist 但取不到指纹时不判死 |
 | `playlist-loop(n)` | 分片位置连续 `n` 次返回 playlist，始终拿不到媒体 | 同上，或 CDN 链式 playlist 中断 |
 | `segment-too-small(Nb)` | 分片小于 `VAL_MIN_SEG` 字节 | 用几百字节的占位页冒充 `.ts` |
 | `segment-not-media(...)` | 分片既没有 TS 同步字节，也不是 fMP4/音频 | 错误页、JSON、跳转页 |
@@ -109,11 +109,11 @@ workflow 在 **UTC 09:00（北京时间 17:00）** 每天运行一次；推送 `
 
 判定结果是三态：`agree`（一致）、`conflict`（冲突）、`unknown`（看不出来）。只有 `conflict` 才按 URL 改名并重算分组，`unknown` 一律保留原台名——宁可漏判也不误改。`cn.m3u` 生成时，`agree` 的线路排在同频道前面。
 
-`epg_id_map.json` 决定 `tvg-id`，写错会让播放器把 A 台的节目单画到 B 台上（历史上 `cctv5` 曾被映射到 `CCTV5+`，于是 CCTV-5 那一栏全是体育赛事频道的节目）。`scripts/check_epg_map.py` 会校验映射表里每个键和值的央视编号是否自洽，不一致直接让 CI 失败。
+`epg_id_map.json` 决定 `tvg-id`，写错会让播放器把 A 台的节目单画到 B 台上（历史上 `cctv5` 曾被映射到 `CCTV5+`，于是 CCTV-5 那一栏全是体育赛事频道的节目）。`scripts/check_epg_map.py` 会校验映射表里每个键和值的央视编号与变体（5+ / 4K / 8K）是否自洽，不一致直接让 CI 失败。
 
 ### 主机黑名单：blocked_hosts.json
 
-上面这些判定只在**真的跑了 `validate.py`** 的模式（`full` / `overseas`）下生效。仓库默认的 `baseline` 模式不做全量验证，但会额外跑一次**必保频道定向实测**（`VAL_PRIORITY_ONLY=1`，只测 20 个央视台 + 33 个省级卫视，每台最多 6 条），这样白名单不再是只减不增的黑洞，`cn.verified.m3u` 能逐日自愈。
+上面这些判定只在**真的跑了 `validate.py`** 的模式（`full` / `overseas` / `baseline`）下生效。仓库默认的 `baseline` 模式不做全量验证，但会额外跑一次**必保频道定向实测**（`VAL_PRIORITY_ONLY=1`，只测 20 个央视台 + 33 个省级卫视，每台最多 6 条），这样白名单不再是只减不增的黑洞，`cn.verified.m3u` 能逐日自愈。为控制探测成本，`validate.py` 会直接跳过 `blocked_hosts.json` 中已封禁的主机。
 
 为了让坏站点在任何模式下都进不来，`scripts/audit_hosts.py` 会独立审计候选主机并维护 `blocked_hosts.json`。判据是**内容指纹**而不是"随机路径能不能返回 playlist"：
 

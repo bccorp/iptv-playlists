@@ -40,7 +40,7 @@ def main():
         for key, val in table.items():
             if not val or not str(val).strip():
                 continue
-            a, b = cctv_sig(key), cctv_sig(val)
+            a, b = cctv_sig(key, strict_variant=True), cctv_sig(val, strict_variant=True)
             if a and b and a != b:
                 if key in ALLOW:
                     continue
