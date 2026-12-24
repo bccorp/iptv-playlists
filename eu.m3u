@@ -1,11 +1,11 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BE2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AT1.xml.gz"
 # 欧洲电视直播 — eu.m3u
-# 生成时间: 2026-12-24 02:05:30
+# 生成时间: 2026-12-24 15:06:38
 # 信源: iptv-org/iptv, vbskycn/iptv, hujingguang/ChinaIPTV, zhi35/iptv, CCSH/IPTV, akiralereal/iptv, Guovin/iptv-api
 # 目录: 央视/卫视/港澳台/省台/市台/数字付费/类型频道；group-title 以 / 分隔，播放器可显示为树状分组
 # 线路: 实测可用排最前，其后为近期验证/未验证线路；未验证线路带注释
 # EPG: https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BE2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AT1.xml.gz
-# 统计: 4496 个频道 / 5960 条线路（实测 0 条，未验证 5332 条）
+# 统计: 4492 个频道 / 5955 条线路（实测 0 条，未验证 5327 条）
 
 
 # ==================== 欧洲/丹麦 ====================
@@ -39,14 +39,6 @@ https://jmp2.uk/plu-6915e15ea570568f53438feb.m3u8
 https://jmp2.uk/plu-68c01954f89c82a68b084a50.m3u8
 #EXTINF:-1 tvg-id="All exclusive" tvg-name="All exclusive" tvg-logo="" group-title="欧洲/丹麦",All exclusive
 https://jmp2.uk/plu-6577224bb3801200084865d6.m3u8
-#EXTINF:-1 tvg-id="America's Next Top Model" tvg-name="America's Next Top Model" tvg-logo="" group-title="欧洲/丹麦",America's Next Top Model
-https://jmp2.uk/plu-6464cc595a0cd500088c7749.m3u8
-# 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="America's Next Top Model" tvg-name="America's Next Top Model" tvg-logo="" group-title="欧洲/丹麦",America's Next Top Model
-https://jmp2.uk/plu-686cd84603ad75cfd132d672.m3u8
-# 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="America's Next Top Model" tvg-name="America's Next Top Model" tvg-logo="" group-title="欧洲/丹麦",America's Next Top Model
-https://jmp2.uk/plu-6464cd7c7cb4b100086c71c9.m3u8
 #EXTINF:-1 tvg-id="AreYouTheOne.se@DK" tvg-name="Are You The One?" tvg-logo="" group-title="欧洲/丹麦",Are You The One?
 https://jmp2.uk/plu-61c091c39863900007ac9e8f.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
@@ -142,14 +134,6 @@ https://jmp2.uk/plu-6964b9b97d2afdec4f9390f6.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Bull.se@SE" tvg-name="Bull" tvg-logo="" group-title="欧洲/丹麦",Bull
 https://jmp2.uk/plu-6964b9e19bf57be1537fc7d7.m3u8
-#EXTINF:-1 tvg-id="Cops.us@SD" tvg-name="COPS" tvg-logo="" group-title="欧洲/丹麦",COPS
-https://jmp2.uk/plu-6400bc50953da40008b94668.m3u8
-# 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Cops.us@SD" tvg-name="COPS" tvg-logo="" group-title="欧洲/丹麦",COPS
-https://jmp2.uk/plu-6554bd45aa9ffb00088e5589.m3u8
-# 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Cops.us@SD" tvg-name="COPS" tvg-logo="" group-title="欧洲/丹麦",COPS
-https://jmp2.uk/plu-6400bdb1219c4c00081751aa.m3u8
 #EXTINF:-1 tvg-id="CSI" tvg-name="CSI" tvg-logo="" group-title="欧洲/丹麦",CSI
 https://jmp2.uk/plu-6525419dc52b3600083db9c3.m3u8
 #EXTINF:-1 tvg-id="Car Chase" tvg-name="Car Chase" tvg-logo="" group-title="欧洲/丹麦",Car Chase
@@ -192,14 +176,6 @@ https://jmp2.uk/plu-65d7243c4e017400089e14a8.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Come Dine with Me" tvg-name="Come Dine with Me" tvg-logo="" group-title="欧洲/丹麦",Come Dine with Me
 https://jmp2.uk/plu-65d724a9d8adfa00086c8ae9.m3u8
-#EXTINF:-1 tvg-id="Comedy.Central.HD.es" tvg-name="Comedy Central" tvg-logo="" group-title="欧洲/丹麦" tvg-id-orig="ComedyCentral.se@DK",Comedy Central
-https://jmp2.uk/plu-61c0989431084d0007eab12d.m3u8
-# 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Comedy.Central.fr" tvg-name="Comedy Central" tvg-logo="" group-title="欧洲/丹麦" tvg-id-orig="ComedyCentral.fr@SD",Comedy Central
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central/live.livx/playlist.m3u8
-# 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Comedy.Central.fr" tvg-name="Comedy Central" tvg-logo="" group-title="欧洲/丹麦" tvg-id-orig="ComedyCentral.fr@HD",Comedy Central
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="ComedyCentralRoast.se@DK" tvg-name="Comedy Central Roast" tvg-logo="" group-title="欧洲/丹麦",Comedy Central Roast
 https://jmp2.uk/plu-6641fd41b18d700008e7e2b8.m3u8
 #EXTINF:-1 tvg-id="Crime360.us@SD" tvg-name="Crime 360" tvg-logo="" group-title="欧洲/丹麦",Crime 360
@@ -290,17 +266,6 @@ https://jmp2.uk/plu-66d71485167a8b0008fd3345.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Escape to the Country" tvg-name="Escape to the Country" tvg-logo="" group-title="欧洲/丹麦",Escape to the Country
 https://jmp2.uk/plu-66d714d815d2c60008cec6d2.m3u8
-#EXTINF:-1 tvg-id="Euronews.English.gr" tvg-name="Euronews English" tvg-logo="" group-title="欧洲/丹麦" tvg-id-orig="EuronewsEnglish.fr@HD",Euronews English
-https://dash4.antik.sk/live/test_euronews/playlist.m3u8
-# 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Euronews.English.gr" tvg-name="Euronews English" tvg-logo="" group-title="欧洲/丹麦" tvg-id-orig="EuronewsEnglish.fr@SD",Euronews English
-https://jmp2.uk/plu-61de96114757070008d33cae.m3u8
-# 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Euronews.English.gr" tvg-name="Euronews English" tvg-logo="" group-title="欧洲/丹麦" tvg-id-orig="EuronewsEnglish.fr@SD",Euronews English
-https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8
-# 备份3 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Euronews.English.gr" tvg-name="Euronews English" tvg-logo="" group-title="欧洲/丹麦" tvg-id-orig="EuronewsEnglish.fr@SD",Euronews English
-https://jmp2.uk/plu-61de90a47365340007f77c27.m3u8
 #EXTINF:-1 tvg-id="EverybodyHatesChris.se@DK" tvg-name="Everybody Hates Chris" tvg-logo="" group-title="欧洲/丹麦",Everybody Hates Chris
 https://jmp2.uk/plu-63a1cab19ab2df0007bf1c8b.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
@@ -329,14 +294,6 @@ https://jmp2.uk/plu-61814b9a9704450007e52316.m3u8
 https://jmp2.uk/plu-6790d6c7bc03978b9bfbfd44.m3u8
 #EXTINF:-1 tvg-id="FCKLovinderne.se@DK" tvg-name="FCK Løvinderne" tvg-logo="" group-title="欧洲/丹麦",FCK Løvinderne
 https://jmp2.uk/plu-68ac5403de4a734954b5ab75.m3u8
-#EXTINF:-1 tvg-id="FailArmy.us@US" tvg-name="FailArmy" tvg-logo="" group-title="欧洲/丹麦",FailArmy
-https://jmp2.uk/plu-6177f6bf7693550007531275.m3u8
-# 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
-#EXTINF:-1 tvg-id="FailArmy.us@US" tvg-name="FailArmy" tvg-logo="" group-title="欧洲/丹麦",FailArmy
-https://jmp2.uk/plu-5f1abf5fafb5ee0007d4d0ca.m3u8
-# 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
-#EXTINF:-1 tvg-id="FailArmy.us@US" tvg-name="FailArmy" tvg-logo="" group-title="欧洲/丹麦",FailArmy
-https://jmp2.uk/plu-5f8ecd9169d2d4000864a974.m3u8
 #EXTINF:-1 tvg-id="FailArmy.us@US" tvg-name="Failarmy International" tvg-logo="" group-title="欧洲/丹麦",Failarmy International
 https://failarmy-international-dk.samsung.wurl.tv/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
@@ -344,7 +301,7 @@ https://failarmy-international-dk.samsung.wurl.tv/playlist.m3u8
 https://failarmy-international-fi.samsung.wurl.tv/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="FailArmy.us@US" tvg-name="Failarmy International" tvg-logo="" group-title="欧洲/丹麦",Failarmy International
-https://failarmy-international-no.samsung.wurl.tv/playlist.m3u8
+https://failarmy-international-nl.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="FamilienfraBryggen.se@DK" tvg-name="Familien fra Bryggen" tvg-logo="" group-title="欧洲/丹麦",Familien fra Bryggen
 https://jmp2.uk/plu-61c19c8c9863900007acaa57.m3u8
 #EXTINF:-1 tvg-id="Family Ties" tvg-name="Family Ties" tvg-logo="" group-title="欧洲/丹麦",Family Ties
@@ -410,7 +367,7 @@ https://amogonetworx-grjngo-3-dk.samsung.wurl.tv/playlist.m3u8
 https://amogonetworx-grjngo-3-fi.samsung.wurl.tv/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="GrjngoWesternMovies.de@SD" tvg-name="Grjngo Western Movies" tvg-logo="" group-title="欧洲/丹麦",Grjngo Western Movies
-https://amogonetworx-grjngo-3-lu.samsung.wurl.tv/playlist.m3u8
+https://amogonetworx-grjngo-3-no.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="GustavLinsepaudebane.se@DK" tvg-name="Gustav & Linse på udebane" tvg-logo="" group-title="欧洲/丹麦",Gustav & Linse på udebane
 https://jmp2.uk/plu-69c290eeed1b1f1acb446dd8.m3u8
 #EXTINF:-1 tvg-id="Happy Days" tvg-name="Happy Days" tvg-logo="" group-title="欧洲/丹麦",Happy Days
@@ -436,7 +393,7 @@ https://all3media-homes-under-the-hammer-1-dk.samsung.wurl.tv/playlist.m3u8
 https://all3media-homes-under-the-hammer-1-fi.samsung.wurl.tv/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="HomesUnderHammer.us@UK" tvg-name="Homes Under The Hammer" tvg-logo="" group-title="欧洲/丹麦",Homes Under The Hammer
-https://all3media-homes-under-the-hammer-1-no.samsung.wurl.tv/playlist.m3u8
+https://all3media-homes-under-the-hammer-1-nl.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Horse & Country" tvg-name="Horse & Country" tvg-logo="" group-title="欧洲/丹麦",Horse & Country
 https://jmp2.uk/plu-671b4dc049c4060008f91d3a.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
@@ -586,19 +543,11 @@ https://mechtvltd-mechplus-1-dk.samsung.wurl.tv/playlist.m3u8
 https://mechtvltd-mechplus-1-fi.samsung.wurl.tv/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Mechplus" tvg-name="Mechplus" tvg-logo="" group-title="欧洲/丹麦",Mechplus
-https://mechtvltd-mechplus-1-no.samsung.wurl.tv/playlist.m3u8
+https://mechtvltd-mechplus-1-nl.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Medknivenforstruben.se@DK" tvg-name="Med kniven for struben" tvg-logo="" group-title="欧洲/丹麦",Med kniven for struben
 https://jmp2.uk/plu-63e3b33e8795f300087e6a46.m3u8
 #EXTINF:-1 tvg-id="Mediano TV" tvg-name="Mediano TV" tvg-logo="" group-title="欧洲/丹麦",Mediano TV
 https://jmp2.uk/plu-66952e1ed512590008867b5a.m3u8
-#EXTINF:-1 tvg-id="Medium.se@DK" tvg-name="Medium" tvg-logo="" group-title="欧洲/丹麦",Medium
-https://jmp2.uk/plu-68f0f54ca362b63a8df4d5a9.m3u8
-# 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Medium.de@ES" tvg-name="Medium" tvg-logo="" group-title="欧洲/丹麦",Medium
-https://jmp2.uk/plu-6578808014fbe400086e21bc.m3u8
-# 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Medium.se@NO" tvg-name="Medium" tvg-logo="" group-title="欧洲/丹麦",Medium
-https://jmp2.uk/plu-68f0f602a362b63a8df4efb4.m3u8
 #EXTINF:-1 tvg-id="MerryChristmasfromViafree.se@DK" tvg-name="Merry Christmas from Viafree" tvg-logo="" group-title="欧洲/丹麦",Merry Christmas from Viafree
 https://jmp2.uk/plu-63048147b09fd60007847a08.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
@@ -624,7 +573,7 @@ https://jmp2.uk/plu-65c33fd4dc10a40008f26af8.m3u8
 https://jmp2.uk/plu-65c340383a116800078c8454.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="MonsterJam.us@SD" tvg-name="Monster Jam" tvg-logo="" group-title="欧洲/丹麦",Monster Jam
-https://4b9627c7.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X01vbnN0ZXJKYW1fSExT/playlist.m3u8
+https://jmp2.uk/plu-65c340983ba51e00083988e8.m3u8
 #EXTINF:-1 tvg-id="NCIS" tvg-name="NCIS" tvg-logo="" group-title="欧洲/丹麦",NCIS
 https://jmp2.uk/plu-6319ec31c62c3f00075c90b1.m3u8
 #EXTINF:-1 tvg-id="NCISDetbedstemedGibbs.se@DK" tvg-name="NCIS: Det bedste med Gibbs" tvg-logo="" group-title="欧洲/丹麦",NCIS: Det bedste med Gibbs
@@ -751,14 +700,6 @@ https://jmp2.uk/plu-61c0b7eb8929e40007ff5125.m3u8
 https://jmp2.uk/plu-67f508992ebe80e2929b5c98.m3u8
 #EXTINF:-1 tvg-id="PlutoTVKultfilm.se@DK" tvg-name="Pluto TV Kultfilm" tvg-logo="" group-title="欧洲/丹麦",Pluto TV Kultfilm
 https://jmp2.uk/plu-63dbe7ed51f5d000083e9499.m3u8
-#EXTINF:-1 tvg-id="PlutoTVMotor.se@DK" tvg-name="Pluto TV Motor" tvg-logo="" group-title="欧洲/丹麦",Pluto TV Motor
-https://jmp2.uk/plu-68ac51dede4a734954b5a67a.m3u8
-# 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="PlutoTVMotor.de@ES" tvg-name="Pluto TV Motor" tvg-logo="" group-title="欧洲/丹麦",Pluto TV Motor
-https://jmp2.uk/plu-6080345ebb49b90007ce0baf.m3u8
-# 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="PlutoTVMotor.se@NO" tvg-name="Pluto TV Motor" tvg-logo="" group-title="欧洲/丹麦",Pluto TV Motor
-https://jmp2.uk/plu-68ac52b05190a45dc990ee39.m3u8
 #EXTINF:-1 tvg-id="PlutoTVRomantik.se@DK" tvg-name="Pluto TV Romantik" tvg-logo="" group-title="欧洲/丹麦",Pluto TV Romantik
 https://jmp2.uk/plu-63a1c954d3897300079fcb12.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
@@ -812,14 +753,6 @@ https://jmp2.uk/plu-6964baa63dfd98e10945ac51.m3u8
 https://jmp2.uk/plu-6964bb3640c8de392514a0c6.m3u8
 #EXTINF:-1 tvg-id="Reality Awards" tvg-name="Reality Awards" tvg-logo="" group-title="欧洲/丹麦",Reality Awards
 https://jmp2.uk/plu-692ec3a76f84242a60f75f59.m3u8
-#EXTINF:-1 tvg-id="REAL.MADRID.TV.fr" tvg-name="Realmadrid TV" tvg-logo="" group-title="欧洲/丹麦" tvg-id-orig="Realmadrid TV",Realmadrid TV
-https://jmp2.uk/plu-660d714719ca71000849cc1f.m3u8
-# 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
-#EXTINF:-1 tvg-id="REAL.MADRID.TV.fr" tvg-name="Realmadrid TV" tvg-logo="" group-title="欧洲/丹麦" tvg-id-orig="Realmadrid TV",Realmadrid TV
-https://jmp2.uk/plu-65f96cd34e01740008ef1c97.m3u8
-# 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
-#EXTINF:-1 tvg-id="REAL.MADRID.TV.fr" tvg-name="Realmadrid TV" tvg-logo="" group-title="欧洲/丹麦" tvg-id-orig="Realmadrid TV",Realmadrid TV
-https://jmp2.uk/plu-660d71e2aec9680008f8f18a.m3u8
 #EXTINF:-1 tvg-id="Renegade" tvg-name="Renegade" tvg-logo="" group-title="欧洲/丹麦",Renegade
 https://jmp2.uk/plu-699c18cbf2ad90a4792fd5b8.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
@@ -881,14 +814,6 @@ https://jmp2.uk/plu-61fb988e032c0100077d5252.m3u8
 https://jmp2.uk/plu-61fb9907b1b78d000717ed9f.m3u8
 #EXTINF:-1 tvg-id="Smølferne" tvg-name="Smølferne" tvg-logo="" group-title="欧洲/丹麦",Smølferne
 https://jmp2.uk/plu-68adb066f7d7f0a9b9ff5d32.m3u8
-#EXTINF:-1 tvg-id="South Park" tvg-name="South Park" tvg-logo="" group-title="欧洲/丹麦",South Park
-https://jmp2.uk/plu-61c098df897b9d00070375c8.m3u8
-# 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="South Park" tvg-name="South Park" tvg-logo="" group-title="欧洲/丹麦",South Park
-https://jmp2.uk/plu-628751bb7154a40007168843.m3u8
-# 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="South Park" tvg-name="South Park" tvg-logo="" group-title="欧洲/丹麦",South Park
-https://jmp2.uk/plu-62bc1f502b70e3000706298e.m3u8
 #EXTINF:-1 tvg-id="SouthParkArmageddon.se@DK" tvg-name="South Park Armageddon" tvg-logo="" group-title="欧洲/丹麦",South Park Armageddon
 https://jmp2.uk/plu-660bff28516d260008479e23.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
@@ -1074,11 +999,6 @@ https://jmp2.uk/plu-62beb7d7fbf54600076abc7b.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Wildfire.se@SE" tvg-name="Wildfire" tvg-logo="" group-title="欧洲/丹麦",Wildfire
 https://jmp2.uk/plu-62beb0de371e6c000775930c.m3u8
-#EXTINF:-1 tvg-id="PlutoTVWipeout.us@SD" tvg-name="Wipeout" tvg-logo="" group-title="欧洲/丹麦",Wipeout
-https://jmp2.uk/plu-6909e5c3a3a4b49706b8373b.m3u8
-# 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="PlutoTVWipeout.us@SD" tvg-name="Wipeout" tvg-logo="" group-title="欧洲/丹麦",Wipeout
-https://jmp2.uk/plu-604f8125c6669b00077f7699.m3u8
 #EXTINF:-1 tvg-id="r8DioTV.se@DK" tvg-name="r8Dio TV" tvg-logo="" group-title="欧洲/丹麦",r8Dio TV
 https://jmp2.uk/plu-698ddf5a8c21a5f2d64c14a8.m3u8
 
@@ -1120,10 +1040,10 @@ http://31.148.5.241/kanal_5/index.m3u8
 #EXTINF:-1 tvg-id="Channel.5.HD.uk" tvg-name="Channel 5" tvg-logo="" group-title="欧洲/乌克兰" tvg-id-orig="Channel5.ua@SD",Channel 5
 https://api-tv.ipnet.ua/api/v1/manifest/2118742539.m3u8
 #EXTINF:-1 tvg-id="Channel7Ukraine.ua@SD" tvg-name="Channel 7 Ukraine" tvg-logo="" group-title="欧洲/乌克兰",Channel 7 Ukraine
-https://cdn15.live-tv.cloud/ua_infinitas_tv/7tvod-abr/playlist.m3u8
-# 备份1 | 未验证 | 时延 - | 画质 SD | 来源 hujingguang
-#EXTINF:-1 tvg-id="Channel7Ukraine.ua" tvg-name="Channel 7 Ukraine" tvg-logo="https://i.imgur.com/9Ll0BIo.png" group-title="欧洲/乌克兰",Channel 7 Ukraine
 http://cdn10.live-tv.od.ua:8081/7tvod/7tvod-abr/7tvod/7tvod/playlist.m3u8
+# 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Channel7Ukraine.ua@SD" tvg-name="Channel 7 Ukraine" tvg-logo="" group-title="欧洲/乌克兰",Channel 7 Ukraine
+https://cdn15.live-tv.cloud/ua_infinitas_tv/7tvod-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="Cherniveckiypromin.ua@SD" tvg-name="Cherniveckiy promin" tvg-logo="" group-title="欧洲/乌克兰",Cherniveckiy promin
 https://langate.tv/promin/live_720/index.m3u8
 #EXTINF:-1 tvg-id="DIM.cz" tvg-name="DIM" tvg-logo="" group-title="欧洲/乌克兰" tvg-id-orig="DIM.ua@SD",DIM
@@ -1165,9 +1085,6 @@ http://dtv.vol.net.ua/History_HD/index.m3u8
 http://dtv.vol.net.ua/H2-HD/index.m3u8
 #EXTINF:-1 tvg-id="HollywoodUkraine.ua@SD" tvg-name="Hollywood Ukraine" tvg-logo="" group-title="欧洲/乌克兰",Hollywood Ukraine
 http://dtv.vol.net.ua/Hollywood-HD/index.m3u8
-#EXTINF:-1 tvg-id="HopeChannelUkraine.ua" tvg-name="Hope Channel Ukraine" tvg-logo="https://i.imgur.com/o24iAX2.png" group-title="欧洲/乌克兰",Hope Channel Ukraine
-http://nadiya.home-net.com.ua/mob/mystream.m3u8
-# 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="HopeChannelUkraine.ua@SD" tvg-name="Hope Channel Ukraine" tvg-logo="" group-title="欧洲/乌克兰",Hope Channel Ukraine
 https://ext.cdn.nashnet.tv/228.0.0.172/index.m3u8
 #EXTINF:-1 tvg-id="IUAtv.ua@SD" tvg-name="I-UA.tv" tvg-logo="" group-title="欧洲/乌克兰",I-UA.tv
@@ -1176,8 +1093,8 @@ https://kie2.cdn.i-ua.tv/hlsme/iuatv.m3u8
 https://stream.irt.ua/memfs/8fac7cbb-3356-4a03-bb77-4439b727ebd2.m3u8
 #EXTINF:-1 tvg-id="ITV.(ua).cz" tvg-name="ITV" tvg-logo="" group-title="欧洲/乌克兰" tvg-id-orig="ITV.ua@SD",ITV
 http://cdn10.live-tv.od.ua:8081/itvrv/abr/playlist.m3u8
-# 备份1 | 未验证 | 时延 - | 画质 SD | 来源 hujingguang
-#EXTINF:-1 tvg-id="ITV.(ua).cz" tvg-name="ITV" tvg-logo="https://i.imgur.com/NZdT9yJ.png" group-title="欧洲/乌克兰" tvg-id-orig="ITV.ua",ITV
+# 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="ITV.(ua).cz" tvg-name="ITV" tvg-logo="" group-title="欧洲/乌克兰" tvg-id-orig="ITV.ua@SD",ITV
 https://cdn10.live-tv.cloud/itvrv/abr-lq/playlist.m3u8
 #EXTINF:-1 tvg-id="Inter.Plus.cz" tvg-name="Inter+" tvg-logo="" group-title="欧洲/乌克兰" tvg-id-orig="InterPlus.ua@SD",Inter+
 https://cdn15.live-tv.cloud/ua_infinitas_tv/inter-abr/playlist.m3u8
@@ -1227,11 +1144,11 @@ http://88.212.7.14/live/ngw_hun/index.m3u8
 #EXTINF:-1 tvg-id="National.Geographic.Wild.HD.es" tvg-name="National Geographic Wild" tvg-logo="" group-title="欧洲/乌克兰" tvg-id-orig="NationalGeographicWild.ua@SD",National Geographic Wild
 http://dtv.vol.net.ua/Nat-Geo-Wild_HD/index.m3u8
 # 备份4 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
-#EXTINF:-1 tvg-id="National.Geographic.Wild.HD.es" tvg-name="National Geographic Wild" tvg-logo="" group-title="欧洲/乌克兰" tvg-id-orig="NationalGeographicWild.ru@HD",National Geographic Wild
-http://178.76.68.60:7442/50/mpegts
-# 备份5 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="National.Geographic.Wild.HD.es" tvg-name="National Geographic Wild" tvg-logo="" group-title="欧洲/乌克兰" tvg-id-orig="NationalGeographicWild.ro@HD",National Geographic Wild
 https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8
+# 备份5 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
+#EXTINF:-1 tvg-id="National.Geographic.Wild.HD.es" tvg-name="National Geographic Wild" tvg-logo="" group-title="欧洲/乌克兰" tvg-id-orig="NationalGeographicWild.ru@HD",National Geographic Wild
+http://178.76.68.60:7442/50/mpegts
 #EXTINF:-1 tvg-id="NickelodeonUkrainePlutoTV.ua" tvg-name="Nickelodeon Ukraine Pluto TV" tvg-logo="https://i.imgur.com/MvZxboI.png" group-title="欧洲/乌克兰",Nickelodeon Ukraine Pluto TV
 http://siloh-sp.plutotv.net/lilo/production/NickUkraine/master.m3u8
 #EXTINF:-1 tvg-id="NovosilkyTV.ua@SD" tvg-name="Novosilky TV" tvg-logo="" group-title="欧洲/乌克兰",Novosilky TV
@@ -1340,6 +1257,11 @@ https://vs2126.vcdn.biz/c27a63fda28be51f87a7d0046de1f4b8_megogo/live/hls/b/700_2
 https://twitch.n4ri.xyz/tv7kharkov/index.m3u8
 #EXTINF:-1 tvg-id="TV7.cz" tvg-name="TV7+" tvg-logo="" group-title="欧洲/乌克兰" tvg-id-orig="TV7Plus.ua@SD",TV7+
 https://tv7plus.com/hls/tv7_site.m3u8
+#EXTINF:-1 tvg-id="TelekanalRAI.ua@SD" tvg-name="Telekanal RAI" tvg-logo="" group-title="欧洲/乌克兰",Telekanal RAI
+http://92.253.233.136/uploads/playlist.m3u8
+# 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="TelekanalRAI.ua@SD" tvg-name="Telekanal RAI" tvg-logo="" group-title="欧洲/乌克兰",Telekanal RAI
+https://stream.rai.ua/rai/stream.m3u8
 #EXTINF:-1 tvg-id="TvoyeKinoAction.ua@SD" tvg-name="Tvoye Kino Action" tvg-logo="" group-title="欧洲/乌克兰",Tvoye Kino Action
 http://194.213.121.1:4321/udp/228.0.3.174:1234
 #EXTINF:-1 tvg-id="TvoyeKinoHit.ua@SD" tvg-name="Tvoye Kino Hit" tvg-logo="" group-title="欧洲/乌克兰",Tvoye Kino Hit
@@ -1368,6 +1290,8 @@ http://85.238.112.69:8811/hls_sec/239.0.4.18-.m3u8
 http://176.110.1.30:1935/live/donbasonline/playlist.m3u8
 #EXTINF:-1 tvg-id="NTKTV.ua@SD" tvg-name="НТК ТВ" tvg-logo="" group-title="欧洲/乌克兰",НТК ТВ
 https://stream.ntktv.ua/s/ntk/ntk.m3u8
+#EXTINF:-1 tvg-id="HopeChannelUkraine.ua@SD" tvg-name="Надия/Новый канал" tvg-logo="" group-title="欧洲/乌克兰",Надия/Новый канал
+http://nadiya.home-net.com.ua/mob/mystream.m3u8
 #EXTINF:-1 tvg-id="ObshchestvennoeNezavisimoeTelevidenie.ua@SD" tvg-name="Общественное Независимое Телевидение" tvg-logo="" group-title="欧洲/乌克兰",Общественное Независимое Телевидение
 http://85.238.112.40:8810/hls_sec/239.33.75.33-.m3u8
 #EXTINF:-1 tvg-id="OrbitaTV.ua@SD" tvg-name="Орбіта ТВ" tvg-logo="" group-title="欧洲/乌克兰",Орбіта ТВ
@@ -1594,14 +1518,6 @@ https://fs.uplink.kz/baby_time/mono.m3u8?token=onlinetv
 https://cdn-dvr.ntv.ru/Balabol/index.m3u8
 #EXTINF:-1 tvg-id="Bober.cz" tvg-name="Bober" tvg-logo="" group-title="欧洲/俄罗斯" tvg-id-orig="Bober.ru@SD",Bober
 http://88.212.15.50/live/test_bober/playlist.m3u8
-#EXTINF:-1 tvg-id="Bollywood.HD.pl" tvg-name="Bollywood" tvg-logo="" group-title="欧洲/俄罗斯" tvg-id-orig="Bollywood.ru@HD",Bollywood
-http://176.118.197.101/Bollywood_HD/index.m3u8
-# 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Bollywood.HD.pl" tvg-name="Bollywood" tvg-logo="" group-title="欧洲/俄罗斯" tvg-id-orig="Bollywood.ru@HD",Bollywood
-http://185.121.1.163:8083/Bollywood/index.m3u8
-# 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Bollywood.HD.pl" tvg-name="Bollywood" tvg-logo="" group-title="欧洲/俄罗斯" tvg-id-orig="BollywoodHD.ro@SD",Bollywood
-http://103.213.31.109:90/BollywoodHD/playlist.m3u8
 #EXTINF:-1 tvg-id="CGTNRussian.cn@SD" tvg-name="CGTN Russian" tvg-logo="" group-title="欧洲/俄罗斯",CGTN Russian
 https://dash3.antik.sk/live/test_cgtn_rus_tizen/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 hujingguang
@@ -1656,8 +1572,8 @@ https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
 #EXTINF:-1 tvg-id="ChannelOne.ru@HD" tvg-name="Channel One" tvg-logo="" group-title="欧洲/俄罗斯",Channel One
 http://94.250.255.172/ptv/vitrina/ch.php?id=aHR0cHM6Ly9tZWRpYS5tZWRpYXZpdHJpbmEucnUvYmFsYW5jZXIvdjMvMXR2LzF0dmNoL3N0cmVhbXMuanNvbg
 # 备份4 | 未验证 | 时延 - | 画质 SD | 来源 hujingguang
-#EXTINF:-1 tvg-id="ChannelOne.us" tvg-name="Channel One" tvg-logo="https://i.imgur.com/igskUo0.png" group-title="欧洲/俄罗斯",Channel One
-https://ch1hls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="ChannelOne.ru" tvg-name="Channel One" tvg-logo="https://i.imgur.com/RUSX0rX.png" group-title="欧洲/俄罗斯",Channel One
+http://europe3.livetv.az/russia/pervyj_kanal/playlist.m3u8
 #EXTINF:-1 tvg-id="ChannelOne.ru@Europa" tvg-name="Channel One Europa" tvg-logo="" group-title="欧洲/俄罗斯",Channel One Europa
 https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
@@ -2553,13 +2469,13 @@ https://streaming.televizor-24-tochka.ru/live/25.m3u8
 #EXTINF:-1 tvg-id="Zapad24.ru@SD" tvg-name="Запад 24" tvg-logo="" group-title="欧洲/俄罗斯",Запад 24
 https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/zapad24-hd/index.m3u8
 #EXTINF:-1 tvg-id="Zvezda.ru@SD" tvg-name="Звезда" tvg-logo="" group-title="欧洲/俄罗斯",Звезда
-http://31.148.48.15/Zvezda/index.m3u8
+https://streaming.televizor-24-tochka.ru/live/21.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Zvezda.ru@SD" tvg-name="Звезда" tvg-logo="" group-title="欧洲/俄罗斯",Звезда
-https://streaming.televizor-24-tochka.ru/live/21.m3u8
+https://streaming.televizor-24-tochka.ru/live/748.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Zvezda.ru@SD" tvg-name="Звезда" tvg-logo="" group-title="欧洲/俄罗斯",Звезда
-https://streaming.televizor-24-tochka.ru/live/748.m3u8
+http://31.148.48.15/Zvezda/index.m3u8
 #EXTINF:-1 tvg-id="ZdorovoeTV.ru@SD" tvg-name="Здоровое ТВ" tvg-logo="" group-title="欧洲/俄罗斯",Здоровое ТВ
 http://31.148.48.15/Zdorovoe_TV/index.m3u8
 #EXTINF:-1 tvg-id="ZooTV.ru@SD" tvg-name="Зоо ТВ" tvg-logo="" group-title="欧洲/俄罗斯",Зоо ТВ
@@ -2708,10 +2624,10 @@ https://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8
 https://cdn.ntv.ru/ntv0/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="N-TV.fr" tvg-name="НТВ" tvg-logo="" group-title="欧洲/俄罗斯" tvg-id-orig="NTV.ru@SD",НТВ
-http://31.148.48.15/NTV/index.m3u8
+https://streaming.televizor-24-tochka.ru/live/7.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="N-TV.fr" tvg-name="НТВ" tvg-logo="" group-title="欧洲/俄罗斯" tvg-id-orig="NTV.ru@SD",НТВ
-https://streaming.televizor-24-tochka.ru/live/7.m3u8
+http://31.148.48.15/NTV/index.m3u8
 #EXTINF:-1 tvg-id="N-TV.fr" tvg-name="НТВ +1" tvg-logo="" group-title="欧洲/俄罗斯" tvg-id-orig="NTV.ru@Plus1",НТВ +1
 https://cdn.ntv.ru/ntv1/playlist.m3u8
 #EXTINF:-1 tvg-id="N-TV.fr" tvg-name="НТВ +2" tvg-logo="" group-title="欧洲/俄罗斯" tvg-id-orig="NTV.ru@Plus2",НТВ +2
@@ -2789,10 +2705,10 @@ https://cdn-01.bonus-tv.ru/prosveschenie_edge/playlist.m3u8
 https://vod.tuva.ru/friday/index.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Friday.ru@SD" tvg-name="Пятница!" tvg-logo="" group-title="欧洲/俄罗斯",Пятница!
-http://31.148.48.15/Pyatnica/index.m3u8
+https://streaming.televizor-24-tochka.ru/live/19.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Friday.ru@SD" tvg-name="Пятница!" tvg-logo="" group-title="欧洲/俄罗斯",Пятница!
-https://streaming.televizor-24-tochka.ru/live/19.m3u8
+http://31.148.48.15/Pyatnica/index.m3u8
 #EXTINF:-1 tvg-id="RBKTV.ru@SD" tvg-name="РБК" tvg-logo="" group-title="欧洲/俄罗斯",РБК
 https://uiptv.do.am/1ufc/701293058/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
@@ -2856,13 +2772,13 @@ https://sitv.ru/hls/stv.m3u8
 #EXTINF:-1 tvg-id="StartTriumf.ru@SD" tvg-name="СТАРТ Триумф" tvg-logo="" group-title="欧洲/俄罗斯",СТАРТ Триумф
 https://bl.webcaster.pro/media/playlist/free_fe8dc1b768a84b8b0333db826471f17e_hd/33_85479982/1080p/8666c3e935faf6ef47ffd601e8e48868/4821408969.m3u8
 #EXTINF:-1 tvg-id="STS.ru@SD" tvg-name="СТС" tvg-logo="" group-title="欧洲/俄罗斯",СТС
-http://31.148.48.15/STS/index.m3u8
+https://streaming.televizor-24-tochka.ru/live/16.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="STS.ru@SD" tvg-name="СТС" tvg-logo="" group-title="欧洲/俄罗斯",СТС
-https://streaming.televizor-24-tochka.ru/live/16.m3u8
+https://streaming.televizor-24-tochka.ru/live/296.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="STS.ru@SD" tvg-name="СТС" tvg-logo="" group-title="欧洲/俄罗斯",СТС
-https://streaming.televizor-24-tochka.ru/live/296.m3u8
+http://31.148.48.15/STS/index.m3u8
 #EXTINF:-1 tvg-id="STSLove.ru@SD" tvg-name="СТС Love" tvg-logo="" group-title="欧洲/俄罗斯",СТС Love
 http://31.148.48.15/STS_Love/index.m3u8
 #EXTINF:-1 tvg-id="Salyam.ru@SD" tvg-name="Салям" tvg-logo="" group-title="欧洲/俄罗斯",Салям
@@ -2963,13 +2879,13 @@ http://live.tkr.cdnvideo.ru/tkr/tkr.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="TNVPlanet.ru@SD" tvg-name="ТНВ-Планета" tvg-logo="" group-title="欧洲/俄罗斯",ТНВ-Планета
 https://planeta.mediacdn.ru/cdn/tnvplanet/playlist.m3u8
 #EXTINF:-1 tvg-id="TNT.ru@SD" tvg-name="ТНТ" tvg-logo="" group-title="欧洲/俄罗斯",ТНТ
-http://31.148.48.15/TNT/index.m3u8
+https://streaming.televizor-24-tochka.ru/live/23.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="TNT.ru@SD" tvg-name="ТНТ" tvg-logo="" group-title="欧洲/俄罗斯",ТНТ
-https://streaming.televizor-24-tochka.ru/live/23.m3u8
+https://streaming.televizor-24-tochka.ru/live/38.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="TNT.ru@SD" tvg-name="ТНТ" tvg-logo="" group-title="欧洲/俄罗斯",ТНТ
-https://streaming.televizor-24-tochka.ru/live/38.m3u8
+http://31.148.48.15/TNT/index.m3u8
 #EXTINF:-1 tvg-id="TNT4.ru@SD" tvg-name="ТНТ4" tvg-logo="" group-title="欧洲/俄罗斯",ТНТ4
 http://31.148.48.15/TNT4/index.m3u8
 #EXTINF:-1 tvg-id="Tavriya.ru@SD" tvg-name="Таврия" tvg-logo="" group-title="欧洲/俄罗斯",Таврия
@@ -3190,8 +3106,8 @@ http://edge02.cdn.omxx.net/live/bg/bg/nickelodeon/nick_jr/index.m3u8
 #EXTINF:-1 tvg-id="Nick.Jr..HD.uk" tvg-name="Nick Jr." tvg-logo="" group-title="欧洲/保加利亚" tvg-id-orig="NickJr.uk@SD",Nick Jr.
 http://edge02.cdn.omxx.net/live/en/uk/unit/nick_jr/index.m3u8
 # 备份5 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Nick.Jr..HD.pl" tvg-name="Nick Jr." tvg-logo="" group-title="欧洲/保加利亚" tvg-id-orig="NickJr.hr@SD",Nick Jr.
-http://5.175.174.49:1234/stream/maxtvhr/nickjrhr/master.m3u8
+#EXTINF:-1 tvg-id="Nick.Jr..de" tvg-name="Nick Jr." tvg-logo="" group-title="欧洲/保加利亚" tvg-id-orig="NickJr.de@SD",Nick Jr.
+http://94.130.48.67:8042/stream/111/index.m3u8
 #EXTINF:-1 tvg-id="Nostalgia.bg@SD" tvg-name="Nostalgia" tvg-logo="" group-title="欧洲/保加利亚",Nostalgia
 http://213.91.179.28:8000/play/a03q
 # 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 iptv-org
@@ -3320,11 +3236,11 @@ http://88.212.7.14/live/ngc_hun/index.m3u8
 #EXTINF:-1 tvg-id="National.Geographic.(hr).cz" tvg-name="National Geographic" tvg-logo="" group-title="欧洲/克罗地亚" tvg-id-orig="NationalGeographic.hr@SD",National Geographic
 http://176.61.157.250/NationalGeographic/index.m3u8
 # 备份4 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
-#EXTINF:-1 tvg-id="National.Geographic.nl" tvg-name="National Geographic" tvg-logo="" group-title="欧洲/克罗地亚" tvg-id-orig="NationalGeographic.nl@HD",National Geographic
-http://46.32.176.50/NationalGeographicHD/index.m3u8
-# 备份5 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="National.Geographic.HD.cz" tvg-name="National Geographic" tvg-logo="" group-title="欧洲/克罗地亚" tvg-id-orig="NationalGeographic.ru@SD",National Geographic
 http://dtv.vol.net.ua/National_Geographic-HD/index.m3u8
+# 备份5 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
+#EXTINF:-1 tvg-id="National.Geographic.HD.cz" tvg-name="National Geographic" tvg-logo="" group-title="欧洲/克罗地亚" tvg-id-orig="NationalGeographic.se@SD",National Geographic
+http://edge02.cdn.omxx.net/live/se/se/nat_geo/nat_geo/index.m3u8
 #EXTINF:-1 tvg-id="NicktoonsAdria.hr@SD" tvg-name="Nicktoons Adria" tvg-logo="" group-title="欧洲/克罗地亚",Nicktoons Adria
 http://5.175.174.49:1234/stream/maxtvhr/nicktoonshr-1/master.m3u8
 #EXTINF:-1 tvg-id="Nova.TV.cz" tvg-name="Nova TV" tvg-logo="" group-title="欧洲/克罗地亚" tvg-id-orig="NovaTV.hr@SD",Nova TV
@@ -3591,11 +3507,6 @@ https://stream.streaming4u.hu/PilisTV/index.m3u8
 http://88.212.7.14/live/prime/index.m3u8
 #EXTINF:-1 tvg-id="PVTV.hu@SD" tvg-name="Putnok Városi TV" tvg-logo="" group-title="欧洲/匈牙利",Putnok Városi TV
 http://78.47.126.198:5080/LiveApp/streams/902003217052313577741820.m3u8?token=null
-#EXTINF:-1 tvg-id="RTL.HD.pl" tvg-name="RTL" tvg-logo="" group-title="欧洲/匈牙利" tvg-id-orig="RTL.hu@SD",RTL
-http://88.212.7.14/live/test_rtl_klub_hungary_1200_atk/playlist.m3u8
-# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="RTL.de" tvg-name="RTL" tvg-logo="" group-title="欧洲/匈牙利" tvg-id-orig="RTL.de@SD",RTL
-https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="RTLHarom.hu@SD" tvg-name="RTL Harom" tvg-logo="" group-title="欧洲/匈牙利",RTL Harom
 http://88.212.7.14/live/test_rtl_plus_hungary_1200_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="RTLKetto.hu@SD" tvg-name="RTL Ketto" tvg-logo="" group-title="欧洲/匈牙利",RTL Ketto
@@ -3847,11 +3758,6 @@ https://webtvstream.bhtelecom.ba/sci-fi.m3u8
 https://183.giatvcdn.com/ssh101/ssh101/televizijasuper/playlist.m3u8
 #EXTINF:-1 tvg-id="TDIRadioTV.rs@SD" tvg-name="TDI Radio TV" tvg-logo="" group-title="欧洲/塞尔维亚",TDI Radio TV
 https://peer2.tdiradio.com/static/streaming-playlists/hls/8f5d84ce-e8ac-4109-9975-9665f5605557/master.m3u8
-#EXTINF:-1 tvg-id="TVAS.rs@SD" tvg-name="TV AS" tvg-logo="" group-title="欧洲/塞尔维亚",TV AS
-https://stream.toobimedia.org/public/assabac.m3u8
-# 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="TVAS.ro@SD" tvg-name="TV AS" tvg-logo="" group-title="欧洲/塞尔维亚",TV AS
-https://hls01ns.antenaplay.ro/hls/tv-as-sd/index.m3u8
 #EXTINF:-1 tvg-id="TVDugaPlus.rs@SD" tvg-name="TV Duga Plus" tvg-logo="" group-title="欧洲/塞尔维亚",TV Duga Plus
 http://135.125.238.20:8080/memfs/6c06b323-a7db-443a-a75f-b745da6ca308.m3u8
 #EXTINF:-1 tvg-id="TVHram.rs@SD" tvg-name="TV Hram" tvg-logo="" group-title="欧洲/塞尔维亚",TV Hram
@@ -3870,17 +3776,6 @@ https://edge-rs-01.maksnet.tv/tvpirot/uzivo/playlist.m3u8
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/index.m3u8
 
 # ==================== 欧洲/奥地利 ====================
-#EXTINF:-1 tvg-id="ATV.at" tvg-name="ATV" tvg-logo="" group-title="欧洲/奥地利" tvg-id-orig="ATV.hu@SD",ATV
-http://88.212.7.14/live/test_atv_hungary_1200_atk/playlist.m3u8
-# 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
-#EXTINF:-1 tvg-id="ATV.at" tvg-name="ATV" tvg-logo="" group-title="欧洲/奥地利" tvg-id-orig="ATV.at@HD",ATV
-http://212.186.45.34:9981/stream/channelid/692531719?profile=pass
-# 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
-#EXTINF:-1 tvg-id="ATV.at" tvg-name="ATV" tvg-logo="" group-title="欧洲/奥地利" tvg-id-orig="ATV.be@SD",ATV
-https://live.zendzend.com/mpegts/29375_107244/media_mpegts_0.m3u8
-# 备份3 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="ATV.at" tvg-name="ATV" tvg-logo="" group-title="欧洲/奥地利" tvg-id-orig="ATV.hu@SD",ATV
-https://streamservers.atv.hu/atvlive/atvstream_1_aac/playlist.m3u8
 #EXTINF:-1 tvg-id="AntenneKaernten.at@SD" tvg-name="Antenne Kaernten" tvg-logo="" group-title="欧洲/奥地利",Antenne Kaernten
 https://60efd7a2b4d02.streamlock.net/a_kaernten/ngrp:livestream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="AntenneSteiermark.at@SD" tvg-name="Antenne Steiermark" tvg-logo="" group-title="欧洲/奥地利",Antenne Steiermark
@@ -4496,10 +4391,10 @@ https://jmp2.uk/plu-64eddce19001910008df22b8.m3u8
 https://jmp2.uk/plu-660bfc032433010008def35a.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="FIFAPlus.uk@English" tvg-name="FIFA+" tvg-logo="" group-title="欧洲/德国",FIFA+
-https://jmp2.uk/plu-660bfc7b2433010008def3e3.m3u8
+https://jmp2.uk/plu-660c29f80cd4630008f1547c.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="FIFAPlus.uk@English" tvg-name="FIFA+" tvg-logo="" group-title="欧洲/德国",FIFA+
-https://jmp2.uk/plu-660c29f80cd4630008f1547c.m3u8
+https://jmp2.uk/plu-660bfc7b2433010008def3e3.m3u8
 #EXTINF:-1 tvg-id="Farmland TV" tvg-name="Farmland TV" tvg-logo="" group-title="欧洲/德国",Farmland TV
 https://jmp2.uk/plu-663a15d7cb3ea10008edac88.m3u8
 #EXTINF:-1 tvg-id="FilmGold Germany" tvg-name="FilmGold Germany" tvg-logo="" group-title="欧洲/德国",FilmGold Germany
@@ -4555,10 +4450,10 @@ https://customer-x8zydurm357k8j9p.cloudflarestream.com/5b46490d20cdd87fcac238b00
 https://jmp2.uk/plu-5ce40f42ba7f7f5ea9518fe1.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="IcePilots.us@Germany" tvg-name="Ice Pilots" tvg-logo="" group-title="欧洲/德国",Ice Pilots
-https://jmp2.uk/plu-62cd97fb9f8154000727516c.m3u8
+https://jmp2.uk/plu-61b9edc4a4ca6100070bb407.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="IcePilots.us@Germany" tvg-name="Ice Pilots" tvg-logo="" group-title="欧洲/德国",Ice Pilots
-https://jmp2.uk/plu-61b9edc4a4ca6100070bb407.m3u8
+https://jmp2.uk/plu-62cd97fb9f8154000727516c.m3u8
 #EXTINF:-1 tvg-id="Just.fishing.ch" tvg-name="Just.fishing" tvg-logo="" group-title="欧洲/德国" tvg-id-orig="Just.fishing",Just.fishing
 https://jmp2.uk/plu-61b33085897b9d000702b72e.m3u8
 #EXTINF:-1 tvg-id="Juwelo.de@SD" tvg-name="Juwelo" tvg-logo="" group-title="欧洲/德国",Juwelo
@@ -4643,28 +4538,28 @@ https://jmp2.uk/plu-5f1ab3c7778230000735cf41.m3u8
 https://jmp2.uk/plu-5caf330ea5068259a32320fd.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="MTV Dating" tvg-name="MTV Dating" tvg-logo="" group-title="欧洲/德国",MTV Dating
-https://jmp2.uk/plu-6851407c21f49d1b9d177493.m3u8
+https://jmp2.uk/plu-600169ec77e6f70008fa9cf0.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="MTV Dating" tvg-name="MTV Dating" tvg-logo="" group-title="欧洲/德国",MTV Dating
-https://jmp2.uk/plu-600169ec77e6f70008fa9cf0.m3u8
+https://jmp2.uk/plu-6851407c21f49d1b9d177493.m3u8
 #EXTINF:-1 tvg-id="MTV Pluto TV" tvg-name="MTV Pluto TV" tvg-logo="" group-title="欧洲/德国",MTV Pluto TV
 https://jmp2.uk/plu-5caf325764025859afdd6c4d.m3u8
 #EXTINF:-1 tvg-id="MTV Reality" tvg-name="MTV Reality" tvg-logo="" group-title="欧洲/德国",MTV Reality
 https://jmp2.uk/plu-685136fb33a52de120bbb086.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="MTV Reality" tvg-name="MTV Reality" tvg-logo="" group-title="欧洲/德国",MTV Reality
-https://jmp2.uk/plu-685137f4a1e091e16f2dd471.m3u8
+https://jmp2.uk/plu-6130d8dc943001000708548d.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="MTV Reality" tvg-name="MTV Reality" tvg-logo="" group-title="欧洲/德国",MTV Reality
-https://jmp2.uk/plu-6130d8dc943001000708548d.m3u8
+https://jmp2.uk/plu-685137f4a1e091e16f2dd471.m3u8
 #EXTINF:-1 tvg-id="MTV Teen Mom" tvg-name="MTV Teen Mom" tvg-logo="" group-title="欧洲/德国",MTV Teen Mom
 https://jmp2.uk/plu-5cffcf5686dfe15595fb3f56.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="MTV Teen Mom" tvg-name="MTV Teen Mom" tvg-logo="" group-title="欧洲/德国",MTV Teen Mom
-https://jmp2.uk/plu-61c092157e1b8b0007372a35.m3u8
+https://jmp2.uk/plu-604f81a49ef73300070e554f.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="MTV Teen Mom" tvg-name="MTV Teen Mom" tvg-logo="" group-title="欧洲/德国",MTV Teen Mom
-https://jmp2.uk/plu-604f81a49ef73300070e554f.m3u8
+https://jmp2.uk/plu-61c092157e1b8b0007372a35.m3u8
 #EXTINF:-1 tvg-id="MagentaMusik360.de@SD" tvg-name="Magenta Musik 360" tvg-logo="" group-title="欧洲/德国",Magenta Musik 360
 https://streaming.magentamusik.de/csm/573870/magentamusik1/index.m3u8
 #EXTINF:-1 tvg-id="McLeodsTochter.de@DACH" tvg-name="McLeods Töchter" tvg-logo="" group-title="欧洲/德国",McLeods Töchter
@@ -4672,11 +4567,11 @@ https://jmp2.uk/plu-66c6fcfc6838ee00085beb1a.m3u8
 #EXTINF:-1 tvg-id="Melrose Place" tvg-name="Melrose Place" tvg-logo="" group-title="欧洲/德国",Melrose Place
 https://jmp2.uk/plu-64be745340962900080b55e7.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Melrose Place" tvg-name="Melrose Place" tvg-logo="" group-title="欧洲/德国",Melrose Place
-https://jmp2.uk/plu-62a0ae0e4e47a30007fe21bb.m3u8
-# 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="PlutoTVMelrosePlace.us@Spain" tvg-name="Melrose Place" tvg-logo="" group-title="欧洲/德国",Melrose Place
 https://jmp2.uk/plu-6245c03922d9d4000760d205.m3u8
+# 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Melrose Place" tvg-name="Melrose Place" tvg-logo="" group-title="欧洲/德国",Melrose Place
+https://jmp2.uk/plu-62a0ae0e4e47a30007fe21bb.m3u8
 #EXTINF:-1 tvg-id="Merhaba Türkische Serien" tvg-name="Merhaba Türkische Serien" tvg-logo="" group-title="欧洲/德国",Merhaba Türkische Serien
 https://jmp2.uk/plu-6864e8f264d94c1425fb4563.m3u8
 #EXTINF:-1 tvg-id="Mission Impossible" tvg-name="Mission Impossible" tvg-logo="" group-title="欧洲/德国",Mission Impossible
@@ -4893,10 +4788,10 @@ https://jmp2.uk/plu-5d4af1803e7983b391d73b13.m3u8
 https://jmp2.uk/plu-62f4f4b88157cf00075c22db.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Pluto TV Horror" tvg-name="Pluto TV Horror" tvg-logo="" group-title="欧洲/德国",Pluto TV Horror
-https://jmp2.uk/plu-63a1c9790cc44a0007dc8857.m3u8
+https://jmp2.uk/plu-6267d4d1fb694f0007a6af0e.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Pluto TV Horror" tvg-name="Pluto TV Horror" tvg-logo="" group-title="欧洲/德国",Pluto TV Horror
-https://jmp2.uk/plu-6267d4d1fb694f0007a6af0e.m3u8
+https://jmp2.uk/plu-63a1c9790cc44a0007dc8857.m3u8
 #EXTINF:-1 tvg-id="PlutoTVHorrorSerien.de@DACH" tvg-name="Pluto TV Horror-Serien" tvg-logo="" group-title="欧洲/德国",Pluto TV Horror-Serien
 https://jmp2.uk/plu-67ff7d9c7fc25e0e72451bc9.m3u8
 #EXTINF:-1 tvg-id="PlutoTVKultComedies.de@DACH" tvg-name="Pluto TV Kult Comedies" tvg-logo="" group-title="欧洲/德国",Pluto TV Kult Comedies
@@ -4916,10 +4811,10 @@ https://jmp2.uk/plu-5be1c3f9851dd5632e2c91b2.m3u8
 https://jmp2.uk/plu-5f98487036af340008da1e37.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Pluto TV Paranormal" tvg-name="Pluto TV Paranormal" tvg-logo="" group-title="欧洲/德国",Pluto TV Paranormal
-https://jmp2.uk/plu-62b30beb81f89900071fc7b9.m3u8
+https://jmp2.uk/plu-612ce5214bb5790007ad3016.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Pluto TV Paranormal" tvg-name="Pluto TV Paranormal" tvg-logo="" group-title="欧洲/德国",Pluto TV Paranormal
-https://jmp2.uk/plu-612ce5214bb5790007ad3016.m3u8
+https://jmp2.uk/plu-62b30beb81f89900071fc7b9.m3u8
 #EXTINF:-1 tvg-id="PlutoTVPolizeiserien.de@DACH" tvg-name="Pluto TV Polizeiserien" tvg-logo="" group-title="欧洲/德国",Pluto TV Polizeiserien
 https://jmp2.uk/plu-64be64445dc166000899ce75.m3u8
 #EXTINF:-1 tvg-id="Pluto TV Romance" tvg-name="Pluto TV Romance" tvg-logo="" group-title="欧洲/德国",Pluto TV Romance
@@ -4928,10 +4823,10 @@ https://jmp2.uk/plu-5dc287ce3086a20009f5024c.m3u8
 https://jmp2.uk/plu-60ed498c4248a400077c0b9d.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Pluto TV Sci-Fi" tvg-name="Pluto TV Sci-Fi" tvg-logo="" group-title="欧洲/德国",Pluto TV Sci-Fi
-https://jmp2.uk/plu-61f9598588f86000078ee7d6.m3u8
+https://jmp2.uk/plu-5f6a38eaa5b68b0007a00e7a.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Pluto TV Sci-Fi" tvg-name="Pluto TV Sci-Fi" tvg-logo="" group-title="欧洲/德国",Pluto TV Sci-Fi
-https://jmp2.uk/plu-5f6a38eaa5b68b0007a00e7a.m3u8
+https://jmp2.uk/plu-61f9598588f86000078ee7d6.m3u8
 #EXTINF:-1 tvg-id="Pluto TV Science" tvg-name="Pluto TV Science" tvg-logo="" group-title="欧洲/德国",Pluto TV Science
 https://jmp2.uk/plu-5d767b4889bca2ce7b73ef2e.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
@@ -4950,11 +4845,11 @@ https://jmp2.uk/plu-62f53dc6ee9a0400071dc22b.m3u8
 #EXTINF:-1 tvg-id="Pluto TV Snooker 900" tvg-name="Pluto TV Snooker 900" tvg-logo="" group-title="欧洲/德国",Pluto TV Snooker 900
 https://jmp2.uk/plu-68ac5543a1ac0c90f2c8943e.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
-#EXTINF:-1 tvg-id="PlutoTVSnooker900.se@DK" tvg-name="Pluto TV Snooker 900" tvg-logo="" group-title="欧洲/德国",Pluto TV Snooker 900
-https://jmp2.uk/plu-68ac55bb3efb41cd979a65ec.m3u8
-# 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Pluto TV Snooker 900" tvg-name="Pluto TV Snooker 900" tvg-logo="" group-title="欧洲/德国",Pluto TV Snooker 900
 https://jmp2.uk/plu-69148c470155f9b136b5d856.m3u8
+# 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
+#EXTINF:-1 tvg-id="PlutoTVSnooker900.se@DK" tvg-name="Pluto TV Snooker 900" tvg-logo="" group-title="欧洲/德国",Pluto TV Snooker 900
+https://jmp2.uk/plu-68ac55bb3efb41cd979a65ec.m3u8
 #EXTINF:-1 tvg-id="PlutoTVSpace.de@DACH" tvg-name="Pluto TV Space" tvg-logo="" group-title="欧洲/德国",Pluto TV Space
 https://jmp2.uk/plu-61409f8d6feb30000766b675.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
@@ -4974,10 +4869,10 @@ https://jmp2.uk/plu-69492467ae33e24d916e56cf.m3u8
 https://jmp2.uk/plu-615333098185f00008715a56.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Pluto TV True Crime" tvg-name="Pluto TV True Crime" tvg-logo="" group-title="欧洲/德国",Pluto TV True Crime
-https://jmp2.uk/plu-61c097ec8bb1830008e3f962.m3u8
+https://jmp2.uk/plu-64a3f200f238ce0008d47247.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Pluto TV True Crime" tvg-name="Pluto TV True Crime" tvg-logo="" group-title="欧洲/德国",Pluto TV True Crime
-https://jmp2.uk/plu-64a3f200f238ce0008d47247.m3u8
+https://jmp2.uk/plu-61c097ec8bb1830008e3f962.m3u8
 #EXTINF:-1 tvg-id="PlutoTVWestern.de@DACH" tvg-name="Pluto TV Western" tvg-logo="" group-title="欧洲/德国",Pluto TV Western
 https://jmp2.uk/plu-630dd3b2605f140007e002f5.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
@@ -5028,6 +4923,11 @@ https://rt-ger.rttv.com/dvr/rtdeutsch/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="ΑRT.gr" tvg-name="RT DE" tvg-logo="" group-title="欧洲/德国" tvg-id-orig="RTDE.de@SD",RT DE
 https://rt-ger.rttv.com/live/rtdeutsch/playlist.m3u8
+#EXTINF:-1 tvg-id="RTL.de" tvg-name="RTL" tvg-logo="" group-title="欧洲/德国" tvg-id-orig="RTL.de@SD",RTL
+https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8
+# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="RTL.HD.pl" tvg-name="RTL" tvg-logo="" group-title="欧洲/德国" tvg-id-orig="RTL.hu@SD",RTL
+http://88.212.7.14/live/test_rtl_klub_hungary_1200_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="RTL1025Doc.it" tvg-name="RTL 102.5 Doc" tvg-logo="https://i.imgur.com/1gAeWPP.png" group-title="欧洲/德国",RTL 102.5 Doc
 https://streamcdnb12-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S51100361/0Fb4R3k82b5Z/playlist_video.m3u8
 #EXTINF:-1 tvg-id="RTL1025Napule.it" tvg-name="RTL 102.5 Napule" tvg-logo="https://i.imgur.com/jFD0oOD.png" group-title="欧洲/德国",RTL 102.5 Napule
@@ -5207,6 +5107,17 @@ https://jmp2.uk/plu-686cff3224918d4300fa542b.m3u8
 https://jmp2.uk/plu-691491c6bb69fb3258c3524a.m3u8
 #EXTINF:-1 tvg-id="Tele.5.de" tvg-name="TELE 5" tvg-logo="" group-title="欧洲/德国" tvg-id-orig="TELE5.de@SD",TELE 5
 https://wer.hopslan.com/tele5X/index.m3u8
+#EXTINF:-1 tvg-id="TLC.cz" tvg-name="TLC" tvg-logo="" group-title="欧洲/德国" tvg-id-orig="TLC.cz@SD",TLC
+http://88.212.15.50/live/test_tlc_1200_atk/playlist.m3u8
+# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="TLC.HD..gr" tvg-name="TLC" tvg-logo="" group-title="欧洲/德国" tvg-id-orig="TLC.hu@SD",TLC
+http://88.212.7.14/live/tlc_hungary/index.m3u8
+# 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="TLC.de" tvg-name="TLC" tvg-logo="" group-title="欧洲/德国" tvg-id-orig="TLC.de@SD",TLC
+https://wer.hopslan.com/tlcX/index.m3u8
+# 备份3 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="TLC.HD..gr" tvg-name="TLC" tvg-logo="" group-title="欧洲/德国" tvg-id-orig="TLC.ro@SD",TLC
+http://91.235.165.117:8001/play/a08f/index.m3u8
 #EXTINF:-1 tvg-id="TVBozsikeHamburgHD.de@HD" tvg-name="TV Bozsike Hamburg" tvg-logo="" group-title="欧洲/德国",TV Bozsike Hamburg
 https://rtmp.radiobozsike.com/hls/stream1.m3u8
 #EXTINF:-1 tvg-id="TVIngolstadt.de@SD" tvg-name="TV Ingolstadt" tvg-logo="" group-title="欧洲/德国",TV Ingolstadt
@@ -5265,10 +5176,10 @@ https://5889e7d0d6e28.streamlock.net/tide-live/smil:livestream.smil/playlist.m3u
 https://jmp2.uk/plu-64c109735dc1660008a4a2dc.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="TopGear.uk@SD" tvg-name="Top Gear" tvg-logo="" group-title="欧洲/德国",Top Gear
-https://jmp2.uk/plu-620234d766314700075cac86.m3u8
+https://jmp2.uk/plu-60d356a534f63f000850cdd7.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="TopGear.uk@SD" tvg-name="Top Gear" tvg-logo="" group-title="欧洲/德国",Top Gear
-https://jmp2.uk/plu-60d356a534f63f000850cdd7.m3u8
+https://jmp2.uk/plu-620234d766314700075cac86.m3u8
 #EXTINF:-1 tvg-id="Top Sci-Fi" tvg-name="Top Sci-Fi" tvg-logo="" group-title="欧洲/德国",Top Sci-Fi
 https://amg00609-amg00609c5-rakuten-uk-3764.playouts.now.amagi.tv/master.m3u8
 #EXTINF:-1 tvg-id="Top.Serien.de" tvg-name="Top Serien" tvg-logo="" group-title="欧洲/德国" tvg-id-orig="Top Serien",Top Serien
@@ -5392,10 +5303,10 @@ https://hrhls.akamaized.net/hls/live/2024525/hrhls/index.m3u8
 https://jmp2.uk/plu-5e8b580a233dc90007f0cb9d.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="iCarly" tvg-name="iCarly" tvg-logo="" group-title="欧洲/德国",iCarly
-https://jmp2.uk/plu-61c0b9aab7facb0007913908.m3u8
+https://jmp2.uk/plu-6181404ef48321000797bc41.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="iCarly" tvg-name="iCarly" tvg-logo="" group-title="欧洲/德国",iCarly
-https://jmp2.uk/plu-6181404ef48321000797bc41.m3u8
+https://jmp2.uk/plu-61c0b9aab7facb0007913908.m3u8
 #EXTINF:-1 tvg-id="iSTUFF.de@SD" tvg-name="iSTUFF" tvg-logo="" group-title="欧洲/德国",iSTUFF
 https://relay2.cdn.fem-net.de/hls/loop/istuff_live/istuff_live-720p.m3u8
 #EXTINF:-1 tvg-id="kabel.eins.Doku.de" tvg-name="kabel eins Doku" tvg-logo="" group-title="欧洲/德国" tvg-id-orig="kabeleinsDoku.de@SD",kabel eins Doku
@@ -6012,10 +5923,10 @@ https://59d7d6f47d7fc.streamlock.net/visualradio/visualradio/playlist.m3u8
 #EXTINF:-1 tvg-id="Radio.Italia.TV.HD.it" tvg-name="Radio Italia TV" tvg-logo="" group-title="欧洲/意大利" tvg-id-orig="RadioItaliaTV.it@SD",Radio Italia TV
 https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8
 #EXTINF:-1 tvg-id="Radio.Italia.Trend.Tv.HD.it" tvg-name="Radio Italia Trend" tvg-logo="" group-title="欧洲/意大利" tvg-id-orig="RadioItaliaTrendTV.it@SD",Radio Italia Trend
-https://radioitalia-samsungitaly.amagi.tv/playlist.m3u8
+https://amg00745-radioitailaspa-radioitalia-rakuten-sucsc.amagi.tv/hls/amagi_hls_data_rakutenAA-radioitalia-rakuten/CDN/master.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Radio.Italia.Trend.Tv.HD.it" tvg-name="Radio Italia Trend" tvg-logo="" group-title="欧洲/意大利" tvg-id-orig="RadioItaliaTrendTV.it@SD",Radio Italia Trend
-https://amg00745-radioitailaspa-radioitalia-rakuten-sucsc.amagi.tv/hls/amagi_hls_data_rakutenAA-radioitalia-rakuten/CDN/master.m3u8
+https://radioitalia-samsungitaly.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioMonteCarloTV.it@SD" tvg-name="Radio Monte Carlo TV" tvg-logo="" group-title="欧洲/意大利",Radio Monte Carlo TV
 http://95.141.36.9:8080/stream/180/index.m3u8
 #EXTINF:-1 tvg-id="RADIONORBA.TV.it" tvg-name="Radio Norba TV" tvg-logo="" group-title="欧洲/意大利" tvg-id-orig="RadioNorbaTV.it@SD",Radio Norba TV
@@ -6447,11 +6358,6 @@ https://64b16f23efbee.streamlock.net/telegela/telegela/playlist.m3u8
 http://live.sloode.com:1935/telegranda_live/C2AD-0664-DC75-4744/playlist.m3u8
 #EXTINF:-1 tvg-id="Telejato.it@SD" tvg-name="Telejato" tvg-logo="" group-title="欧洲/意大利",Telejato
 https://telejato.liberotratto.com/hls/0/stream.m3u8
-#EXTINF:-1 tvg-id="TelekanalRAI.ua@SD" tvg-name="Telekanal RAI" tvg-logo="" group-title="欧洲/意大利",Telekanal RAI
-http://92.253.233.136/uploads/playlist.m3u8
-# 备份1 | 未验证 | 时延 - | 画质 SD | 来源 hujingguang
-#EXTINF:-1 tvg-id="TelekanalRAI.ua" tvg-name="Telekanal RAI" tvg-logo="https://i.imgur.com/Ouv51WB.png" group-title="欧洲/意大利",Telekanal RAI
-https://stream.rai.ua/rai/stream.m3u8
 #EXTINF:-1 tvg-id="Teleliberta.it@SD" tvg-name="Teleliberta" tvg-logo="" group-title="欧洲/意大利",Teleliberta
 https://api.new.livestream.com/accounts/17114188/events/4902226/live.m3u8
 #EXTINF:-1 tvg-id="Telemantova.it@SD" tvg-name="Telemantova" tvg-logo="" group-title="欧洲/意大利",Telemantova
@@ -6501,6 +6407,14 @@ https://jmp2.uk/plu-69ef5682980899a9edf1a884.m3u8
 https://jmp2.uk/plu-69664afedcbf5c784492e422.m3u8
 #EXTINF:-1 tvg-id="Top.Crime.it" tvg-name="Top Crime" tvg-logo="" group-title="欧洲/意大利" tvg-id-orig="TopCrime.it@SD",Top Crime
 https://live02-seg.msf.cdn.mediaset.net/live/ch-lt/lt-clr.isml/index.m3u8
+#EXTINF:-1 tvg-id="Trace.Latina.fr" tvg-name="Trace Latina" tvg-logo="" group-title="欧洲/意大利" tvg-id-orig="TraceLatina.fr@SD",Trace Latina
+https://channels.trace.plus/Traceprod/LATINA_hd/index.m3u8
+# 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Trace.Latina.fr" tvg-name="Trace Latina" tvg-logo="" group-title="欧洲/意大利" tvg-id-orig="TraceLatina.fr@SD",Trace Latina
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracelatinait-samsungit/playlist.m3u8
+# 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Trace.Latina.fr" tvg-name="Trace Latina" tvg-logo="" group-title="欧洲/意大利" tvg-id-orig="TraceLatina.fr@SD",Trace Latina
+https://mumbai-edge.smartplaytv.in/TraceLatina/index.m3u8
 #EXTINF:-1 tvg-id="Trentino.TV.ch" tvg-name="Trentino TV" tvg-logo="" group-title="欧洲/意大利" tvg-id-orig="TrentinoTV.it@SD",Trentino TV
 https://5e73cf528f404.streamlock.net/TrentinoTV/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="Twentyseven.ch" tvg-name="Twentyseven" tvg-logo="" group-title="欧洲/意大利" tvg-id-orig="Twentyseven.it@HD",Twentyseven
@@ -6652,7 +6566,7 @@ https://jmp2.uk/plu-6578852bcbd0d60008f876d7.m3u8
 https://jmp2.uk/plu-657887d9dfed030008ce8aa8.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="I Survived" tvg-name="I Survived" tvg-logo="" group-title="欧洲/挪威",I Survived
-https://8e979536.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX0lTdXJ2aXZlZF9ITFM/playlist.m3u8
+https://a86a4e47.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9JU3Vydml2ZWRfSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="Ice Road Truckers" tvg-name="Ice Road Truckers" tvg-logo="" group-title="欧洲/挪威",Ice Road Truckers
 https://jmp2.uk/plu-657884cba620e30008fe33e1.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
@@ -6660,7 +6574,7 @@ https://jmp2.uk/plu-657884cba620e30008fe33e1.m3u8
 https://jmp2.uk/plu-62beb6c0371e6c000775930f.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Ice Road Truckers" tvg-name="Ice Road Truckers" tvg-logo="" group-title="欧洲/挪威",Ice Road Truckers
-https://6ffa57ba.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX0ljZVJvYWRUcnVja2Vyc19ITFM/playlist.m3u8
+https://7aac8d7e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9JY2VSb2FkVHJ1Y2tlcnNfSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="Inter 24/7" tvg-name="Inter 24/7" tvg-logo="" group-title="欧洲/挪威",Inter 24/7
 https://jmp2.uk/plu-691ed76a9c828fb484f7c2e5.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
@@ -6788,14 +6702,14 @@ https://antik.streaming.tivio.studio/channels/IxLi19VRasgu94bIaXbH/index.m3u8
 #EXTINF:-1 tvg-id="Disney.Junior.cz" tvg-name="Disney Junior" tvg-logo="" group-title="欧洲/捷克" tvg-id-orig="DisneyJunior.cz@SD",Disney Junior
 http://88.212.15.50/live/test_disney_junior/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Disney.Junior.pl" tvg-name="Disney Junior" tvg-logo="" group-title="欧洲/捷克" tvg-id-orig="DisneyJunior.pl@SD",Disney Junior
-http://111.88.7.92:8000/play/a00o/index.m3u8
-# 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Disney.Junior.cz" tvg-name="Disney Junior" tvg-logo="" group-title="欧洲/捷克" tvg-id-orig="DisneyJunior.ro@SD",Disney Junior
 https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/disjr/usergendxvoq4rnd.m3u8
-# 备份3 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
+# 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Disney.Junior.cz" tvg-name="Disney Junior" tvg-logo="" group-title="欧洲/捷克" tvg-id-orig="DisneyJunior.ro@SD",Disney Junior
 https://atlantida1.aquax1.cfd/disjr/usergendxvoq4rnd.m3u8
+# 备份3 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Disney.Junior.pl" tvg-name="Disney Junior" tvg-logo="" group-title="欧洲/捷克" tvg-id-orig="DisneyJunior.pl@SD",Disney Junior
+http://111.88.7.92:8000/play/a00o/index.m3u8
 #EXTINF:-1 tvg-id="ElektrikaTV.cz@SD" tvg-name="Elektrika TV" tvg-logo="" group-title="欧洲/捷克",Elektrika TV
 https://rtmp.elektrika.cz/live/myStream.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="Eurosport4KCzechia.cz@UHD" tvg-name="Eurosport Czechia" tvg-logo="" group-title="欧洲/捷克",Eurosport Czechia
@@ -6916,17 +6830,6 @@ http://88.212.7.14/live/sport2_cz_avc_25p/playlist.m3u8
 http://88.212.15.50/live/test_sport_2/playlist.m3u8
 #EXTINF:-1 tvg-id="Sporty.TV.cz" tvg-name="Sporty TV" tvg-logo="" group-title="欧洲/捷克" tvg-id-orig="SportyTV.cz@SD",Sporty TV
 https://dash2.antik.sk/live/sporty_tv/index.m3u8
-#EXTINF:-1 tvg-id="TLC.cz" tvg-name="TLC" tvg-logo="" group-title="欧洲/捷克" tvg-id-orig="TLC.cz@SD",TLC
-http://88.212.15.50/live/test_tlc_1200_atk/playlist.m3u8
-# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="TLC.HD..gr" tvg-name="TLC" tvg-logo="" group-title="欧洲/捷克" tvg-id-orig="TLC.hu@SD",TLC
-http://88.212.7.14/live/tlc_hungary/index.m3u8
-# 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="TLC.de" tvg-name="TLC" tvg-logo="" group-title="欧洲/捷克" tvg-id-orig="TLC.de@SD",TLC
-https://wer.hopslan.com/tlcX/index.m3u8
-# 备份3 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="TLC.HD..gr" tvg-name="TLC" tvg-logo="" group-title="欧洲/捷克" tvg-id-orig="TLC.ro@SD",TLC
-http://91.235.165.117:8001/play/a08f/index.m3u8
 #EXTINF:-1 tvg-id="TVBarrandov.cz@SD" tvg-name="TV Barrandov" tvg-logo="" group-title="欧洲/捷克",TV Barrandov
 http://88.212.15.50/live/test_barrandov/playlist.m3u8
 #EXTINF:-1 tvg-id="TV.Brno.1.cz" tvg-name="TV Brno 1" tvg-logo="" group-title="欧洲/捷克" tvg-id-orig="TVBrno1.cz@SD",TV Brno 1
@@ -7291,6 +7194,17 @@ https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="ACTV.be@SD" tvg-name="ACTV" tvg-logo="" group-title="欧洲/比利时",ACTV
 https://tvlocales-live.freecaster.com/live/95d2f733-1bc2-4bd5-9b96-c53ed3fc450f/95d2f733-1bc2-4bd5-9b96-c53ed3fc450f.isml/master.m3u8
+#EXTINF:-1 tvg-id="ATV.at" tvg-name="ATV" tvg-logo="" group-title="欧洲/比利时" tvg-id-orig="ATV.hu@SD",ATV
+http://88.212.7.14/live/test_atv_hungary_1200_atk/playlist.m3u8
+# 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
+#EXTINF:-1 tvg-id="ATV.at" tvg-name="ATV" tvg-logo="" group-title="欧洲/比利时" tvg-id-orig="ATV.be@SD",ATV
+https://live.zendzend.com/mpegts/29375_107244/media_mpegts_0.m3u8
+# 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
+#EXTINF:-1 tvg-id="ATV.at" tvg-name="ATV" tvg-logo="" group-title="欧洲/比利时" tvg-id-orig="ATV.at@HD",ATV
+http://212.186.45.34:9981/stream/channelid/692531719?profile=pass
+# 备份3 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="ATV.at" tvg-name="ATV" tvg-logo="" group-title="欧洲/比利时" tvg-id-orig="ATV.hu@SD",ATV
+https://streamservers.atv.hu/atvlive/atvstream_1_aac/playlist.m3u8
 #EXTINF:-1 tvg-id="BAMTV.be@SD" tvg-name="BAM-TV" tvg-logo="" group-title="欧洲/比利时",BAM-TV
 https://bamlive.tv/hls/bamtv.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
@@ -7382,11 +7296,11 @@ https://hlspackager.akamaized.net/live/DB/STERK_TV/HLS/STERK_TV.m3u8
 #EXTINF:-1 tvg-id="StrongmanChampionsLeague.uk@SD" tvg-name="Strongman Champions League" tvg-logo="" group-title="欧洲/比利时",Strongman Champions League
 https://rightsboosterltd-scl-1-be.samsung.wurl.tv/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
-#EXTINF:-1 tvg-id="StrongmanChampionsLeague.uk@SD" tvg-name="Strongman Champions League" tvg-logo="" group-title="欧洲/比利时",Strongman Champions League
-https://rightsboosterltd-scl-1-dk.samsung.wurl.tv/playlist.m3u8
-# 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Strongman.us@Germany" tvg-name="Strongman Champions League" tvg-logo="" group-title="欧洲/比利时",Strongman Champions League
 https://rightsboosterltd-scl-2-eu.rakuten.wurl.tv/playlist.m3u8
+# 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
+#EXTINF:-1 tvg-id="StrongmanChampionsLeague.uk@SD" tvg-name="Strongman Champions League" tvg-logo="" group-title="欧洲/比利时",Strongman Champions League
+https://rightsboosterltd-scl-1-dk.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="StuBru.be@SD" tvg-name="StuBru" tvg-logo="" group-title="欧洲/比利时",StuBru
 https://live.vrtcdn.be/groupb/live/450aa9d1-7173-47f3-aaaa-9701426f8ddd/live.isml/.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
@@ -7634,6 +7548,14 @@ https://jmp2.uk/plu-65cca3e2ec452d0008af3a65.m3u8
 https://jmp2.uk/plu-5f8ed0f17564a300082b676a.m3u8
 #EXTINF:-1 tvg-id="CinedAsiebyPlutoTV.de@FR" tvg-name="Ciné d'Asie by Pluto TV" tvg-logo="" group-title="欧洲/法国",Ciné d'Asie by Pluto TV
 https://jmp2.uk/plu-62f3e2d000418d00070f7dbc.m3u8
+#EXTINF:-1 tvg-id="Comedy.Central.fr" tvg-name="Comedy Central" tvg-logo="" group-title="欧洲/法国" tvg-id-orig="ComedyCentral.fr@SD",Comedy Central
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central/live.livx/playlist.m3u8
+# 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Comedy.Central.fr" tvg-name="Comedy Central" tvg-logo="" group-title="欧洲/法国" tvg-id-orig="ComedyCentral.fr@HD",Comedy Central
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/playlist.m3u8
+# 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Comedy.Central.HD.es" tvg-name="Comedy Central" tvg-logo="" group-title="欧洲/法国" tvg-id-orig="ComedyCentral.se@DK",Comedy Central
+https://jmp2.uk/plu-61c0989431084d0007eab12d.m3u8
 #EXTINF:-1 tvg-id="Crime.District.fr" tvg-name="Crime District" tvg-logo="" group-title="欧洲/法国" tvg-id-orig="CrimeDistrict.fr@SD",Crime District
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/crime_district/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="DAZNCombat.uk@SD" tvg-name="DAZN Combat" tvg-logo="" group-title="欧洲/法国",DAZN Combat
@@ -7695,6 +7617,17 @@ https://jmp2.uk/plu-63921a1bf76e7d0007c998a6.m3u8
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8
 #EXTINF:-1 tvg-id="Equidia Racing Mag" tvg-name="Equidia Racing Mag" tvg-logo="" group-title="欧洲/法国",Equidia Racing Mag
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/racingmag.m3u8
+#EXTINF:-1 tvg-id="Euronews.English.gr" tvg-name="Euronews English" tvg-logo="" group-title="欧洲/法国" tvg-id-orig="EuronewsEnglish.fr@HD",Euronews English
+https://dash4.antik.sk/live/test_euronews/playlist.m3u8
+# 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Euronews.English.gr" tvg-name="Euronews English" tvg-logo="" group-title="欧洲/法国" tvg-id-orig="EuronewsEnglish.fr@SD",Euronews English
+https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8
+# 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Euronews.English.gr" tvg-name="Euronews English" tvg-logo="" group-title="欧洲/法国" tvg-id-orig="EuronewsEnglish.fr@SD",Euronews English
+https://jmp2.uk/plu-61de96114757070008d33cae.m3u8
+# 备份3 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Euronews.English.gr" tvg-name="Euronews English" tvg-logo="" group-title="欧洲/法国" tvg-id-orig="EuronewsEnglish.fr@SD",Euronews English
+https://jmp2.uk/plu-61de90a47365340007f77c27.m3u8
 #EXTINF:-1 tvg-id="EuronewsFrench.fr@SD" tvg-name="Euronews French" tvg-logo="" group-title="欧洲/法国",Euronews French
 https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
@@ -8070,8 +8003,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="MTV.UK.HD.cz" tvg-name="MTV" tvg-logo="" group-title="欧洲/法国" tvg-id-orig="MTV.uk@SD",MTV
 http://85.237.89.70:9590/uk-s/MTV-Music/index.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="MTV.HD.it" tvg-name="MTV" tvg-logo="" group-title="欧洲/法国" tvg-id-orig="MTV.it@SD",MTV
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=177622
+#EXTINF:-1 tvg-id="MTV.de" tvg-name="MTV" tvg-logo="" group-title="欧洲/法国" tvg-id-orig="MTV.de@SD",MTV
+https://ma.anixa.tv/clips/stream/mtv/playlist.php
 #EXTINF:-1 tvg-id="MTVCLASSICS.de@FR" tvg-name="MTV CLASSICS" tvg-logo="" group-title="欧洲/法国",MTV CLASSICS
 https://jmp2.uk/plu-5f92b56a367e170007cd43f4.m3u8
 #EXTINF:-1 tvg-id="Mangas.fr" tvg-name="Mangas" tvg-logo="" group-title="欧洲/法国" tvg-id-orig="Mangas.fr@SD",Mangas
@@ -8458,14 +8391,6 @@ https://channels.trace.plus/Traceprod/TRACE_IVOIRE_hd/index.m3u8
 https://channels.trace.plus/Traceprod/JAMA_hd/index.m3u8
 #EXTINF:-1 tvg-id="TraceKitoko.fr@SD" tvg-name="Trace Kitoko" tvg-logo="" group-title="欧洲/法国",Trace Kitoko
 https://channels.trace.plus/Traceprod/KITOKO_hd/index.m3u8
-#EXTINF:-1 tvg-id="Trace.Latina.fr" tvg-name="Trace Latina" tvg-logo="" group-title="欧洲/法国" tvg-id-orig="TraceLatina.fr@SD",Trace Latina
-https://channels.trace.plus/Traceprod/LATINA_hd/index.m3u8
-# 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Trace.Latina.fr" tvg-name="Trace Latina" tvg-logo="" group-title="欧洲/法国" tvg-id-orig="TraceLatina.fr@SD",Trace Latina
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracelatinait-samsungit/playlist.m3u8
-# 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Trace.Latina.fr" tvg-name="Trace Latina" tvg-logo="" group-title="欧洲/法国" tvg-id-orig="TraceLatina.fr@SD",Trace Latina
-https://mumbai-edge.smartplaytv.in/TraceLatina/index.m3u8
 #EXTINF:-1 tvg-id="TraceMboa.fr@SD" tvg-name="Trace Mboa" tvg-logo="" group-title="欧洲/法国",Trace Mboa
 https://channels.trace.plus/Traceprod/MBOA_hd/index.m3u8
 #EXTINF:-1 tvg-id="TraceMuzika.fr@SD" tvg-name="Trace Muzika" tvg-logo="" group-title="欧洲/法国",Trace Muzika
@@ -8643,32 +8568,6 @@ https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae0
 http://185.227.34.179:8080/ci_polsat_hd/index.m3u8
 #EXTINF:-1 tvg-id="Disco.Polo.Music.pl" tvg-name="Disco Polo Music" tvg-logo="" group-title="欧洲/波兰" tvg-id-orig="DiscoPoloMusic.pl@SD",Disco Polo Music
 http://185.227.34.179:8080/disco-polo-music/index.m3u8
-#EXTINF:-1 tvg-id="Disney.Channel.HD.pl" tvg-name="Disney Channel" tvg-logo="" group-title="欧洲/波兰" tvg-id-orig="DisneyChannel.pl@HD",Disney Channel
-http://185.227.34.179:8080/disney-channel-hd/index.m3u8
-# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Disney.Channel.HD.pl" tvg-name="Disney Channel" tvg-logo="" group-title="欧洲/波兰" tvg-id-orig="DisneyChannel.bg@SD",Disney Channel
-http://87.120.179.187:8000/play/a010
-# 备份2 | 近期验证 | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Disney.Channel.HD.pl" tvg-name="Disney Channel" tvg-logo="" group-title="欧洲/波兰" tvg-id-orig="DisneyChannel.bg@SD",Disney Channel
-http://213.91.179.28:8000/play/a059
-# 备份3 | 近期验证 | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Disney.Channel.cz" tvg-name="Disney Channel" tvg-logo="" group-title="欧洲/波兰" tvg-id-orig="DisneyChannel.cz@SD",Disney Channel
-http://88.212.15.50/live/test_disney/playlist.m3u8
-# 备份4 | 近期验证 | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Disney.Channel.HD.pl" tvg-name="Disney Channel" tvg-logo="" group-title="欧洲/波兰" tvg-id-orig="DisneyChannel.hu@SD",Disney Channel
-http://88.212.7.14/live/disney_channel_hun/index.m3u8
-# 备份5 | 近期验证 | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Disney.Channel.HD.pl" tvg-name="Disney Channel" tvg-logo="" group-title="欧洲/波兰" tvg-id-orig="DisneyChannel.hu@SD",Disney Channel
-http://193.33.39.108:9019/play/a00n
-# 备份6 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Disney.Channel.HD.pl" tvg-name="Disney Channel" tvg-logo="" group-title="欧洲/波兰" tvg-id-orig="DisneyChannel.pt@SD",Disney Channel
-http://151.80.18.177:86/Disney_Channel_HD/index.m3u8
-# 备份7 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Disney.Channel.HD.pl" tvg-name="Disney Channel" tvg-logo="" group-title="欧洲/波兰" tvg-id-orig="DisneyChannel.be@SD",Disney Channel
-http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass
-# 备份8 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="Disney.Channel.HD.pl" tvg-name="Disney Channel" tvg-logo="" group-title="欧洲/波兰" tvg-id-orig="DisneyChannel.pt@SD",Disney Channel
-http://zntx.dyndns.org:8085/hls/disney.m3u8
 #EXTINF:-1 tvg-id="Disney.XD.pl" tvg-name="Disney XD" tvg-logo="" group-title="欧洲/波兰" tvg-id-orig="DisneyXD.pl@SD",Disney XD
 http://185.227.34.179:8080/disney-xd/index.m3u8
 #EXTINF:-1 tvg-id="DrGMedicalExaminer.pl@HD" tvg-name="Dr G Medical Examiner" tvg-logo="" group-title="欧洲/波兰",Dr G Medical Examiner
@@ -8870,10 +8769,10 @@ https://prx-y5cf8.mediatool.tv/playout/tbn-abr67/index.m3u8
 #EXTINF:-1 tvg-id="TNAWrestlingChannel.pl@SD" tvg-name="TNA Wrestling Channel" tvg-logo="" group-title="欧洲/波兰",TNA Wrestling Channel
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883039
 #EXTINF:-1 tvg-id="TOPBarca.pl@SD" tvg-name="TOP Barca" tvg-logo="" group-title="欧洲/波兰",TOP Barca
-https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8
+https://amg17560-fcb-amg17560c2-samsung-es-9803.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg17560-fcbarcelona-topbarcaspanish-samsunges/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="TOPBarca.pl@SD" tvg-name="TOP Barca" tvg-logo="" group-title="欧洲/波兰",TOP Barca
-https://amg17560-fcb-amg17560c2-samsung-es-9803.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg17560-fcbarcelona-topbarcaspanish-samsunges/playlist.m3u8
+https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8
 #EXTINF:-1 tvg-id="TTV.HD.pl" tvg-name="TTV" tvg-logo="" group-title="欧洲/波兰" tvg-id-orig="TTV.pl@SD",TTV
 http://91.226.96.110:5555/TTV/index.m3u8
 #EXTINF:-1 tvg-id="TV.ASTA.HD.pl" tvg-name="TV ASTA" tvg-logo="" group-title="欧洲/波兰" tvg-id-orig="TVASTA.pl@SD",TV ASTA
@@ -9257,10 +9156,10 @@ https://svt-live-channel.akamaized.net/l6/se/svtk/master-fmp4.m3u8?defaultSubLan
 https://amg01576-blueskyeenterta-lovepetsemea-samsungse-ctamh.amagi.tv/playlist/amg01576-blueskyeenterta-lovepetsemea-samsungse/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="LovePets.ca@US" tvg-name="Love Pets" tvg-logo="" group-title="欧洲/瑞典",Love Pets
-https://rakutenaa-blueskyent-lovepetsemea-rakuten-ikc4q.amagi.tv/playlist/rakutenAA-blueskyent-lovepetsemea-rakuten/playlist.m3u8
+https://amg01576-blueskyeenterta-lovepetsemea-samsunguk-32fso.amagi.tv/playlist/amg01576-blueskyeenterta-lovepetsemea-samsunguk/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="LovePets.ca@US" tvg-name="Love Pets" tvg-logo="" group-title="欧洲/瑞典",Love Pets
-https://amg01576-blueskyeenterta-lovepetsemea-samsunguk-32fso.amagi.tv/playlist/amg01576-blueskyeenterta-lovepetsemea-samsunguk/playlist.m3u8
+https://rakutenaa-blueskyent-lovepetsemea-rakuten-ikc4q.amagi.tv/playlist/rakutenAA-blueskyent-lovepetsemea-rakuten/playlist.m3u8
 #EXTINF:-1 tvg-id="Lyxfallan.se@SE" tvg-name="Lyxfällan" tvg-logo="" group-title="欧洲/瑞典",Lyxfällan
 https://jmp2.uk/plu-61c18f62f5acaf0007f83135.m3u8
 #EXTINF:-1 tvg-id="LyxfallanDanmark.se@SE" tvg-name="Lyxfällan Danmark" tvg-logo="" group-title="欧洲/瑞典",Lyxfällan Danmark
@@ -9673,6 +9572,14 @@ https://www.btv.ro/hls/banat-tv.m3u8
 http://91.235.165.117:8002/play/bautyon_hd/index.m3u8
 #EXTINF:-1 tvg-id="BihorTV.ro@SD" tvg-name="Bihor TV" tvg-logo="" group-title="欧洲/罗马尼亚",Bihor TV
 https://bihor-tv.ro/hls/bihortv.m3u8
+#EXTINF:-1 tvg-id="Bollywood.HD.pl" tvg-name="Bollywood" tvg-logo="" group-title="欧洲/罗马尼亚" tvg-id-orig="Bollywood.ru@HD",Bollywood
+http://176.118.197.101/Bollywood_HD/index.m3u8
+# 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Bollywood.HD.pl" tvg-name="Bollywood" tvg-logo="" group-title="欧洲/罗马尼亚" tvg-id-orig="BollywoodHD.ro@SD",Bollywood
+http://103.213.31.109:90/BollywoodHD/playlist.m3u8
+# 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Bollywood.HD.pl" tvg-name="Bollywood" tvg-logo="" group-title="欧洲/罗马尼亚" tvg-id-orig="Bollywood.ru@HD",Bollywood
+http://185.121.1.163:8083/Bollywood/index.m3u8
 #EXTINF:-1 tvg-id="BollywoodClassic.ro@Romania" tvg-name="Bollywood Classic Romania" tvg-logo="" group-title="欧洲/罗马尼亚",Bollywood Classic Romania
 https://hls02ns.antenaplay.ro/hls/bollywood-sd/index.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
@@ -9938,6 +9845,11 @@ https://jstre.am/live/jsl:2gNjpghXRLE.m3u8
 http://91.235.165.117:8001/play/a087/index.m3u8
 #EXTINF:-1 tvg-id="SportTotalFM.ro@SD" tvg-name="Sport Total FM" tvg-logo="" group-title="欧洲/罗马尼亚",Sport Total FM
 https://livesptfm.com/SPTFM/Live/playlist.m3u8
+#EXTINF:-1 tvg-id="TVAS.ro@SD" tvg-name="TV AS" tvg-logo="" group-title="欧洲/罗马尼亚",TV AS
+https://hls01ns.antenaplay.ro/hls/tv-as-sd/index.m3u8
+# 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="TVAS.rs@SD" tvg-name="TV AS" tvg-logo="" group-title="欧洲/罗马尼亚",TV AS
+https://stream.toobimedia.org/public/assabac.m3u8
 #EXTINF:-1 tvg-id="TVArad.ro@SD" tvg-name="TV Arad" tvg-logo="" group-title="欧洲/罗马尼亚",TV Arad
 https://live.djemba.ro/memfs/1b01c281-126d-4787-9d51-9e06c96bb9f9.m3u8
 #EXTINF:-1 tvg-id="TVBuzau.ro@SD" tvg-name="TV Buzau" tvg-logo="" group-title="欧洲/罗马尼亚",TV Buzau
@@ -10264,10 +10176,10 @@ https://jmp2.uk/plu-62556bfa3261a300076b0baa.m3u8
 #EXTINF:-1 tvg-id="Artist of the Year" tvg-name="Artist of the Year" tvg-logo="" group-title="欧洲/英国",Artist of the Year
 https://d3cm8xyrjwa22p.cloudfront.net/30504/88896035/hls/master.m3u8?ads.xumo_channelId=88896035
 #EXTINF:-1 tvg-id="Ax Men" tvg-name="Ax Men" tvg-logo="" group-title="欧洲/英国",Ax Men
-https://36dc2f37.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX0F4TWVuX0hMUw/playlist.m3u8
+https://bcadcc64.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BeE1lbl9ITFM/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Ax Men" tvg-name="Ax Men" tvg-logo="" group-title="欧洲/英国",Ax Men
-https://bcadcc64.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BeE1lbl9ITFM/playlist.m3u8
+https://36dc2f37.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX0F4TWVuX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="BBC.HD.dk" tvg-name="BBC" tvg-logo="" group-title="欧洲/英国" tvg-id-orig="BBC",BBC
 https://jmp2.uk/SamsungTVPlus/US4000033L.m3u8
 #EXTINF:-1 tvg-id="BBC1.fr" tvg-name="BBC 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/BBC_Logo_2021.svg/2880px-BBC_Logo_2021.svg.png" group-title="欧洲/英国" tvg-id-orig="BBCUHD1.uk",BBC 1
@@ -10696,10 +10608,10 @@ http://start.agmediachandigarh.com/gaundapunjab/tv/playlist.m3u8
 https://vs-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_hd/hevc_iptv_mse_v0.mpd
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="BBC.Two.HD.uk" tvg-name="BBC Two" tvg-logo="" group-title="欧洲/英国" tvg-id-orig="BBCTwo.uk@HD",BBC Two
-https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
+https://vs-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_hd/iptv_hd_abr_v1.mpd
 # 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="BBC.Two.HD.uk" tvg-name="BBC Two" tvg-logo="" group-title="欧洲/英国" tvg-id-orig="BBCTwo.uk@HD",BBC Two
-https://vs-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_hd/iptv_hd_abr_v1.mpd
+https://vs-cmaf-push-uk.live.fastly.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_two_hd/pc_hd_abr_v2.mpd
 #EXTINF:-1 tvg-id="BBC.Two.HD.uk" tvg-name="BBC Two Northern Ireland" tvg-logo="" group-title="欧洲/英国" tvg-id-orig="BBCTwo.uk@NorthernIrelandHD",BBC Two Northern Ireland
 https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_northern_ireland_hd/hevc_iptv_mse_v0.mpd
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
@@ -10891,10 +10803,10 @@ http://5.57.74.130/Disney/index.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelScandinavia.uk@SD" tvg-name="Disney Channel Scandinavia" tvg-logo="" group-title="欧洲/英国",Disney Channel Scandinavia
 http://edge02.cdn.omxx.net/live/se/se/disney/disney_channel/index.m3u8
 #EXTINF:-1 tvg-id="DogtheBountyHunter.us@UK" tvg-name="Dog The Bounty Hunter" tvg-logo="" group-title="欧洲/英国",Dog The Bounty Hunter
-https://amg00276-amg00276c11-rakuten-uk-3446.playouts.now.amagi.tv/playlist/amg00276-aetelevisionnetworksfast-dogthebountyhunterall-rakutenuk/playlist.m3u8
+https://amg00276-amg00276c11-samsung-gb-3484.playouts.now.amagi.tv/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="DogtheBountyHunter.us@UK" tvg-name="Dog The Bounty Hunter" tvg-logo="" group-title="欧洲/英国",Dog The Bounty Hunter
-https://amg00276-amg00276c11-samsung-gb-3484.playouts.now.amagi.tv/playlist.m3u8
+https://amg00276-amg00276c11-rakuten-uk-3446.playouts.now.amagi.tv/playlist/amg00276-aetelevisionnetworksfast-dogthebountyhunterall-rakutenuk/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="DogtheBountyHunter.us@US" tvg-name="Dog The Bounty Hunter" tvg-logo="" group-title="欧洲/英国",Dog The Bounty Hunter
 https://jmp2.uk/plu-65787fb36e4f6a0008740127.m3u8
@@ -10952,21 +10864,24 @@ https://amg00145-amg00145c23-samsung-gb-7654.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Fireplace Vibes" tvg-name="Fireplace Vibes" tvg-logo="" group-title="欧洲/英国",Fireplace Vibes
 https://d21izs34d0y5tl.cloudfront.net/Fireplace_4K_SONO20.m3u8
 #EXTINF:-1 tvg-id="Flipping Nation" tvg-name="Flipping Nation" tvg-logo="" group-title="欧洲/英国",Flipping Nation
-https://a64543d5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX0ZsaXBwaW5nTmF0aW9uX0hMUw/playlist.m3u8
+https://d3795432.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9GbGlwcGluZ05hdGlvbl9ITFM/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Flipping Nation" tvg-name="Flipping Nation" tvg-logo="" group-title="欧洲/英国",Flipping Nation
-https://d3795432.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9GbGlwcGluZ05hdGlvbl9ITFM/playlist.m3u8
+https://a64543d5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX0ZsaXBwaW5nTmF0aW9uX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="Foodxp.uk" tvg-name="Foodxp" tvg-logo="" group-title="欧洲/英国" tvg-id-orig="Foodxp.uk@SD",Foodxp
 https://techtraveleat.in/stream.m3u8?id=foodxp
 #EXTINF:-1 tvg-id="Funny AF" tvg-name="Funny AF" tvg-logo="" group-title="欧洲/英国",Funny AF
 https://jmp2.uk/plu-65a6a5e90c7ff50008cb9815.m3u8
-#EXTINF:-1 tvg-id="God.TV.pl" tvg-name="GOD TV" tvg-logo="" group-title="欧洲/英国" tvg-id-orig="GODTV.uk@SD",GOD TV
-https://cdn.pishow.tv/ott/live/1391/master.m3u8
-# 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="God.TV.pl" tvg-name="GOD TV" tvg-logo="" group-title="欧洲/英国" tvg-id-orig="GODTV.uk@SD",GOD TV
-https://d1msejlow1t3l4.cloudfront.net/211125/godtv/chunks.m3u8
-#EXTINF:-1 tvg-id="GODTVAsia.uk@SD" tvg-name="GOD TV Asia" tvg-logo="" group-title="欧洲/英国",GOD TV Asia
+#EXTINF:-1 tvg-id="God.TV.pl" tvg-name="GOD TV Asia" tvg-logo="" group-title="欧洲/英国" tvg-id-orig="GODTV.uk@Asia",GOD TV Asia
 https://d1msejlow1t3l4.cloudfront.net/211125/godtv/playlist.m3u8
+# 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="God.TV.pl" tvg-name="GOD TV Asia" tvg-logo="" group-title="欧洲/英国" tvg-id-orig="GODTV.uk@Asia",GOD TV Asia
+https://cdn.pishow.tv/ott/live/1391/master.m3u8
+# 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="God.TV.pl" tvg-name="GOD TV Asia" tvg-logo="" group-title="欧洲/英国" tvg-id-orig="GODTV.uk@Asia",GOD TV Asia
+https://d1msejlow1t3l4.cloudfront.net/211125/godtv/chunks.m3u8
+#EXTINF:-1 tvg-id="God.TV.pl" tvg-name="GOD TV USA" tvg-logo="" group-title="欧洲/英国" tvg-id-orig="GODTV.uk@USA",GOD TV USA
+https://ott.god.tv/live/us/master.m3u8
 #EXTINF:-1 tvg-id="GREAT!.movies.uk" tvg-name="GREAT! movies" tvg-logo="" group-title="欧洲/英国" tvg-id-orig="GREATmovies.uk@UK",GREAT! movies
 https://amg01753-narrativeuk-amg01753c3-lg-gb-1833.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatmovies-lggb/playlist.m3u8
 #EXTINF:-1 tvg-id="GREAT!.romance.uk" tvg-name="GREAT! romance" tvg-logo="" group-title="欧洲/英国" tvg-id-orig="GREATromance.uk@UK",GREAT! romance
@@ -10985,10 +10900,10 @@ https://jmp2.uk/plu-5f27bbe4779de70007a6d1c1.m3u8
 #EXTINF:-1 tvg-id="GirlfriendsFilms.us@SD" tvg-name="Girlfriends" tvg-logo="" group-title="欧洲/英国",Girlfriends
 https://jmp2.uk/plu-66ba1e4446762a000855cd87.m3u8
 #EXTINF:-1 tvg-id="Great British Menu" tvg-name="Great British Menu" tvg-logo="" group-title="欧洲/英国",Great British Menu
-https://all3media-great-british-menu-1-gb.rakuten.wurl.tv/playlist.m3u8
+https://all3media-great-british-menu-1-gb.samsung.wurl.tv/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Great British Menu" tvg-name="Great British Menu" tvg-logo="" group-title="欧洲/英国",Great British Menu
-https://all3media-great-british-menu-1-gb.samsung.wurl.tv/playlist.m3u8
+https://all3media-great-british-menu-1-gb.rakuten.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="GREAT!.movies.uk" tvg-name="Great! Movies" tvg-logo="" group-title="欧洲/英国" tvg-id-orig="GREATmovies.uk@UK",Great! Movies
 https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/playlist/amg01753-narrativeentert-greatmovies-samsunguk/playlist.m3u8
 #EXTINF:-1 tvg-id="GREAT!.romance.uk" tvg-name="Great! Romance" tvg-logo="" group-title="欧洲/英国" tvg-id-orig="GREATromance.uk@UK",Great! Romance
@@ -11016,28 +10931,28 @@ https://l5.cloudskep.com/hellenictv/htv/playlist.m3u8
 #EXTINF:-1 tvg-id="Hercules: The Legendary Journeys" tvg-name="Hercules: The Legendary Journeys" tvg-logo="" group-title="欧洲/英国",Hercules: The Legendary Journeys
 https://jmp2.uk/plu-68e38aaf8082ad3760def7bc.m3u8
 #EXTINF:-1 tvg-id="Highway Thru Hell" tvg-name="Highway Thru Hell" tvg-logo="" group-title="欧洲/英国",Highway Thru Hell
-https://amg00627-amg00627c15-rakuten-uk-4803.playouts.now.amagi.tv/playlist.m3u8
+https://duplpbng64yvf.cloudfront.net/HighwayThruHell.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Highway Thru Hell" tvg-name="Highway Thru Hell" tvg-logo="" group-title="欧洲/英国",Highway Thru Hell
-https://duplpbng64yvf.cloudfront.net/HighwayThruHell.m3u8
+https://amg00627-amg00627c15-rakuten-uk-4803.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="HistoryHit.uk@SD" tvg-name="History Hit" tvg-logo="" group-title="欧洲/英国",History Hit
 https://lds-timeline-rakuten.amagi.tv/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="HistoryHit.uk@SD" tvg-name="History Hit" tvg-logo="" group-title="欧洲/英国",History Hit
 https://timeline-samsung-uk.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="History Hunters" tvg-name="History Hunters" tvg-logo="" group-title="欧洲/英国",History Hunters
-https://amg00841-amg00841c7-rakuten-uk-2820.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-historyhuntersrakuten-rakutenuk/playlist.m3u8
+https://amg00841-amg00841c9-samsung-gb-3032.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-historyhunterssamsung-samsunggb/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="History Hunters" tvg-name="History Hunters" tvg-logo="" group-title="欧洲/英国",History Hunters
-https://amg00841-amg00841c9-samsung-gb-3032.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-historyhunterssamsung-samsunggb/playlist.m3u8
+https://amg00841-amg00841c7-rakuten-uk-2820.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-historyhuntersrakuten-rakutenuk/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="History Hunters" tvg-name="History Hunters" tvg-logo="" group-title="欧洲/英国",History Hunters
 https://jmp2.uk/plu-65819fc1b9adc4000813f37d.m3u8
 #EXTINF:-1 tvg-id="Hoarders" tvg-name="Hoarders" tvg-logo="" group-title="欧洲/英国",Hoarders
-https://8f2546fe.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0hvYXJkZXJzX0hMUw/playlist.m3u8
+https://eada4a55.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9Ib2FyZGVyc19ITFM/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Hoarders" tvg-name="Hoarders" tvg-logo="" group-title="欧洲/英国",Hoarders
-https://eada4a55.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9Ib2FyZGVyc19ITFM/playlist.m3u8
+https://8f2546fe.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0hvYXJkZXJzX0hMUw/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Hoarders" tvg-name="Hoarders" tvg-logo="" group-title="欧洲/英国",Hoarders
 https://jmp2.uk/plu-698a040b48d98175cb870fc5.m3u8
@@ -11092,10 +11007,10 @@ https://jmp2.uk/plu-686fc8fe1889b4ad04604704.m3u8
 https://blaze-fast-inside-crime-ssai.simplestreamcdn.com/v1/master/774d979dd66704abea7c5b62cb34c6815fda0d35/blaze-fast-inside-crime-amagi/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="InsideCrime.us@UK" tvg-name="Inside Crime" tvg-logo="" group-title="欧洲/英国",Inside Crime
-https://aenetworks-insidecrime-rakuten.amagi.tv/playlist.m3u8
+https://amg00841-aenetworksukane-insidecrime-samsunguk-o968i.amagi.tv/playlist/amg00841-aenetworksukane-insidecrime-samsunguk/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="InsideCrime.us@UK" tvg-name="Inside Crime" tvg-logo="" group-title="欧洲/英国",Inside Crime
-https://amg00841-aenetworksukane-insidecrime-samsunguk-o968i.amagi.tv/playlist/amg00841-aenetworksukane-insidecrime-samsunguk/playlist.m3u8
+https://aenetworks-insidecrime-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Inside Outside" tvg-name="Inside Outside" tvg-logo="" group-title="欧洲/英国",Inside Outside
 https://all3media-international-insideoutside-2-gb.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Intervention" tvg-name="Intervention" tvg-logo="" group-title="欧洲/英国",Intervention
@@ -11223,15 +11138,15 @@ https://appletree-mytimeuk-samsung.amagi.tv/playlist.m3u8
 https://blaze-fast-mystery-tv-ssai.simplestreamcdn.com/v1/master/774d979dd66704abea7c5b62cb34c6815fda0d35/blaze-fast-mystery-tv-amagi/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="MysteryTV.us@UK" tvg-name="Mystery TV" tvg-logo="" group-title="欧洲/英国",Mystery TV
-https://aenetworks-mysterytv-rakuten.amagi.tv/playlist.m3u8
+https://amg00841-aenetworksukane-mysterytv-samsunguk-mggb7.amagi.tv/playlist/amg00841-aenetworksukane-mysterytv-samsunguk/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="MysteryTV.us@UK" tvg-name="Mystery TV" tvg-logo="" group-title="欧洲/英国",Mystery TV
-https://amg00841-aenetworksukane-mysterytv-samsunguk-mggb7.amagi.tv/playlist/amg00841-aenetworksukane-mysterytv-samsunguk/playlist.m3u8
-#EXTINF:-1 tvg-id="Mythbusters.us@UK" tvg-name="Mythbusters" tvg-logo="" group-title="欧洲/英国",Mythbusters
-https://amg00627-amg00627c14-rakuten-uk-4802.playouts.now.amagi.tv/index.m3u8
-# 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
+https://aenetworks-mysterytv-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Mythbusters.us@UK" tvg-name="Mythbusters" tvg-logo="" group-title="欧洲/英国",Mythbusters
 https://d1cgf0ptrv4t22.cloudfront.net/Mythbusters_GB.m3u8
+# 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Mythbusters.us@UK" tvg-name="Mythbusters" tvg-logo="" group-title="欧洲/英国",Mythbusters
+https://amg00627-amg00627c14-rakuten-uk-4802.playouts.now.amagi.tv/index.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Mythbusters.us@UK" tvg-name="Mythbusters" tvg-logo="" group-title="欧洲/英国",Mythbusters
 https://jmp2.uk/plu-5bd833b41843b56328bac189.m3u8
@@ -11290,10 +11205,10 @@ https://sscsott.com/srt/noortvuk/index.m3u8
 #EXTINF:-1 tvg-id="Northern Exposure" tvg-name="Northern Exposure" tvg-logo="" group-title="欧洲/英国",Northern Exposure
 https://jmp2.uk/plu-677fb0e93a225c2d0d8a45bf.m3u8
 #EXTINF:-1 tvg-id="NOW.70s.uk" tvg-name="Now 70s" tvg-logo="" group-title="欧洲/英国" tvg-id-orig="Now70s.uk@SD",Now 70s
-https://lightning-now70s-rakuten.amagi.tv/playlist.m3u8
+https://amg01076-amg01076c1-samsung-gb-6682.playouts.now.amagi.tv/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="NOW.70s.uk" tvg-name="Now 70s" tvg-logo="" group-title="欧洲/英国" tvg-id-orig="Now70s.uk@SD",Now 70s
-https://amg01076-amg01076c1-samsung-gb-6682.playouts.now.amagi.tv/playlist.m3u8
+https://lightning-now70s-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NOW.80s.uk" tvg-name="Now 80's" tvg-logo="" group-title="欧洲/英国" tvg-id-orig="Now 80's",Now 80's
 https://jmp2.uk/plu-6490254fd2c47c00083a5743.m3u8
 #EXTINF:-1 tvg-id="NOW.90s00s.uk" tvg-name="Now 90s & 00s" tvg-logo="" group-title="欧洲/英国" tvg-id-orig="Now90s00s.uk@Poland",Now 90s & 00s
@@ -11303,9 +11218,6 @@ https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/ts-eu-w1-n2/p
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="NOW.90s00s.uk" tvg-name="Now 90s00s" tvg-logo="" group-title="欧洲/英国" tvg-id-orig="Now90s00s.uk@Poland",Now 90s00s
 https://amg01076-amg01076c19-samsung-gb-6683.playouts.now.amagi.tv/playlist/amg01076-lightning-now90s00s-samsunggb/playlist.m3u8
-# 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="NOW.90s00s.uk" tvg-name="Now 90s00s" tvg-logo="" group-title="欧洲/英国" tvg-id-orig="Now90s00s.uk@Poland",Now 90s00s
-https://web-primeprimetv2026.onrender.com/playlist.m3u8
 #EXTINF:-1 tvg-id="OnTheCase.us@UK" tvg-name="On The Case" tvg-logo="" group-title="欧洲/英国",On The Case
 https://jmp2.uk/plu-615af74dfe3d8e0007524511.m3u8
 #EXTINF:-1 tvg-id="PBC.uk@SD" tvg-name="PBC" tvg-logo="" group-title="欧洲/英国",PBC
@@ -11408,10 +11320,10 @@ https://di4fb7mbsq3nf.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="Real Crime Beta" tvg-name="Real Crime Beta" tvg-logo="" group-title="欧洲/英国",Real Crime Beta
 https://lds-realcrimebeta-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="RealWild.uk@SD" tvg-name="Real Wild" tvg-logo="" group-title="欧洲/英国",Real Wild
-https://lds-realwild-rakuten.amagi.tv/playlist.m3u8
+https://lds-realwild-samsunguk.amagi.tv/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="RealWild.uk@SD" tvg-name="Real Wild" tvg-logo="" group-title="欧洲/英国",Real Wild
-https://lds-realwild-samsunguk.amagi.tv/playlist.m3u8
+https://lds-realwild-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ReutersTV.us@SD" tvg-name="Reuters TV" tvg-logo="" group-title="欧洲/英国",Reuters TV
 https://amg00453-reuters-amg00453c1-samsung-gb-2113.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-samsunggb/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
@@ -11442,21 +11354,19 @@ https://jmp2.uk/plu-66f137cb483d460008ece053.m3u8
 #EXTINF:-1 tvg-id="RugbyPassTV.uk@SD" tvg-name="RugbyPass TV" tvg-logo="" group-title="欧洲/英国",RugbyPass TV
 https://97bf7b92.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9SdWdieVBhc3NUVl9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="S4C.HD.uk" tvg-name="S4C" tvg-logo="" group-title="欧洲/英国" tvg-id-orig="S4C.uk@SD",S4C
-https://v2.uk.live.s4c-cdn.co.uk/out/v1/S4C/UK_TX/uk_live/uk-tx-dvb.mpd
+https://matchmaker.live.bidi.net.uk/vs-cmaf-pushb-uk/x=4/i=urn:bbc:pips:service:s4cpbs/pc_hd_abr_v2.mpd
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="S4C.HD.uk" tvg-name="S4C" tvg-logo="" group-title="欧洲/英国" tvg-id-orig="S4C.uk@SD",S4C
-https://v2.uk.live.s4c-cdn.co.uk/out/v1/S4C/UK_TX/uk_live/uk-tx-hls.m3u8
+https://v2.uk.live.s4c-cdn.co.uk/out/v1/S4C/UK_TX/uk_live/uk-tx-dvb.mpd
 # 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="S4C.HD.uk" tvg-name="S4C" tvg-logo="" group-title="欧洲/英国" tvg-id-orig="S4C.uk@SD",S4C
-https://matchmaker.live.bidi.net.uk/vs-cmaf-pushb-uk/x=4/i=urn:bbc:pips:service:s4cpbs/pc_hd_abr_v2.mpd
+https://v2.uk.live.s4c-cdn.co.uk/out/v1/S4C/UK_TX/uk_live/uk-tx-hls.m3u8
 #EXTINF:-1 tvg-id="SabrinaTheTeenageWitch.de@GB" tvg-name="Sabrina The Teenage Witch" tvg-logo="" group-title="欧洲/英国",Sabrina The Teenage Witch
 https://jmp2.uk/plu-66276091cee0d900085fe053.m3u8
 #EXTINF:-1 tvg-id="SangatTV.uk@SD" tvg-name="Sangat TV" tvg-logo="" group-title="欧洲/英国",Sangat TV
 https://mumt06.tangotv.in/qYyB8fXVSANGATTV/index.m3u8
 #EXTINF:-1 tvg-id="SensingMurder.us@UK" tvg-name="Sensing Murder" tvg-logo="" group-title="欧洲/英国",Sensing Murder
 https://jmp2.uk/plu-5e9ed47c26ebb000074af566.m3u8
-#EXTINF:-1 tvg-id="SheffieldLiveTV.uk@SD" tvg-name="Sheffield Live TV" tvg-logo="" group-title="欧洲/英国",Sheffield Live TV
-http://tv.sheffieldlive.org/hls/main.m3u8
 #EXTINF:-1 tvg-id="SimayeAzadi.uk@SD" tvg-name="Simaye Azadi" tvg-logo="" group-title="欧洲/英国",Simaye Azadi
 https://simaytv.akamaized.net/hls/live/2043550/simayhls/index.m3u8
 #EXTINF:-1 tvg-id="Sister Sister" tvg-name="Sister Sister" tvg-logo="" group-title="欧洲/英国",Sister Sister
@@ -11471,12 +11381,6 @@ https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3
 https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3u8
 #EXTINF:-1 tvg-id="SkyNewsExtra3.au" tvg-name="Sky News Extra 3" tvg-logo="https://i.imgur.com/ZsPb8nL.png" group-title="欧洲/英国",Sky News Extra 3
 https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8
-#EXTINF:-1 tvg-id="SkySportsF1.uk@SD" tvg-name="Sky Sports F1" tvg-logo="" group-title="欧洲/英国",Sky Sports F1
-https://cdn.stmify.com/out/v1/SKY_SPORTS_F1/index.m3u8
-#EXTINF:-1 tvg-id="Sky.Sports.NFL.uk" tvg-name="Sky Sports NFL" tvg-logo="" group-title="欧洲/英国" tvg-id-orig="SkySportsNFL.uk@SD",Sky Sports NFL
-https://cdn.stmify.com/out/v1/SKY_SPORTS_ACTION/index.m3u8
-#EXTINF:-1 tvg-id="Sky.Sports.News.cz" tvg-name="Sky Sports News" tvg-logo="" group-title="欧洲/英国" tvg-id-orig="SkySportsNews.uk@SD",Sky Sports News
-https://cdn.stmify.com/out/v1/SKY_SPORTS_PREMIER_LEAGUE/index.m3u8
 #EXTINF:-1 tvg-id="Smurf TV" tvg-name="Smurf TV" tvg-logo="" group-title="欧洲/英国",Smurf TV
 https://d144py1prrd7ns.cloudfront.net/smrfe.m3u8
 #EXTINF:-1 tvg-id="Sonic The Hedgehog" tvg-name="Sonic The Hedgehog" tvg-logo="" group-title="欧洲/英国",Sonic The Hedgehog
@@ -11649,10 +11553,10 @@ https://jmp2.uk/plu-60817936fd2d70000763d2b2.m3u8
 #EXTINF:-1 tvg-id="WipeoutXtra.us@SD" tvg-name="Wipeout Xtra" tvg-logo="" group-title="欧洲/英国",Wipeout Xtra
 https://d36nnn435goed2.cloudfront.net/WipeoutXtraPoweredbyBanijay_GB.m3u8
 #EXTINF:-1 tvg-id="World War TV" tvg-name="World War TV" tvg-logo="" group-title="欧洲/英国",World War TV
-https://aenetworks-worldwartv-rakuten.amagi.tv/playlist.m3u8
+https://amg00841-aenetworksukane-worldwartv-samsunguk-fiod1.amagi.tv/playlist/amg00841-aenetworksukane-worldwartv-samsunguk/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="World War TV" tvg-name="World War TV" tvg-logo="" group-title="欧洲/英国",World War TV
-https://amg00841-aenetworksukane-worldwartv-samsunguk-fiod1.amagi.tv/playlist/amg00841-aenetworksukane-worldwartv-samsunguk/playlist.m3u8
+https://aenetworks-worldwartv-rakuten.amagi.tv/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="World War TV" tvg-name="World War TV" tvg-logo="" group-title="欧洲/英国",World War TV
 https://jmp2.uk/plu-6319ee0cf78bb10007ee5e6b.m3u8
@@ -11807,7 +11711,7 @@ https://amg00654-itvstudios-hellskitchennl-samsungnl-kvxhp.amagi.tv/playlist/amg
 https://amg00654-itvstudios-hellskitchen-samsungse-9n806.amagi.tv/playlist/amg00654-itvstudios-hellskitchen-samsungse/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="HellsKitchen.us@UK" tvg-name="Hell's Kitchen" tvg-logo="" group-title="欧洲/荷兰",Hell's Kitchen
-https://itv-hellskitchen-rakuten.amagi.tv/playlist.m3u8
+https://amg00654-itvstudios-hellskitchen-samsunguk-c8rgt.amagi.tv/playlist/amg00654-itvstudios-hellskitchen-samsunguk/playlist.m3u8
 #EXTINF:-1 tvg-id="HypeVisualRadio.nl@SD" tvg-name="Hype Visual Radio" tvg-logo="" group-title="欧洲/荷兰",Hype Visual Radio
 https://streammix.alsolnet.com/hyperadio/live/playlist.m3u8
 #EXTINF:-1 tvg-id="INFAST.nl@SD" tvg-name="INFAST" tvg-logo="" group-title="欧洲/荷兰",INFAST
@@ -11866,8 +11770,6 @@ https://bpm.tv.delta.nl/hls/combined/1/mobile.m3u8
 https://bpm.tv.delta.nl/hls/combined/2/mobile.m3u8
 #EXTINF:-1 tvg-id="NPO.3.nl" tvg-name="NPO 3" tvg-logo="" group-title="欧洲/荷兰" tvg-id-orig="NPO3.nl@HD",NPO 3
 https://bpm.tv.delta.nl/hls/combined/3/mobile.m3u8
-#EXTINF:-1 tvg-id="NicktoonsScandinavia.nl@SD" tvg-name="Nicktoons Scandinavia" tvg-logo="" group-title="欧洲/荷兰",Nicktoons Scandinavia
-http://edge02.cdn.omxx.net/live/se/se/nickelodeon/nicktoons/index.m3u8
 #EXTINF:-1 tvg-id="OOGTV.nl@SD" tvg-name="OOG TV" tvg-logo="" group-title="欧洲/荷兰",OOG TV
 https://d1xcc1603wntzx.cloudfront.net/nlpo/clr-nlpo/oogtv/index.m3u8
 #EXTINF:-1 tvg-id="ORTSTV.nl@SD" tvg-name="ORTS" tvg-logo="" group-title="欧洲/荷兰",ORTS
@@ -12166,6 +12068,32 @@ http://znty.dyndns.org:5010/hls/axn.m3u8
 http://50.7.120.34:8080/AXN_BLACK/index.m3u8
 #EXTINF:-1 tvg-id="CNNPortugal.pt@SD" tvg-name="CNN Portugal" tvg-logo="" group-title="欧洲/葡萄牙",CNN Portugal
 https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/cnnpt.m3u8
+#EXTINF:-1 tvg-id="Disney.Channel.HD.pl" tvg-name="Disney Channel" tvg-logo="" group-title="欧洲/葡萄牙" tvg-id-orig="DisneyChannel.pl@HD",Disney Channel
+http://185.227.34.179:8080/disney-channel-hd/index.m3u8
+# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Disney.Channel.HD.pl" tvg-name="Disney Channel" tvg-logo="" group-title="欧洲/葡萄牙" tvg-id-orig="DisneyChannel.bg@SD",Disney Channel
+http://87.120.179.187:8000/play/a010
+# 备份2 | 近期验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Disney.Channel.HD.pl" tvg-name="Disney Channel" tvg-logo="" group-title="欧洲/葡萄牙" tvg-id-orig="DisneyChannel.bg@SD",Disney Channel
+http://213.91.179.28:8000/play/a059
+# 备份3 | 近期验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Disney.Channel.cz" tvg-name="Disney Channel" tvg-logo="" group-title="欧洲/葡萄牙" tvg-id-orig="DisneyChannel.cz@SD",Disney Channel
+http://88.212.15.50/live/test_disney/playlist.m3u8
+# 备份4 | 近期验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Disney.Channel.HD.pl" tvg-name="Disney Channel" tvg-logo="" group-title="欧洲/葡萄牙" tvg-id-orig="DisneyChannel.hu@SD",Disney Channel
+http://88.212.7.14/live/disney_channel_hun/index.m3u8
+# 备份5 | 近期验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Disney.Channel.HD.pl" tvg-name="Disney Channel" tvg-logo="" group-title="欧洲/葡萄牙" tvg-id-orig="DisneyChannel.hu@SD",Disney Channel
+http://193.33.39.108:9019/play/a00n
+# 备份6 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Disney.Channel.HD.pl" tvg-name="Disney Channel" tvg-logo="" group-title="欧洲/葡萄牙" tvg-id-orig="DisneyChannel.pt@SD",Disney Channel
+http://151.80.18.177:86/Disney_Channel_HD/index.m3u8
+# 备份7 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Disney.Channel.HD.pl" tvg-name="Disney Channel" tvg-logo="" group-title="欧洲/葡萄牙" tvg-id-orig="DisneyChannel.be@SD",Disney Channel
+http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass
+# 备份8 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Disney.Channel.HD.pl" tvg-name="Disney Channel" tvg-logo="" group-title="欧洲/葡萄牙" tvg-id-orig="DisneyChannel.pt@SD",Disney Channel
+http://zntx.dyndns.org:8085/hls/disney.m3u8
 #EXTINF:-1 tvg-id="Famatv.pt@SD" tvg-name="Famatv" tvg-logo="" group-title="欧洲/葡萄牙",Famatv
 https://tv2.fastcast4u.com:3310/live/famatvlive.m3u8
 #EXTINF:-1 tvg-id="KuriakosMusic.pt@SD" tvg-name="Kuriakos Music" tvg-logo="" group-title="欧洲/葡萄牙",Kuriakos Music
@@ -12390,6 +12318,14 @@ https://jmp2.uk/plu-66d71f8ee5de930008016f83.m3u8
 https://jmp2.uk/plu-66d9aa4315d2c60008d4ac40.m3u8
 #EXTINF:-1 tvg-id="Almeria24hTV.es@SD" tvg-name="Almeria 24h TV" tvg-logo="" group-title="欧洲/西班牙",Almeria 24h TV
 https://broadcast1.radioponiente.org/almeria24h_aac/index.m3u8
+#EXTINF:-1 tvg-id="America's Next Top Model" tvg-name="America's Next Top Model" tvg-logo="" group-title="欧洲/西班牙",America's Next Top Model
+https://jmp2.uk/plu-686cd84603ad75cfd132d672.m3u8
+# 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="America's Next Top Model" tvg-name="America's Next Top Model" tvg-logo="" group-title="欧洲/西班牙",America's Next Top Model
+https://jmp2.uk/plu-6464cc595a0cd500088c7749.m3u8
+# 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="America's Next Top Model" tvg-name="America's Next Top Model" tvg-logo="" group-title="欧洲/西班牙",America's Next Top Model
+https://jmp2.uk/plu-6464cd7c7cb4b100086c71c9.m3u8
 #EXTINF:-1 tvg-id="Anaylos7.us@Spain" tvg-name="Ana y los 7" tvg-logo="" group-title="欧洲/西班牙",Ana y los 7
 https://jmp2.uk/plu-5f1acce7f17797000718f9be.m3u8
 #EXTINF:-1 tvg-id="AnimeVision.es@SD" tvg-name="Anime Vision" tvg-logo="" group-title="欧洲/西班牙",Anime Vision
@@ -12477,6 +12413,14 @@ https://dash4.antik.sk/live/test_cgtn_esp_tizen/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="CGTNSpanish.cn@SD" tvg-name="CGTN Spanish" tvg-logo="" group-title="欧洲/西班牙",CGTN Spanish
 https://amg01314-cgtn-amg01314c3-rakuten-uk-1318.playouts.now.amagi.tv/cgtn-es-rakuten/playlist.m3u8
+#EXTINF:-1 tvg-id="Cops.us@SD" tvg-name="COPS" tvg-logo="" group-title="欧洲/西班牙",COPS
+https://jmp2.uk/plu-6554bd45aa9ffb00088e5589.m3u8
+# 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Cops.us@SD" tvg-name="COPS" tvg-logo="" group-title="欧洲/西班牙",COPS
+https://jmp2.uk/plu-6400bc50953da40008b94668.m3u8
+# 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Cops.us@SD" tvg-name="COPS" tvg-logo="" group-title="欧洲/西班牙",COPS
+https://jmp2.uk/plu-6400bdb1219c4c00081751aa.m3u8
 #EXTINF:-1 tvg-id="CadenaEliteGranada.es@SD" tvg-name="Cadena Elite Granada" tvg-logo="" group-title="欧洲/西班牙",Cadena Elite Granada
 https://cloudvideo.servers10.com:8081/8004/index.m3u8
 #EXTINF:-1 tvg-id="Call the Midwife" tvg-name="Call the Midwife" tvg-logo="" group-title="欧洲/西班牙",Call the Midwife
@@ -12703,6 +12647,14 @@ https://directes-tv-cat.3catdirectes.cat/live-content/esport3-hls/master.m3u8
 http://synclosdragos1.syncsolutions.es:8008/live3/emision/index.m3u8
 #EXTINF:-1 tvg-id="EsteponaTelevision.es@SD" tvg-name="Estepona Televisión" tvg-logo="" group-title="欧洲/西班牙",Estepona Televisión
 https://cloudvideo.servers10.com:8081/8022/index.m3u8
+#EXTINF:-1 tvg-id="FailArmy.us@US" tvg-name="FailArmy" tvg-logo="" group-title="欧洲/西班牙",FailArmy
+https://jmp2.uk/plu-5f1abf5fafb5ee0007d4d0ca.m3u8
+# 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
+#EXTINF:-1 tvg-id="FailArmy.us@US" tvg-name="FailArmy" tvg-logo="" group-title="欧洲/西班牙",FailArmy
+https://jmp2.uk/plu-6177f6bf7693550007531275.m3u8
+# 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
+#EXTINF:-1 tvg-id="FailArmy.us@US" tvg-name="FailArmy" tvg-logo="" group-title="欧洲/西班牙",FailArmy
+https://jmp2.uk/plu-5f8ecd9169d2d4000864a974.m3u8
 #EXTINF:-1 tvg-id="FuengirolaTV.es@SD" tvg-name="Fuengirola TV" tvg-logo="" group-title="欧洲/西班牙",Fuengirola TV
 https://streaming004.gestec-video.com/hls/FTV.m3u8
 #EXTINF:-1 tvg-id="FuerteventuraTV.es@SD" tvg-name="Fuerteventura TV" tvg-logo="" group-title="欧洲/西班牙",Fuerteventura TV
@@ -12845,6 +12797,14 @@ https://jmp2.uk/plu-686e74b0e48af72bc266e798.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Mattel Junior" tvg-name="Mattel Junior" tvg-logo="" group-title="欧洲/西班牙",Mattel Junior
 https://jmp2.uk/plu-686cfe983ffa5e0c91cdb5df.m3u8
+#EXTINF:-1 tvg-id="Medium.de@ES" tvg-name="Medium" tvg-logo="" group-title="欧洲/西班牙",Medium
+https://jmp2.uk/plu-6578808014fbe400086e21bc.m3u8
+# 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Medium.se@DK" tvg-name="Medium" tvg-logo="" group-title="欧洲/西班牙",Medium
+https://jmp2.uk/plu-68f0f54ca362b63a8df4d5a9.m3u8
+# 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Medium.se@NO" tvg-name="Medium" tvg-logo="" group-title="欧洲/西班牙",Medium
+https://jmp2.uk/plu-68f0f602a362b63a8df4efb4.m3u8
 #EXTINF:-1 tvg-id="Mega.es" tvg-name="Mega" tvg-logo="" group-title="欧洲/西班牙" tvg-id-orig="Mega.es@SD",Mega
 http://edge02.cdn.omxx.net/live/es/es/unit/mega/index.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
@@ -13000,6 +12960,14 @@ https://jmp2.uk/plu-654a58dbf9cc82000868f0fb.m3u8
 https://jmp2.uk/plu-5f1aab1d29b39600073e243f.m3u8
 #EXTINF:-1 tvg-id="PlutoTVMTVMusicMadeinSpain.us" tvg-name="Pluto TV MTV Music Made in Spain" tvg-logo="https://i.imgur.com/ZVQ6URS.png" group-title="欧洲/西班牙",Pluto TV MTV Music Made in Spain
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/60a26a056d55b30007918d5a/master.m3u8?advertisingId=channel&appName=rokuchannel&appVersion=1.0&bmodel=bm1&content=channel&content_rating=ROKU_ADS_CONTENT_RATING&content_type=livefeed&coppa=false&deviceDNT=1&deviceId=channel&deviceMake=rokuChannel&deviceModel=web&deviceType=rokuChannel&deviceVersion=1.0&embedPartner=rokuChannel&is_lat=1&platform=web&rdid=channel&serverSideAds=false&tags=ROKU_CONTENT_TAGS
+#EXTINF:-1 tvg-id="PlutoTVMotor.de@ES" tvg-name="Pluto TV Motor" tvg-logo="" group-title="欧洲/西班牙",Pluto TV Motor
+https://jmp2.uk/plu-6080345ebb49b90007ce0baf.m3u8
+# 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="PlutoTVMotor.se@DK" tvg-name="Pluto TV Motor" tvg-logo="" group-title="欧洲/西班牙",Pluto TV Motor
+https://jmp2.uk/plu-68ac51dede4a734954b5a67a.m3u8
+# 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="PlutoTVMotor.se@NO" tvg-name="Pluto TV Motor" tvg-logo="" group-title="欧洲/西班牙",Pluto TV Motor
+https://jmp2.uk/plu-68ac52b05190a45dc990ee39.m3u8
 #EXTINF:-1 tvg-id="PlutoTVPsycho.de@ES" tvg-name="Pluto TV Psycho" tvg-logo="" group-title="欧洲/西班牙",Pluto TV Psycho
 https://jmp2.uk/plu-65ce480a78df2200131c597b.m3u8
 #EXTINF:-1 tvg-id="Pluto TV Series Sci-Fi" tvg-name="Pluto TV Series Sci-Fi" tvg-logo="" group-title="欧洲/西班牙",Pluto TV Series Sci-Fi
@@ -13068,6 +13036,14 @@ https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="RealMadridTVEnglish.es@SD" tvg-name="Real Madrid TV English" tvg-logo="" group-title="欧洲/西班牙",Real Madrid TV English
 https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/bitrate_3.m3u8
+#EXTINF:-1 tvg-id="REAL.MADRID.TV.fr" tvg-name="Realmadrid TV" tvg-logo="" group-title="欧洲/西班牙" tvg-id-orig="Realmadrid TV",Realmadrid TV
+https://jmp2.uk/plu-65f96cd34e01740008ef1c97.m3u8
+# 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
+#EXTINF:-1 tvg-id="REAL.MADRID.TV.fr" tvg-name="Realmadrid TV" tvg-logo="" group-title="欧洲/西班牙" tvg-id-orig="Realmadrid TV",Realmadrid TV
+https://jmp2.uk/plu-660d714719ca71000849cc1f.m3u8
+# 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
+#EXTINF:-1 tvg-id="REAL.MADRID.TV.fr" tvg-name="Realmadrid TV" tvg-logo="" group-title="欧洲/西班牙" tvg-id-orig="Realmadrid TV",Realmadrid TV
+https://jmp2.uk/plu-660d71e2aec9680008f8f18a.m3u8
 #EXTINF:-1 tvg-id="RiberaTV.es@SD" tvg-name="Ribera TV" tvg-logo="" group-title="欧洲/西班牙",Ribera TV
 https://common01.todostreaming.es/live/ribera-livestream.m3u8
 #EXTINF:-1 tvg-id="Rugrats" tvg-name="Rugrats" tvg-logo="" group-title="欧洲/西班牙",Rugrats
@@ -13090,6 +13066,14 @@ https://nimble.tuyapro.es/saltv/tv/playlist.m3u8
 https://jmp2.uk/plu-676e7b4a4bd636000819c6a7.m3u8
 #EXTINF:-1 tvg-id="Sol.Música.es" tvg-name="Sol Música" tvg-logo="" group-title="欧洲/西班牙" tvg-id-orig="SolMusica.es@SD",Sol Música
 https://d2glyu450vvghm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-21u4g5cjglv02/sm.m3u8
+#EXTINF:-1 tvg-id="South Park" tvg-name="South Park" tvg-logo="" group-title="欧洲/西班牙",South Park
+https://jmp2.uk/plu-628751bb7154a40007168843.m3u8
+# 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="South Park" tvg-name="South Park" tvg-logo="" group-title="欧洲/西班牙",South Park
+https://jmp2.uk/plu-61c098df897b9d00070375c8.m3u8
+# 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="South Park" tvg-name="South Park" tvg-logo="" group-title="欧洲/西班牙",South Park
+https://jmp2.uk/plu-62bc1f502b70e3000706298e.m3u8
 #EXTINF:-1 tvg-id="SouthParkVersionOriginal.de@ES" tvg-name="South Park Versión Original" tvg-logo="" group-title="欧洲/西班牙",South Park Versión Original
 https://jmp2.uk/plu-63d7a8e5a9957100086bfc23.m3u8
 #EXTINF:-1 tvg-id="SpektraTV.es@SD" tvg-name="SpektraTV" tvg-logo="" group-title="欧洲/西班牙",SpektraTV
@@ -13297,6 +13281,11 @@ https://live.enfoque.media:5443/live/streams/vinxtv.m3u8
 https://streaming.proceso.info:8888/vision6-web/stream.m3u8
 #EXTINF:-1 tvg-id="Winx Club" tvg-name="Winx Club" tvg-logo="" group-title="欧洲/西班牙",Winx Club
 https://jmp2.uk/plu-62568a94ed1f380007b0211f.m3u8
+#EXTINF:-1 tvg-id="PlutoTVWipeout.us@SD" tvg-name="Wipeout" tvg-logo="" group-title="欧洲/西班牙",Wipeout
+https://jmp2.uk/plu-604f8125c6669b00077f7699.m3u8
+# 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="PlutoTVWipeout.us@SD" tvg-name="Wipeout" tvg-logo="" group-title="欧洲/西班牙",Wipeout
+https://jmp2.uk/plu-6909e5c3a3a4b49706b8373b.m3u8
 #EXTINF:-1 tvg-id="Wonder.uk@SD" tvg-name="Wonder" tvg-logo="" group-title="欧洲/西班牙",Wonder
 https://lds-wonder-rakuten.amagi.tv/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
