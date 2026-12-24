@@ -10,11 +10,13 @@
   4. 统计里输出必保频道覆盖率，缺台不再靠人肉发现。
 """
 import json, os, gzip, datetime, collections, re, sys
+from urllib.parse import urlsplit
 
 WORK = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(WORK)
 sys.path.insert(0, WORK)
-from cn_groups import channel_sort_key, canonical  # noqa: E402
+from cn_groups import channel_sort_key, canonical, MUST_CCTV, MUST_SAT  # noqa: E402
+from channel_id import cctv_sig  # noqa: E402
 OUT = {
     "cn": os.path.join(ROOT, "cn.m3u"),
     "cn_verified": os.path.join(ROOT, "cn.verified.m3u"),
@@ -74,14 +76,7 @@ except Exception as e:
 TRAD_TO_SIMP = {"頻": "频", "華": "华", "劇": "剧", "視": "视", "東": "东", "衛": "卫",
                 "體": "体", "國": "国", "興": "兴", "灣": "湾", "臺": "台"}
 
-# 必保频道：这些台缺了就算回归
-MUST_CCTV = [f"CCTV-{i}" for i in range(1, 18)] + ["CCTV-5+", "CCTV-4K", "CCTV-8K"]
-MUST_SAT = ["北京卫视", "东方卫视", "天津卫视", "重庆卫视", "河北卫视", "山西卫视",
-            "内蒙古卫视", "辽宁卫视", "吉林卫视", "黑龙江卫视", "江苏卫视", "浙江卫视",
-            "安徽卫视", "东南卫视", "江西卫视", "山东卫视", "河南卫视", "湖北卫视",
-            "湖南卫视", "广东卫视", "广西卫视", "海南卫视", "四川卫视", "贵州卫视",
-            "云南卫视", "西藏卫视", "陕西卫视", "甘肃卫视", "青海卫视", "宁夏卫视",
-            "新疆卫视", "深圳卫视", "兵团卫视"]
+# 必保频道名单在 cn_groups 里维护（validate 也要用同一份）
 
 
 def esc(s):
@@ -108,8 +103,19 @@ def lookup_epg_name(region, candidates):
     for raw in candidates:
         k = norm_epg_name(raw)
         if k and k in table:
-            return table[k]
+            hit = table[k]
+            if not sig_matches(raw, hit):
+                continue
+            return hit
     return None
+
+
+def sig_matches(name, epg_id):
+    """EPG id 必须和频道是同一个台：CCTV-5 不能挂 CCTV-5+ 的 id（历史 bug 就这么来的）。"""
+    a, b = cctv_sig(name), cctv_sig(epg_id)
+    if a and b:
+        return a == b
+    return True
 
 
 def lookup_epg_id(region, candidates):
@@ -128,7 +134,10 @@ def lookup_epg_id(region, candidates):
         keys += [c, re.sub(QUALITY_TOKEN, "", c)]
         for k in keys:
             if k and k in table:
-                return table[k]
+                hit = table[k]
+                if not sig_matches(raw, hit):
+                    continue      # 映射表把别的台塞过来了，宁可不给 id
+                return hit
     return None
 
 
@@ -190,16 +199,40 @@ def load_skipped_regions():
     return set()
 
 
-def collect(channels, best, whitelist, wl_fresh, skipped):
+def load_blocked_hosts():
+    """blocked_hosts.json 里列出的主机一律不用：它们是「任意路径都回吐同一份 playlist」的站点，
+    所有频道名实际是同一路流（常见表现就是每个台都在播同一个广告）。"""
+    path = os.environ.get("BLOCKED_HOSTS_FILE") or os.path.join(ROOT, "blocked_hosts.json")
+    if not os.path.exists(path):
+        return set()
+    try:
+        d = json.load(open(path, encoding="utf-8"))
+    except Exception:
+        return set()
+    return {h.lower() for h, why in (d.get("hosts") or {}).items() if why}
+
+
+def host_of(url):
+    try:
+        return urlsplit(url).netloc.lower()
+    except Exception:
+        return ""
+
+
+def collect(channels, best, whitelist, wl_fresh, skipped, blocked=None):
     """给每条线路打状态标签，并按「实测 > 近期验证 > 未验证」排序。"""
+    blocked = blocked or set()
     kept = collections.defaultdict(list)
-    dropped_channels = dropped_sources = 0
+    dropped_channels = dropped_sources = blocked_sources = 0
     state_count = collections.Counter()
 
     for ch in channels:
         srcs = []
         for s in ch["sources"]:
             url = s["url"]
+            if blocked and host_of(url) in blocked:
+                blocked_sources += 1
+                continue
             if url in best:
                 state, lat = "verified", best[url]
             elif whitelist and url in whitelist:
@@ -217,7 +250,9 @@ def collect(channels, best, whitelist, wl_fresh, skipped):
             dropped_channels += 1
             continue
 
-        srcs.sort(key=lambda x: (STATE_ORDER[x["state"]], x["latency"], -x["quality"]))
+        srcs.sort(key=lambda x: (STATE_ORDER[x["state"]],
+                                 0 if x.get("identity") == "agree" else 1,
+                                 x["latency"], -x["quality"]))
         # 每个频道的未验证线路限量，避免一条频道挂 20 条死链
         limited, unverified = [], 0
         for s in srcs:
@@ -230,7 +265,7 @@ def collect(channels, best, whitelist, wl_fresh, skipped):
             state_count[s["state"]] += 1
         kept[ch["region"]].append((ch, limited))
 
-    return kept, dropped_channels, dropped_sources, state_count
+    return kept, dropped_channels, dropped_sources, blocked_sources, state_count
 
 
 def ordered(items):
@@ -258,7 +293,7 @@ def write_m3u(path, region, items, now, verified_only=False, note=""):
         f.write(f'#EXTM3U x-tvg-url="{EPG[region]}"\n')
         f.write(f"# {TITLE[region]} — {os.path.basename(path)}\n")
         f.write(f"# 生成时间: {now}\n")
-        f.write(f"# 信源: iptv-org/iptv, vbskycn/iptv, hujingguang/ChinaIPTV, zhi35/iptv, CCSH/IPTV, akiralereal/iptv\n")
+        f.write(f"# 信源: iptv-org/iptv, vbskycn/iptv, hujingguang/ChinaIPTV, zhi35/iptv, CCSH/IPTV, akiralereal/iptv, Guovin/iptv-api\n")
         f.write(f"# 目录: 央视/卫视/港澳台/省台/市台/数字付费/类型频道；group-title 以 / 分隔，播放器可显示为树状分组\n")
         if note:
             f.write(f"# 线路: {note}\n")
@@ -323,16 +358,18 @@ def main():
     whitelist, wl_built_at = load_whitelist()
     wl_fresh = whitelist_is_fresh(wl_built_at)
     skipped = load_skipped_regions()
+    blocked = load_blocked_hosts()
     print(f"[final] validated urls: {len(best)}, whitelist: "
           f"{len(whitelist) if whitelist is not None else 'off'}"
           f"（built_at={wl_built_at}, fresh={wl_fresh}, ttl={WL_TTL_DAYS}d）, "
           f"keep_unverified={KEEP_UNVERIFIED}, max_unverified={MAX_UNVERIFIED}, "
-          f"skipped={sorted(skipped)}")
+          f"blocked_hosts={len(blocked)}, skipped={sorted(skipped)}")
 
-    kept, dropped_channels, dropped_sources, state_count = collect(
-        channels, best, whitelist, wl_fresh, skipped)
+    kept, dropped_channels, dropped_sources, blocked_sources, state_count = collect(
+        channels, best, whitelist, wl_fresh, skipped, blocked)
     print(f"[final] line states: {dict(state_count)}; "
-          f"dropped channels={dropped_channels}, dropped lines={dropped_sources}")
+          f"dropped channels={dropped_channels}, dropped lines={dropped_sources}, "
+          f"blocked(假活主机) lines={blocked_sources}")
 
     now = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     if whitelist is not None:
@@ -375,6 +412,8 @@ def main():
         "candidate_channels": len(channels),
         "dropped_channels_no_usable_source": dropped_channels,
         "dropped_lines": dropped_sources,
+        "blocked_lines_catchall_host": blocked_sources,
+        "blocked_hosts": len(blocked),
         "line_states": dict(state_count),
         "validated_urls": len(best),
         "whitelist": len(whitelist) if whitelist is not None else None,

@@ -56,12 +56,14 @@
 | `asia.m3u` / `eu.m3u` / `us.m3u` | 其余分区订阅文件 |
 | `validated_urls.json.gz` | 已验证可用的 URL 白名单（每日刷新） |
 | `validated_urls.meta.json` | 白名单生成时间，用于 TTL 判断 |
+| `blocked_hosts.json` | 通配回吐主机黑名单（`audit_hosts.py` 生成），这些主机上的线路一律剔除 |
 | `scripts/aggregate.py` | 抓取 6 个仓库、分类去重、生成分组 |
 | `scripts/cn_groups.py` | 国内台名规范化 + 分组规则（央视/卫视/港澳台/省市/类型） |
 | `scripts/geo.py` | 国家/省/市映射表，含拼音城市与区县别名 |
-| `scripts/validate.py` | 并发链路验证，记录时延 |
+| `scripts/validate.py` | 并发链路验证：连通性 + 内容体检（假活源、同流去重），记录时延 |
 | `scripts/finalize.py` | 线路分档、排序、嵌入 EPG、输出 m3u、必保覆盖统计 |
 | `scripts/update_whitelist.py` | 把本轮验证结果写回白名单 |
+| `scripts/audit_hosts.py` | 审计候选主机，把通配回吐站点写进 `blocked_hosts.json` |
 | `scripts/check_m3u.py` | 输出文件结构自检 + 必保频道覆盖检查 |
 | `.github/workflows/update.yml` | 定时任务与自动提交 |
 
@@ -80,6 +82,53 @@ workflow 在 **UTC 09:00（北京时间 17:00）** 每天运行一次；推送 `
 
 若需每天全量准确验证，建议把 workflow 的 `runs-on` 改为部署在中国大陆的 `self-hosted` runner。
 
+### 线路体检：能播 ≠ 播的是这个台
+
+有一类源不是"失效"而是"假活"：HTTP 200、playlist 结构合法、客户端确实能出画面，但所有台名指向同一路流，画面往往是推广片或广告循环。`validate.py` 除了连通性，还会拦掉这几种：
+
+| 判定 | 命中条件 | 典型成因 |
+|---|---|---|
+| `bad-host(catchall)` | 对该主机随便请求一个不存在的 `*.m3u8`，仍返回合法 playlist | 废弃/未配置的转发面板，vhost 把所有路径映射到同一份滚动 playlist |
+| `playlist-loop(n)` | 分片位置连续 `n` 次返回 playlist，始终拿不到媒体 | 同上，或 CDN 链式 playlist 中断 |
+| `segment-too-small(Nb)` | 分片小于 `VAL_MIN_SEG` 字节 | 用几百字节的占位页冒充 `.ts` |
+| `segment-not-media(...)` | 分片既没有 TS 同步字节，也不是 fMP4/音频 | 错误页、JSON、跳转页 |
+| `shared-stream(kch)` | 不同频道名的首个分片内容指纹相同 | 同一路流被贴上多个台名 |
+| `vod-not-live` | playlist 带 `#EXT-X-ENDLIST` 或 `PLAYLIST-TYPE:VOD` | 点播/短视频（如快手 CDN 的 `video-hls`）被当成直播台 |
+
+`shared-stream` 只在**跨频道**时生效：同一频道的多条备份线路命中同一路流属于正常情况，不会被误判。
+
+每轮体检会写出 `scripts/validation_stats_<mode>.json`（失败原因分布、探测到多少台通配主机）和 `scripts/stream_duplicates_<mode>.json`（哪些台名共用了一路流），这两个文件只用于排查，不提交。
+
+### 台名与内容错位：让 URL 自己作证
+
+上游清单里常见"名字写 CCTV-5、地址其实是 CCTV-6"的情况，光看名字无解。`scripts/channel_id.py` 从 URL 本身提取身份再和台名比对：
+
+- 优先看查询参数（`id` / `channel` / `ch` / `name` / `code` / `tvid`）：`...?id=cctv14hd` 说明这是 CCTV-14，路径里的 `cctvxw` 只是模板；
+- 没有参数时看文件名主干（`scwshd` → 四川卫视）、再看目录名，跳过 `live`/`hls`/`hd` 这类通名和纯数字；
+- 拼音缩写自动剥离 `hd/sd/fhd/uhd/4k` 后缀，`cctv5plus` 与 `cctv5` 分别落到 CCTV-5+ / CCTV-5。
+
+判定结果是三态：`agree`（一致）、`conflict`（冲突）、`unknown`（看不出来）。只有 `conflict` 才按 URL 改名并重算分组，`unknown` 一律保留原台名——宁可漏判也不误改。`cn.m3u` 生成时，`agree` 的线路排在同频道前面。
+
+`epg_id_map.json` 决定 `tvg-id`，写错会让播放器把 A 台的节目单画到 B 台上（历史上 `cctv5` 曾被映射到 `CCTV5+`，于是 CCTV-5 那一栏全是体育赛事频道的节目）。`scripts/check_epg_map.py` 会校验映射表里每个键和值的央视编号是否自洽，不一致直接让 CI 失败。
+
+### 主机黑名单：blocked_hosts.json
+
+上面这些判定只在**真的跑了 `validate.py`** 的模式（`full` / `overseas`）下生效。仓库默认的 `baseline` 模式不做全量验证，但会额外跑一次**必保频道定向实测**（`VAL_PRIORITY_ONLY=1`，只测 20 个央视台 + 33 个省级卫视，每台最多 6 条），这样白名单不再是只减不增的黑洞，`cn.verified.m3u` 能逐日自愈。
+
+为了让坏站点在任何模式下都进不来，`scripts/audit_hosts.py` 会独立审计候选主机并维护 `blocked_hosts.json`。判据是**内容指纹**而不是"随机路径能不能返回 playlist"：
+
+1. 先对该主机请求一个随机文件名，拿到它的分片指纹 F0（不是 m3u8、或取不到分片则不判）；
+2. 再用这台主机上 2 条真实频道 URL 各取一次分片，算指纹；
+3. 只有当这些分片**逐个都等于 F0** 时，才认定它是通配回吐站点。
+
+早期版本用的是"随机路径返回 200 且可解析"这个弱判据，会把 `iptv.catvod.com` 这类按 `?id=` 分流的 PHP 接口一起封掉（一次误伤带走 23 条省级卫视线路）。改成内容指纹后，同一主机不同 `id` 只要流不一样就不会被封；没有决定性证据（连不上、取不到分片）时保留上一次结论，不会因为一次网络抖动把整台主机放出来。
+
+`finalize.py` 会直接剔除黑名单主机上的所有线路，`cn.m3u` 和 `cn.verified.m3u` 都生效。
+
+workflow 在聚合之后就会跑这一步，结果随每日提交一起更新；主机恢复正常后，下一次审计不再命中，会自动从名单里移除。
+
+误伤时把主机名加进 `blocked_hosts.json` 的 `allow` 数组即可（`allow` 里的主机永不拉黑）。
+
 可用环境变量（workflow 里已给默认值）：
 
 | 变量 | 默认 | 作用 |
@@ -88,6 +137,9 @@ workflow 在 **UTC 09:00（北京时间 17:00）** 每天运行一次；推送 `
 | `MAX_UNVERIFIED` | `3` | 每个频道最多保留几条未验证线路 |
 | `WHITELIST_TTL_DAYS` | `7` | 白名单有效期 |
 | `COVERAGE_GATE` | `warn` | 设为 `enforce` 时，必保频道缺失会让 CI 失败 |
+| `VAL_CATCHALL` | `1` | 每台主机发一个随机路径探针，识别通配回吐站点 |
+| `VAL_MIN_SEG` | `4096` | 分片小于该字节数视为占位页，判为不可用 |
+| `VAL_SDT` | `0` | 解析 TS 的 SDT 台名，只记录不否决；每条要多下约 0.5MB |
 
 ## 订阅地址
 

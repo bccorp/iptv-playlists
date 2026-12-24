@@ -1,7 +1,9 @@
 {
-  "built_at": "2026-11-24T00:00:00",
-  "urls": 2263,
-  "this_run_ok": 0,
-  "rebuilt": false,
-  "note": "初始快照由手工上传（仓库首次提交 2026-11-24）。此后由 workflow 的 Refresh whitelist 步骤自动刷新。"
+  "built_at": "2026-12-24T02:05:30",
+  "urls": 2287,
+  "this_run_ok": 9,
+  "this_run_failed": 255,
+  "this_run_unreachable": 54,
+  "pruned": 1,
+  "rebuilt": false
 }

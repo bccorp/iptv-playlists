@@ -27,6 +27,13 @@ env:
   MAX_UNVERIFIED: '3'
   # 白名单超过这么多天就降级为「历史可用」，不再当成已验证
   WHITELIST_TTL_DAYS: '7'
+  # 验证阶段的内容级体检：通配回吐站点、分片体积、同流去重、点播冒充直播
+  VAL_CATCHALL: '1'
+  VAL_MIN_SEG: '4096'
+  VAL_REJECT_VOD: '1'
+  VAL_SEG_LAST_FIRST: '1'
+  # 读 TS 里 SDT 台名（软信号，只记录不否决）；每条约多下 0.5MB，默认关闭
+  VAL_SDT: '0'
 
 jobs:
   refresh:
@@ -44,8 +51,11 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Aggregate 6 upstream sources
+      - name: Aggregate upstream sources
         run: python scripts/aggregate.py
+
+      - name: Audit hosts (catch-all 假活站点)
+        run: python scripts/audit_hosts.py
 
       - name: Validate links (optional)
         env:
@@ -62,8 +72,12 @@ jobs:
               echo '["cn"]' > scripts/validation_skipped_regions.json
               ;;
             baseline)
-              echo "Using committed validated-URL baseline; no live validation"
+              # 以前这里是「完全不测」，于是 cn.verified.m3u 只会随黑名单单调变少，
+              # 永远补不进新源。现在至少把必保频道（央视+省级卫视）实测一遍：
+              # 约 300 条，几分钟跑完，verified 才有真实内容可写。
+              echo "baseline: validating must-keep channels only (CCTV + provincial satellites)"
               echo "VALID_URLS_FILE=validated_urls.json.gz" >> "$GITHUB_ENV"
+              VAL_MODE=direct VAL_PRIORITY_ONLY=1 VAL_REGIONS=cn python scripts/validate.py
               ;;
             *)
               echo "Skipping validation (dead links may remain)"
@@ -73,10 +87,13 @@ jobs:
 
       # 把本轮验证结果沉淀进白名单，否则基线模式永远在用一张越来越旧的快照
       - name: Refresh whitelist from this run
-        if: vars.VALIDATION_MODE == 'full' || vars.VALIDATION_MODE == 'overseas'
+        if: vars.VALIDATION_MODE == 'full' || vars.VALIDATION_MODE == 'overseas' || vars.VALIDATION_MODE == '' || vars.VALIDATION_MODE == 'baseline'
         env:
           WHITELIST_REBUILD: ${{ vars.VALIDATION_MODE == 'full' && '1' || '0' }}
         run: python scripts/update_whitelist.py
+
+      - name: Check EPG id map
+        run: python scripts/check_epg_map.py
 
       - name: Finalize playlists with EPG
         run: |
@@ -97,7 +114,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in cn.m3u cn.verified.m3u asia.m3u eu.m3u us.m3u validated_urls.json.gz validated_urls.meta.json; do
+          for f in cn.m3u cn.verified.m3u asia.m3u eu.m3u us.m3u validated_urls.json.gz validated_urls.meta.json blocked_hosts.json; do
             [ -f "$f" ] && git add "$f"
           done
           if git diff --cached --quiet; then
