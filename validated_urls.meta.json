@@ -1,9 +1,12 @@
 {
-  "built_at": "2026-12-24T02:05:30",
-  "urls": 2287,
-  "this_run_ok": 9,
-  "this_run_failed": 255,
-  "this_run_unreachable": 54,
+  "built_at": "2026-12-24T15:10:32",
+  "urls": 2289,
+  "this_run_ok": 11,
+  "this_run_failed": 224,
+  "this_run_unreachable": 47,
+  "validated_regions": [
+    "cn"
+  ],
   "pruned": 1,
   "rebuilt": false
 }
