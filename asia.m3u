@@ -1,11 +1,11 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_KR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SG1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TH1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ID1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PH1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_VN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz"
 # 亚洲电视直播 — asia.m3u
-# 生成时间: 2026-12-23 10:00:18
+# 生成时间: 2026-12-24 02:05:30
 # 信源: iptv-org/iptv, vbskycn/iptv, hujingguang/ChinaIPTV, zhi35/iptv, CCSH/IPTV, akiralereal/iptv, Guovin/iptv-api
 # 目录: 央视/卫视/港澳台/省台/市台/数字付费/类型频道；group-title 以 / 分隔，播放器可显示为树状分组
 # 线路: 实测可用排最前，其后为近期验证/未验证线路；未验证线路带注释
 # EPG: https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_KR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SG1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TH1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ID1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PH1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_VN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz
-# 统计: 2586 个频道 / 3822 条线路（实测 0 条，未验证 3419 条）
+# 统计: 2584 个频道 / 3820 条线路（实测 0 条，未验证 3417 条）
 
 
 # ==================== 亚洲/乌兹别克斯坦 ====================
@@ -214,6 +214,8 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_edge/live.livx/playlist
 https://tv.patefona.com/tv/live.m3u8
 #EXTINF:-1 tvg-id="Pele.il@SD" tvg-name="Pele" tvg-logo="" group-title="亚洲/以色列",Pele
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/hop_pele/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="RanTVIsrael.il" tvg-name="Ran TV Israel" tvg-logo="https://i.ibb.co/yhY2TD5/IMG-20230629-135926.jpg" group-title="亚洲/以色列",Ran TV Israel
+https://streaminglive.co.il:3730/live/raniamranilive.m3u8
 #EXTINF:-1 tvg-id="RealityChannel.il@SD" tvg-name="Reality Channel" tvg-logo="" group-title="亚洲/以色列",Reality Channel
 https://d2dffl3588mvfk.cloudfront.net/out/v1/d8e15050ca4148aab0ee387a5e2eb46b/index_1.m3u8
 #EXTINF:-1 tvg-id="Channel13.il@SD" tvg-name="Reshet 13" tvg-logo="" group-title="亚洲/以色列",Reshet 13
@@ -517,15 +519,15 @@ https://icchls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="IRIBUHD.ir@4K" tvg-name="IRIB" tvg-logo="" group-title="亚洲/伊朗",IRIB
 https://ncdn.telewebion.ir/faratar/live/playlist.m3u8
 #EXTINF:-1 tvg-id="IRIB1.ir@SD" tvg-name="IRIB 1" tvg-logo="" group-title="亚洲/伊朗",IRIB 1
-http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_1/index.m3u8
+http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_1/index.m3u8
 #EXTINF:-1 tvg-id="IRIB2.ir@SD" tvg-name="IRIB 2" tvg-logo="" group-title="亚洲/伊朗",IRIB 2
-http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_2/index.m3u8
+http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_2/index.m3u8
 #EXTINF:-1 tvg-id="IRIB3.ir@SD" tvg-name="IRIB 3" tvg-logo="" group-title="亚洲/伊朗",IRIB 3
-http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_3/index.m3u8
+http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_3/index.m3u8
 #EXTINF:-1 tvg-id="IRIB4.ir@SD" tvg-name="IRIB 4" tvg-logo="" group-title="亚洲/伊朗",IRIB 4
-http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_4/index.m3u8
+http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_4/index.m3u8
 #EXTINF:-1 tvg-id="IRIBOmid.ir@SD" tvg-name="IRIB Omid" tvg-logo="" group-title="亚洲/伊朗",IRIB Omid
-http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_omid/index.m3u8
+http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_omid/index.m3u8
 #EXTINF:-1 tvg-id="IRIB1.ir@SD" tvg-name="IRIB1" tvg-logo="" group-title="亚洲/伊朗",IRIB1
 https://ncdn.telewebion.ir/tv1/live/playlist.m3u8
 #EXTINF:-1 tvg-id="IRIB2.ir@SD" tvg-name="IRIB2" tvg-logo="" group-title="亚洲/伊朗",IRIB2
@@ -586,25 +588,25 @@ https://ncdn.telewebion.ir/mahabad/live/playlist.m3u8
 https://metafilmhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="MihanTV.ir@SD" tvg-name="Mihan TV" tvg-logo="" group-title="亚洲/伊朗",Mihan TV
 https://iptv.mihantv.com/mihantv/playlist.m3u8
-#EXTINF:-1 tvg-id="MohabatTV.ir@SD" tvg-name="Mohabat TV" tvg-logo="" group-title="亚洲/伊朗",Mohabat TV
-http://204.11.235.251:1935/live_transcoder/ngrp:mohabat.stream_all/playlist.m3u8
-# 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="MohabatTV.ir@SD" tvg-name="Mohabat TV" tvg-logo="" group-title="亚洲/伊朗",Mohabat TV
-https://5acf9f9415a10.streamlock.net/live_transcoder/ngrp:mohabat.stream_all/playlist.m3u8
-# 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="MohabatTV.us@SD" tvg-name="Mohabat TV" tvg-logo="" group-title="亚洲/伊朗",Mohabat TV
 https://mohabathls.wns.live/hls/stream.m3u8
+# 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="MohabatTV.ir@SD" tvg-name="Mohabat TV" tvg-logo="" group-title="亚洲/伊朗",Mohabat TV
+http://204.11.235.251:1935/live_transcoder/ngrp:mohabat.stream_all/playlist.m3u8
+# 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="MohabatTV.ir@SD" tvg-name="Mohabat TV" tvg-logo="" group-title="亚洲/伊朗",Mohabat TV
+https://5acf9f9415a10.streamlock.net/live_transcoder/ngrp:mohabat.stream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="IRIBMostanad.ir@SD" tvg-name="Mostanad" tvg-logo="" group-title="亚洲/伊朗",Mostanad
 https://ncdn.telewebion.ir/mostanad/live/playlist.m3u8
 #EXTINF:-1 tvg-id="NamayeshTV.ir@SD" tvg-name="Namayesh" tvg-logo="" group-title="亚洲/伊朗",Namayesh
 https://ncdn.telewebion.ir/namayesh/live/playlist.m3u8
 #EXTINF:-1 tvg-id="NamayeshTV.ir@SD" tvg-name="Namayesh TV" tvg-logo="" group-title="亚洲/伊朗",Namayesh TV
-http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_namayesh/index.m3u8
+http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_namayesh/index.m3u8
 #EXTINF:-1 tvg-id="Nasim.ir@SD" tvg-name="Nasim" tvg-logo="" group-title="亚洲/伊朗",Nasim
 https://ncdn.telewebion.ir/nasim/live/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Nasim.ir@SD" tvg-name="Nasim" tvg-logo="" group-title="亚洲/伊朗",Nasim
-http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_5/index.m3u8
+http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_5/index.m3u8
 #EXTINF:-1 tvg-id="NationalIranianCongressTV.us@SD" tvg-name="National Iranian Congress TV" tvg-logo="" group-title="亚洲/伊朗",National Iranian Congress TV
 https://tv.iraniancongress.com/stream/tv.m3u8
 #EXTINF:-1 tvg-id="NavahangTV.fi@SD" tvg-name="Navahang TV" tvg-logo="" group-title="亚洲/伊朗",Navahang TV
@@ -654,7 +656,7 @@ https://live.presstv.co.uk/hls/presstv.m3u8
 https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="PressTVFrench.ir@SD" tvg-name="Press TV French" tvg-logo="" group-title="亚洲/伊朗",Press TV French
-http://edge01.cdn.omxx.net/live/ir/ir/unit/press_tv/index.m3u8
+http://edge02.cdn.omxx.net/live/ir/ir/unit/press_tv/index.m3u8
 #EXTINF:-1 tvg-id="QazvinTV.ir@SD" tvg-name="Qazvin" tvg-logo="" group-title="亚洲/伊朗",Qazvin
 https://ncdn.telewebion.ir/qazvin/live/playlist.m3u8
 #EXTINF:-1 tvg-id="QuranTV.ir@SD" tvg-name="Quran" tvg-logo="" group-title="亚洲/伊朗",Quran
@@ -705,7 +707,7 @@ https://ncdn.telewebion.ir/tabarestan/live/playlist.m3u8
 https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Tamasha.ir@SD" tvg-name="Tamasha" tvg-logo="" group-title="亚洲/伊朗",Tamasha
-http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8
+http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8
 #EXTINF:-1 tvg-id="Tapesh2.us@SD" tvg-name="Tapesh 2" tvg-logo="" group-title="亚洲/伊朗",Tapesh 2
 https://maxtvhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="TehranTV.ir@SD" tvg-name="Tehran" tvg-logo="" group-title="亚洲/伊朗",Tehran
@@ -1922,10 +1924,10 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/66dcc3ebe182447ba42837e746cf0c7c/in
 #EXTINF:-1 tvg-id="DDSahyadri.in@SD" tvg-name="DD Sahyadri" tvg-logo="" group-title="亚洲/印度",DD Sahyadri
 https://fta.ektv.in/live/187/master.m3u8
 #EXTINF:-1 tvg-id="DD.Saptagiri.in" tvg-name="DD Saptagiri" tvg-logo="" group-title="亚洲/印度" tvg-id-orig="DDSaptagiri.in@SD",DD Saptagiri
-https://d2lk5u59tns74c.cloudfront.net/out/v1/26e915d6d12b4a06822c5e33c088ed56/index.m3u8
+https://cdn.pishow.tv/ott/live/22/master.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="DD.Saptagiri.in" tvg-name="DD Saptagiri" tvg-logo="" group-title="亚洲/印度" tvg-id-orig="DDSaptagiri.in@SD",DD Saptagiri
-https://cdn.pishow.tv/ott/live/22/master.m3u8
+https://d2lk5u59tns74c.cloudfront.net/out/v1/26e915d6d12b4a06822c5e33c088ed56/index.m3u8
 #EXTINF:-1 tvg-id="DDSports.in@SD" tvg-name="DD Sports" tvg-logo="" group-title="亚洲/印度",DD Sports
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
@@ -1969,10 +1971,10 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/a70323c56ac647c2a8c8fc34e4c73912/in
 #EXTINF:-1 tvg-id="DDUttarakhand.in@SD" tvg-name="DD Uttarakhand" tvg-logo="" group-title="亚洲/印度",DD Uttarakhand
 https://fta.ektv.in/live/576/master.m3u8
 #EXTINF:-1 tvg-id="DDYadagiri.in@SD" tvg-name="DD Yadagiri" tvg-logo="" group-title="亚洲/印度",DD Yadagiri
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/c89fa6d6f5864ac29670d6f91cb7e32a/index.m3u8
+https://cdn.pishow.tv/ott/live/21/master.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="DDYadagiri.in@SD" tvg-name="DD Yadagiri" tvg-logo="" group-title="亚洲/印度",DD Yadagiri
-https://cdn.pishow.tv/ott/live/21/master.m3u8
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/c89fa6d6f5864ac29670d6f91cb7e32a/index.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="DDYadagiri.in@SD" tvg-name="DD Yadagiri" tvg-logo="" group-title="亚洲/印度",DD Yadagiri
 https://fta.ektv.in/live/678/master.m3u8
@@ -2063,6 +2065,11 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:dhoom.smil/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="DhoomMusic.in@SD" tvg-name="Dhoom Music" tvg-logo="" group-title="亚洲/印度",Dhoom Music
 https://fta.ektv.in/live/378/master.m3u8
+#EXTINF:-1 tvg-id="Discovery.Channel.(HD).sg" tvg-name="Discovery Channel" tvg-logo="" group-title="亚洲/印度" tvg-id-orig="DiscoveryChannel.in@HD",Discovery Channel
+http://45.251.32.131:8096/DISCOVERY_HD/index.m3u8
+# 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Discovery.Channel.(HD).sg" tvg-name="Discovery Channel" tvg-logo="" group-title="亚洲/印度" tvg-id-orig="DiscoveryChannel.in@SD",Discovery Channel
+http://45.251.32.131:8096/DISCOVERY_CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="Discovery.Science.in" tvg-name="Discovery Science" tvg-logo="" group-title="亚洲/印度" tvg-id-orig="DiscoveryScience.in@SD",Discovery Science
 http://edge02.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8
 #EXTINF:-1 tvg-id="Disha.tv.in" tvg-name="Disha TV" tvg-logo="" group-title="亚洲/印度" tvg-id-orig="DishaTV.in@SD",Disha TV
@@ -2940,11 +2947,6 @@ https://cdn.pishow.tv/ott/live/1253/master.m3u8
 https://mumt06.tangotv.in/qYyB8fXVMKSIX/index.m3u8
 #EXTINF:-1 tvg-id="MarutamTV.in@SD" tvg-name="MNTV" tvg-logo="" group-title="亚洲/印度",MNTV
 https://mntv.livebox.co.in/mntvhls/live.m3u8
-#EXTINF:-1 tvg-id="MTV.jp" tvg-name="MTV" tvg-logo="" group-title="亚洲/印度" tvg-id-orig="MTV.jp@SD",MTV
-http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun
-# 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="MTV.HD.in" tvg-name="MTV" tvg-logo="" group-title="亚洲/印度" tvg-id-orig="MTV.in@SD",MTV
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="MTV.HD.in" tvg-name="MTV International" tvg-logo="" group-title="亚洲/印度" tvg-id-orig="MTV.in@International",MTV International
 https://yupp-music.keralive.workers.dev/out/v1/a797c00cba954265ba781f92a57e2cf5/index.m3u8
 #EXTINF:-1 tvg-id="Madha.TV.in" tvg-name="Madha TV" tvg-logo="" group-title="亚洲/印度" tvg-id-orig="MadhaTV.in@SD",Madha TV
@@ -5191,10 +5193,10 @@ https://op-group1-swiftservesd-1.dens.tv/s/s21/index.m3u8
 #EXTINF:-1 tvg-id="DavikaTV.id@SD" tvg-name="Davika TV" tvg-logo="" group-title="亚洲/印度尼西亚",Davika TV
 https://5bf7b725107e5.streamlock.net/davika/davika/playlist.m3u8
 #EXTINF:-1 tvg-id="DensFoodChannel.id@SD" tvg-name="Dens Food Channel" tvg-logo="" group-title="亚洲/印度尼西亚",Dens Food Channel
-https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8
+https://op-group1-swiftservehd-1.dens.tv/h/h221/index.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="DensFoodChannel.id@SD" tvg-name="Dens Food Channel" tvg-logo="" group-title="亚洲/印度尼西亚",Dens Food Channel
-https://op-group1-swiftservehd-1.dens.tv/h/h221/index.m3u8
+https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8
 #EXTINF:-1 tvg-id="DensKnowledge.id@SD" tvg-name="Dens Learning & Knowledge" tvg-logo="" group-title="亚洲/印度尼西亚",Dens Learning & Knowledge
 https://op-group1-swiftservehd-1.dens.tv/h/h236/index.m3u8
 #EXTINF:-1 tvg-id="DensLifeStyle.id@SD" tvg-name="Dens Life & Style" tvg-logo="" group-title="亚洲/印度尼西亚",Dens Life & Style
@@ -5312,10 +5314,10 @@ https://op-group1-swiftservesd-1.dens.tv/s/s28/index.m3u8
 #EXTINF:-1 tvg-id="MatrixTVYogyakarta.id@HD" tvg-name="Matrix TV Yogyakarta" tvg-logo="" group-title="亚洲/印度尼西亚",Matrix TV Yogyakarta
 https://stream.matrixtv.id/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="MOJI.id" tvg-name="Moji" tvg-logo="" group-title="亚洲/印度尼西亚" tvg-id-orig="Moji.id@SD",Moji
-https://op-flashcon-digdayahd-1.dens.tv/h/h207/01.m3u8
+https://op-group1-swiftservehd-1.dens.tv/h/h207/index.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="MOJI.id" tvg-name="Moji" tvg-logo="" group-title="亚洲/印度尼西亚" tvg-id-orig="Moji.id@SD",Moji
-https://op-group1-swiftservehd-1.dens.tv/h/h207/index.m3u8
+https://op-flashcon-digdayahd-1.dens.tv/h/h207/01.m3u8
 #EXTINF:-1 tvg-id="Motorvision.de@SD" tvg-name="Motorvision" tvg-logo="" group-title="亚洲/印度尼西亚",Motorvision
 https://op-group1-swiftservehd-1.dens.tv/h/h09/index.m3u8
 #EXTINF:-1 tvg-id="MusicInformationChannel.id@SD" tvg-name="Music Information Channel" tvg-logo="" group-title="亚洲/印度尼西亚",Music Information Channel
@@ -5327,10 +5329,10 @@ https://op-group1-swiftservehd-1.dens.tv/h/h18/index.m3u8
 #EXTINF:-1 tvg-id="My.Family.id" tvg-name="My Family" tvg-logo="" group-title="亚洲/印度尼西亚" tvg-id-orig="MyFamily.id@SD",My Family
 https://op-group1-swiftservehd-1.dens.tv/h/h194/index.m3u8
 #EXTINF:-1 tvg-id="My.Kidz.id" tvg-name="My Kidz" tvg-logo="" group-title="亚洲/印度尼西亚" tvg-id-orig="MyKidz.id@SD",My Kidz
-https://cdn10jtedge.indihometv.com/atm/DASH/mykids/manifest.mpd
+https://op-group1-swiftservehd-1.dens.tv/h/h191/index.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="My.Kidz.id" tvg-name="My Kidz" tvg-logo="" group-title="亚洲/印度尼西亚" tvg-id-orig="MyKidz.id@SD",My Kidz
-https://op-group1-swiftservehd-1.dens.tv/h/h191/index.m3u8
+https://cdn10jtedge.indihometv.com/atm/DASH/mykids/manifest.mpd
 #EXTINF:-1 tvg-id="NaajiyaTV.id@SD" tvg-name="Naajiya TV" tvg-logo="" group-title="亚洲/印度尼西亚",Naajiya TV
 https://www.naajiyatv.com/live/livestream.m3u8
 #EXTINF:-1 tvg-id="NabawiTV.id@SD" tvg-name="Nabawi TV" tvg-logo="" group-title="亚洲/印度尼西亚",Nabawi TV
@@ -5389,10 +5391,10 @@ http://122.248.43.242:1935/RIAUTV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="RinjaniTV.id@SD" tvg-name="Rinjani TV" tvg-logo="" group-title="亚洲/印度尼西亚",Rinjani TV
 https://rinjanitv.cloud/hls/tvkabel.m3u8
 #EXTINF:-1 tvg-id="Rodja.TV.id" tvg-name="Rodja TV" tvg-logo="" group-title="亚洲/印度尼西亚" tvg-id-orig="RodjaTV.id@SD",Rodja TV
-https://rodjatv.com/rodjatv/live.m3u8
+https://op-group1-swiftservehd-1.dens.tv/h/h233/index.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Rodja.TV.id" tvg-name="Rodja TV" tvg-logo="" group-title="亚洲/印度尼西亚" tvg-id-orig="RodjaTV.id@SD",Rodja TV
-https://op-group1-swiftservehd-1.dens.tv/h/h233/index.m3u8
+https://rodjatv.com/rodjatv/live.m3u8
 #EXTINF:-1 tvg-id="RT.hk" tvg-name="Russia Today" tvg-logo="" group-title="亚洲/印度尼西亚" tvg-id-orig="RT.ru@SD",Russia Today
 https://op-group1-swiftservehd-1.dens.tv/h/h226/index.m3u8
 #EXTINF:-1 tvg-id="SCTV.HD.id" tvg-name="SCTV" tvg-logo="" group-title="亚洲/印度尼西亚" tvg-id-orig="SCTV.id@SD",SCTV
@@ -5547,9 +5549,6 @@ https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8
 https://ott-balancer.tvri.go.id/live/eds/Jogjakarta/hls/Jogjakarta.m3u8
 #EXTINF:-1 tvg-id="TegarTVLampung.id@SD" tvg-name="Tegar TV Lampung" tvg-logo="" group-title="亚洲/印度尼西亚",Tegar TV Lampung
 http://wms.klikhost.com:1935/tegartv/tegartv/playlist.m3u8
-# 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
-#EXTINF:-1 tvg-id="TegarTVLampung.id@SD" tvg-name="Tegar TV Lampung" tvg-logo="" group-title="亚洲/印度尼西亚",Tegar TV Lampung
-https://5bf7b725107e5.streamlock.net/tegartv/tegartv/playlist.m3u8
 #EXTINF:-1 tvg-id="TheIndonesiaChannel.id@SD" tvg-name="The Indonesia Channel" tvg-logo="" group-title="亚洲/印度尼西亚",The Indonesia Channel
 https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8
 #EXTINF:-1 tvg-id="TRANS.TV.id" tvg-name="Trans TV" tvg-logo="" group-title="亚洲/印度尼西亚" tvg-id-orig="TransTV.id@HD",Trans TV
@@ -5577,11 +5576,11 @@ https://flv.intechmedia.net/live/ch107.m3u8
 https://gist.githubusercontent.com/iptvonlinetv/8a6b2f12e5e968537378f1245cea02c9/raw/78bf84476f8e24cc8ea9d5ac24855078c61b18db/udp305.575.530:3030.m3u8
 #EXTINF:-1 tvg-id="dTVi.id@SD" tvg-name="dTVi" tvg-logo="" group-title="亚洲/印度尼西亚",dTVi
 https://e.siar.us/live/dtvi.m3u8
-#EXTINF:-1 tvg-id="TV.One.id" tvg-name="tvOne" tvg-logo="" group-title="亚洲/印度尼西亚" tvg-id-orig="tvOne.id@HD",tvOne
-https://op-group1-densxvisionhd-1.dens.tv/h/h40/01.m3u8
-# 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="TV.One.id" tvg-name="tvOne" tvg-logo="" group-title="亚洲/印度尼西亚" tvg-id-orig="tvOne.id@SD",tvOne
 https://op-group1-swiftservehd-1.dens.tv/h/h40/index.m3u8
+# 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
+#EXTINF:-1 tvg-id="TV.One.id" tvg-name="tvOne" tvg-logo="" group-title="亚洲/印度尼西亚" tvg-id-orig="tvOne.id@HD",tvOne
+https://op-group1-densxvisionhd-1.dens.tv/h/h40/01.m3u8
 
 # ==================== 亚洲/叙利亚 ====================
 #EXTINF:-1 tvg-id="AlSouriyaTV.sy@HD" tvg-name="Al-Souriya TV" tvg-logo="" group-title="亚洲/叙利亚",Al-Souriya TV
@@ -5654,8 +5653,6 @@ http://gohoski.fvds.ru:3000/mediabay/611/index.m3u8
 https://streams.adapto.kz/hls/live/31kz/main_stream.m3u8
 #EXTINF:-1 tvg-id="AbaiTV.kz@SD" tvg-name="Abai TV" tvg-logo="" group-title="亚洲/哈萨克斯坦",Abai TV
 https://abaitv-stream.qazcdn.com/abaitv/abaitv/playlist.m3u8
-#EXTINF:-1 tvg-id="AlauTV.kz@SD" tvg-name="Alau TV" tvg-logo="" group-title="亚洲/哈萨克斯坦",Alau TV
-https://otv.wotom.net/alau/stream.m3u8
 #EXTINF:-1 tvg-id="Balapan.kz@HD" tvg-name="Balapan" tvg-logo="" group-title="亚洲/哈萨克斯坦",Balapan
 https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
 #EXTINF:-1 tvg-id="BalapanInternational.kz@SD" tvg-name="Balapan International" tvg-logo="" group-title="亚洲/哈萨克斯坦",Balapan International
@@ -6708,8 +6705,6 @@ https://5c7b683162943.streamlock.net/live/ngrp:bahraintvmain_all/playlist.m3u8
 https://ahasatv.lk/live-stream/rewind-3600.m3u8
 #EXTINF:-1 tvg-id="AsiaTV.lk@HD" tvg-name="Asia TV" tvg-logo="" group-title="亚洲/斯里兰卡",Asia TV
 https://stream.asiatvnet.com/1/live/master.m3u8
-#EXTINF:-1 tvg-id="CharanaTV.lk@SD" tvg-name="Charana TV" tvg-logo="" group-title="亚洲/斯里兰卡",Charana TV
-https://edge3-moblive.yuppcdn.net/transhd2/smil:chtv05.smil/index.m3u8
 #EXTINF:-1 tvg-id="HiruTV.lk@SD" tvg-name="Hiru TV" tvg-logo="" group-title="亚洲/斯里兰卡",Hiru TV
 https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
@@ -6760,8 +6755,6 @@ http://live.talenttv.lk:8080/hls/x8kd5n3tm8e8lsv/index.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="TalentTV.lk@HD" tvg-name="Talent TV" tvg-logo="" group-title="亚洲/斯里兰卡",Talent TV
 https://cast.talenttv.lk/hls/mcrlo1ygwpu8x4bj/index.m3u8
-#EXTINF:-1 tvg-id="TheBuddhist.lk@SD" tvg-name="The Buddhist" tvg-logo="" group-title="亚洲/斯里兰卡",The Buddhist
-https://edge3-moblive.yuppcdn.net/drm1/smil:thebuddhistdrm.smil/index.m3u8
 #EXTINF:-1 tvg-id="VerbumTV.lk@SD" tvg-name="Verbum TV" tvg-logo="" group-title="亚洲/斯里兰卡",Verbum TV
 https://video-eu1.streamerr.co/hls/scb80244b91/live.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
@@ -6876,6 +6869,11 @@ https://hamada.gaki-no-tsukai.stream/hls/test.m3u8
 https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="JapaNews24.jp" tvg-name="JapaNews24" tvg-logo="https://yt3.googleusercontent.com/ytc/AGIKgqOMUS0adc02h6Py293xPnF0r8QrwOQRLKuVkVFz0Q=s176-c-k-c0x00ffffff-no-rj" group-title="亚洲/日本",JapaNews24
 https://ythls.armelin.one/channel/UCGCZAYq5Xxojl_tSXcVJhiQ.m3u8
+#EXTINF:-1 tvg-id="MTV.jp" tvg-name="MTV" tvg-logo="" group-title="亚洲/日本" tvg-id-orig="MTV.jp@SD",MTV
+http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun
+# 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="MTV.HD.in" tvg-name="MTV" tvg-logo="" group-title="亚洲/日本" tvg-id-orig="MTV.in@SD",MTV
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="NHKBS.jp" tvg-name="NHK BS" tvg-logo="https://i.imgur.com/t0uZcSR.png" group-title="亚洲/日本",NHK BS
 http://203.162.235.41:20099
 #EXTINF:-1 tvg-id="NHKChinese.jp" tvg-name="NHK Chinese" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/thumb/0/0a/NHK_Huayu_Shijie_Logo.jpg/512px-NHK_Huayu_Shijie_Logo.jpg" group-title="亚洲/日本",NHK Chinese
@@ -7662,8 +7660,6 @@ https://live.unitvmm.com/live/unitv01/playlist.m3u8
 # ==================== 亚洲/老挝 ====================
 #EXTINF:-1 tvg-id="BrianTV.la@SD" tvg-name="Brian TV" tvg-logo="" group-title="亚洲/老挝",Brian TV
 https://livefta.malimarcdn.com/ftaedge00/briantv.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="DaoLaneXangTV.la@SD" tvg-name="Dao Lane Xang" tvg-logo="" group-title="亚洲/老挝",Dao Lane Xang
-https://livefta.malimarcdn.com/ftaedge00/khaomwungmai.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="HmongStarTV.us@SD" tvg-name="Hmong Star TV" tvg-logo="" group-title="亚洲/老挝",Hmong Star TV
 https://livefta.malimarcdn.com/ftaedge00/hmongstartv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="ISTV.la@SD" tvg-name="ISTV" tvg-logo="" group-title="亚洲/老挝",ISTV
@@ -7715,6 +7711,8 @@ https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-a
 https://stream.kdlc.click/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="TAPSports.ph@SD" tvg-name="TAP Sports" tvg-logo="" group-title="亚洲/菲律宾",TAP Sports
 https://amg19223-amg19223c2-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c2-amgplt0351/playlist.m3u8
+#EXTINF:-1 tvg-id="The.Filipino.Channel.sg" tvg-name="The Filipino Channel" tvg-logo="" group-title="亚洲/菲律宾" tvg-id-orig="TheFilipinoChannel.ph@APACEMEA",The Filipino Channel
+http://edge02.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8
 
 # ==================== 亚洲/蒙古 ====================
 #EXTINF:-1 tvg-id="AsianBox.mn@SD" tvg-name="AsianBox" tvg-logo="" group-title="亚洲/蒙古",AsianBox
@@ -8420,8 +8418,6 @@ https://ak.imamhussein.live/alzahratvlive/alzahra.smil/playlist.m3u8
 # ==================== 亚洲/阿富汗 ====================
 #EXTINF:-1 tvg-id="AMC.af@SD" tvg-name="AMC" tvg-logo="" group-title="亚洲/阿富汗",AMC
 https://amchls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="BaharTV.af@SD" tvg-name="Bahar TV" tvg-logo="" group-title="亚洲/阿富汗",Bahar TV
-https://59d39900ebfb8.streamlock.net/bahartv/bahartv/playlist.m3u8
 #EXTINF:-1 tvg-id="DunyaNawTV.af@SD" tvg-name="Dunya Naw TV" tvg-logo="" group-title="亚洲/阿富汗",Dunya Naw TV
 https://dunyanhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="EslahTV.af@SD" tvg-name="Eslah TV" tvg-logo="" group-title="亚洲/阿富汗",Eslah TV
