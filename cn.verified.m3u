@@ -1,19 +1,25 @@
 #EXTM3U x-tvg-url="https://gitee.com/taksssss/tv/raw/main/epg/112114.xml.gz,https://gitee.com/taksssss/tv/raw/main/epg/epgpw_cn.xml.gz,https://gitee.com/taksssss/tv/raw/main/epg/epgpw_hk.xml.gz,https://gitee.com/taksssss/tv/raw/main/epg/epgpw_tw.xml.gz,https://cdn.jsdelivr.net/gh/CCSH/IPTV@main/e.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz"
 # 中国电视直播 — cn.verified.m3u
-# 生成时间: 2026-12-24 16:05:42
+# 生成时间: 2026-12-25 16:13:52
 # 信源: iptv-org/iptv, vbskycn/iptv, hujingguang/ChinaIPTV, zhi35/iptv, CCSH/IPTV, akiralereal/iptv, Guovin/iptv-api
 # 目录: 央视/卫视/港澳台/省台/市台/数字付费/类型频道；group-title 以 / 分隔，播放器可显示为树状分组
 # 线路: 只保留有过验证记录的线路（本轮实测/近期验证/历史白名单），未验证线路已剔除
 # EPG: https://gitee.com/taksssss/tv/raw/main/epg/112114.xml.gz,https://gitee.com/taksssss/tv/raw/main/epg/epgpw_cn.xml.gz,https://gitee.com/taksssss/tv/raw/main/epg/epgpw_hk.xml.gz,https://gitee.com/taksssss/tv/raw/main/epg/epgpw_tw.xml.gz,https://cdn.jsdelivr.net/gh/CCSH/IPTV@main/e.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz
-# 统计: 204 个频道 / 299 条线路（实测 10 条，未验证 0 条）
+# 统计: 210 个频道 / 311 条线路（实测 10 条，未验证 0 条）
 
 
 # ==================== 中国/央视/超高清 ====================
 #EXTINF:-1 tvg-id="545950" tvg-name="CCTV-8K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV8K.png" group-title="中国/央视/超高清" tvg-id-orig="CCTV-8K",CCTV-8K
+http://8.134.101.151/cctv8k
+# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
+#EXTINF:-1 tvg-id="545950" tvg-name="CCTV-8K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV8K.png" group-title="中国/央视/超高清" tvg-id-orig="CCTV-8K",CCTV-8K
 http://206.187.210.30/sf/yt.php?l=0&type=play&id=cctv8k
-# 备份1 | 实测可用 | 时延 8873ms | 画质 SD | 来源 CCSH
+# 备份2 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
 #EXTINF:-1 tvg-id="545950" tvg-name="CCTV-8K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV8K.png" group-title="中国/央视/超高清" tvg-id-orig="CCTV-8K",CCTV-8K
 http://206.187.210.30/sf/yt.php?l=1&type=play&id=cctv8k
+#EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV-4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4K.png" group-title="中国/央视/超高清" tvg-id-orig="CCTV-4K",CCTV-4K
+http://8.134.101.151/cctv4k
+# 备份1 | 近期验证 | 时延 - | 画质 4K | 来源 CCSH
 #EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV-4K" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4K.png" group-title="中国/央视/超高清" tvg-id-orig="CCTV-4K",CCTV-4K
 http://106.59.3.189:55555/rtp/239.200.200.202:8784
 
@@ -33,45 +39,46 @@ http://cdn5.163189.xyz/163189/cctv4
 # 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV-4" tvg-logo="" group-title="中国/央视/综合" tvg-id-orig="CCTV4Europe.cn@SD",CCTV-4
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV-5" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV5.png" group-title="中国/央视/综合" tvg-id-orig="CCTV-5",CCTV-5
+http://183.129.255.66:8480/hls/5/index.m3u8
+# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV-5" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV5.png" group-title="中国/央视/综合" tvg-id-orig="CCTV-5",CCTV-5
+http://221.226.51.220:50081/newlive/live/hls/5/live.m3u8
 # 备份2 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
-#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV-4" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4.png" group-title="中国/央视/综合" tvg-id-orig="CCTV-4",CCTV-4
-https://piccpndali.v.myalicdn.com/audio/cctv4_2.m3u8
-# 备份3 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
-#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV-4" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4.png" group-title="中国/央视/综合" tvg-id-orig="CCTV-4",CCTV-4
-http://31.43.191.125:8080/restream/restream/34563
 #EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV-5" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV5.png" group-title="中国/央视/综合" tvg-id-orig="CCTV-5",CCTV-5
 http://221.226.51.220:50081/newlive/live/hls/6/live.m3u8
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV-5+" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV5%2B.png" group-title="中国/央视/综合" tvg-id-orig="CCTV-5+",CCTV-5+
+http://61.136.172.236:9901/tsfile/live/0016_1.m3u8
+# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 vbskycn
 #EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV-5+" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-5+.png" group-title="中国/央视/综合" tvg-id-orig="CCTV-5+",CCTV-5+
 http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV-10" tvg-logo="" group-title="中国/央视/综合" tvg-id-orig="CCTV10.cn@SD",CCTV-10
 https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8
-# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
-#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV-10" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV10.png" group-title="中国/央视/综合" tvg-id-orig="CCTV-10",CCTV-10
-https://piccpndali.v.myalicdn.com/audio/cctv10_2.m3u8
 #EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV-11" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV11.png" group-title="中国/央视/综合" tvg-id-orig="CCTV-11",CCTV-11
 https://piccpndali.v.myalicdn.com/audio/cctv11_2.m3u8
 #EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV-12" tvg-logo="" group-title="中国/央视/综合" tvg-id-orig="CCTV12.cn@SD",CCTV-12
 http://74.91.26.218:82/live/cctv12hd.m3u8
+# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV-12" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV12.png" group-title="中国/央视/综合" tvg-id-orig="CCTV-12",CCTV-12
+http://183.129.255.66:8480/hls/13/index.m3u8
 #EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV-13" tvg-logo="https://tb.zbds.top/logo/CCTV13.png" group-title="中国/央视/综合",CCTV-13
 http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
 #EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV-14" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV14.png" group-title="中国/央视/综合" tvg-id-orig="CCTV-14",CCTV-14
 http://cdn5.163189.xyz/163189/cctv14
-#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV-16" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV16.png" group-title="中国/央视/综合" tvg-id-orig="CCTV-16",CCTV-16
-https://piccpndali.v.myalicdn.com/audio/cctv16_2.m3u8
 #EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV-17" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-17.png" group-title="中国/央视/综合" tvg-id-orig="CCTV-17",CCTV-17
 https://live.264788.xyz/channel/cctv17?streamid=348c8c0c04a6d2b900e5a3bcb4af8ce1&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 
 # ==================== 中国/央视/国际 ====================
 #EXTINF:-1 tvg-id="CGTN.cn@SD" tvg-name="CGTN" tvg-logo="" group-title="中国/央视/国际",CGTN
-https://english-livebkali.cgtn.com/live/encgtn.m3u8
+https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8
 # 备份1 | 近期验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="CGTN.cn@SD" tvg-name="CGTN" tvg-logo="" group-title="中国/央视/国际",CGTN
-https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8
-#EXTINF:-1 tvg-id="CGTNDocumentary.cn@SD" tvg-name="CGTN Documentary" tvg-logo="" group-title="中国/央视/国际",CGTN Documentary
-https://english-livebkali.cgtn.com/live/doccgtn.m3u8
-# 备份1 | 近期验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
+https://english-livebkali.cgtn.com/live/encgtn.m3u8
 #EXTINF:-1 tvg-id="CGTNDocumentary.cn@SD" tvg-name="CGTN Documentary" tvg-logo="" group-title="中国/央视/国际",CGTN Documentary
 https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8
+# 备份1 | 近期验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
+#EXTINF:-1 tvg-id="CGTNDocumentary.cn@SD" tvg-name="CGTN Documentary" tvg-logo="" group-title="中国/央视/国际",CGTN Documentary
+https://english-livebkali.cgtn.com/live/doccgtn.m3u8
 #EXTINF:-1 tvg-id="CGTNFrench.cn@SD" tvg-name="CGTN French" tvg-logo="" group-title="中国/央视/国际",CGTN French
 https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8
 #EXTINF:-1 tvg-id="CGTNGlobalBiz.cn@SD" tvg-name="CGTN Global Biz" tvg-logo="" group-title="中国/央视/国际",CGTN Global Biz
@@ -97,17 +104,18 @@ http://61.138.99.166:10080/hls/17/index.m3u8
 http://39.165.39.49:85/tsfile/live/1090_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="545954" tvg-name="CETV2" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV2.png" group-title="中国/教育台" tvg-id-orig="CETV2",CETV2
 http://183.11.239.36:808/hls/78/index.m3u8
-# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
-#EXTINF:-1 tvg-id="545954" tvg-name="CETV2" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV2.png" group-title="中国/教育台" tvg-id-orig="CETV2",CETV2
-http://114.254.36.150:8888/rtp/239.3.1.54:4120
 #EXTINF:-1 tvg-id="545956" tvg-name="CETV4" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CETV4.png" group-title="中国/教育台" tvg-id-orig="CETV4",CETV4
 http://183.11.239.36:808/hls/79/index.m3u8
 
 # ==================== 中国/卫视/省级 ====================
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",重庆卫视
+http://61.136.172.236:9901/tsfile/live/0142_1.m3u8
 #EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://i.imgur.com/Z5Ppzbi.png" group-title="中国/卫视/省级",河北卫视
 https://event.pull.hebtv.com/live/live101.m3u8
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",山西卫视
+http://124.90.45.52:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",内蒙古卫视
-http://8.138.7.223/so/tool/live/20261201111421_00011.m3u8
+http://183.11.239.36:808/hls/60/index.m3u8
 # 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 guovin
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/内蒙古卫视.png" group-title="中国/卫视/省级",内蒙古卫视
 https://live.264788.xyz/channel/neimengguweishi?streamid=81a015dbecf3031d7d847b7a9b059f67&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
@@ -115,17 +123,29 @@ https://live.264788.xyz/channel/neimengguweishi?streamid=81a015dbecf3031d7d847b7
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708844.m3u8
 # 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
 #EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",吉林卫视
+http://218.13.139.26:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
+# 备份2 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",吉林卫视
+http://183.11.239.36:808/hls/10/index.m3u8
+# 备份3 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",吉林卫视
+http://61.136.172.236:9901/tsfile/live/0116_1.m3u8
+# 备份4 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",吉林卫视
 http://49.87.154.246:85/tsfile/live/0116_1.m3u8?key=txiptv
-# 备份2 | 近期验证 | 时延 - | 画质 SD | 来源 guovin
+# 备份5 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",吉林卫视
+http://36.136.38.87:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
+# 备份6 | 近期验证 | 时延 - | 画质 SD | 来源 guovin
 #EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/吉林卫视.png" group-title="中国/卫视/省级",吉林卫视
 http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/延边卫视.png" group-title="中国/卫视/省级",延边卫视
 https://srs.iyb983.cn/video/CYS/index.m3u8
-# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 guovin
+# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 vbskycn
 #EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/延边卫视.png" group-title="中国/卫视/省级",延边卫视
 https://srs.iyb983.cn:443/video/CYS/index.m3u8
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",黑龙江卫视
-http://36.110.54.118:866/hls/25/index.m3u8
+http://183.11.239.36:808/hls/48/index.m3u8
 # 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",黑龙江卫视
 http://221.226.51.220:50081/newlive/live/hls/31/live.m3u8
@@ -136,69 +156,84 @@ https://idclive.hljtv.com:4430/live/hljws_own.m3u8
 http://104.152.209.49:8181/720p/jsws.m3u8
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",浙江卫视
 http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
-# 备份1 | 实测可用 | 时延 4093ms | 画质 4K | 来源 akiralereal
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="" group-title="中国/卫视/省级",浙江卫视
-http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
-# 备份2 | 实测可用 | 时延 4719ms | 画质 1080p/FHD | 来源 guovin
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江卫视.png" group-title="中国/卫视/省级",浙江卫视
-https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
-# 备份3 | 近期验证 | 时延 - | 画质 1080p/FHD | 来源 vbskycn
+# 备份1 | 实测可用 | 时延 5057ms | 画质 1080p/FHD | 来源 CCSH
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",浙江卫视
+https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8
+# 备份2 | 近期验证 | 时延 - | 画质 1080p/FHD | 来源 CCSH
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",浙江卫视
+https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
+# 备份3 | 近期验证 | 时延 - | 画质 1080p/FHD | 来源 guovin
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江卫视.png" group-title="中国/卫视/省级",浙江卫视
 http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
-# 备份4 | 近期验证 | 时延 - | 画质 HD | 来源 CCSH
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",浙江卫视
-http://ali-xwl.cztv.com/live/channel01720Plxw.m3u8
+# 备份4 | 近期验证 | 时延 - | 画质 1080p/FHD | 来源 vbskycn
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江卫视.png" group-title="中国/卫视/省级",浙江卫视
+https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",安徽卫视
+http://61.136.172.236:9901/tsfile/live/0130_1.m3u8
+# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",安徽卫视
+http://221.226.51.220:50081/newlive/live/hls/36/live.m3u8
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",江西卫视
+http://183.11.239.36:808/hls/44/index.m3u8
+# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 guovin
 #EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/江西卫视.png" group-title="中国/卫视/省级",江西卫视
 http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",山东卫视
-http://218.13.139.26:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
-# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
-#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",山东卫视
-http://61.136.172.236:9901/tsfile/live/0131_1.m3u8
 #EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",河南卫视
-http://104.152.209.49:8181/720p/haws.m3u8
+http://61.136.172.236:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
+# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",河南卫视
+http://124.90.45.52:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
+# 备份2 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",河南卫视
+http://61.136.172.236:9901/tsfile/live/0139_1.m3u8
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="" group-title="中国/卫视/省级",湖南卫视
+http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 guovin
 #EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/湖南卫视.png" group-title="中国/卫视/省级",湖南卫视
 https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
-# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 vbskycn
-#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://tb.zbds.top/logo/湖南卫视.png" group-title="中国/卫视/省级",湖南卫视
-http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",广东卫视
 https://h5cdn3.kylintv.tv/live/gdtvhd_iphone.m3u8
 # 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 vbskycn
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广东卫视.png" group-title="中国/卫视/省级",广东卫视
 https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",深圳卫视
+http://61.136.172.236:9901/tsfile/live/0126_1.m3u8
 #EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",广西卫视
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708864.m3u8
-# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
-#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",广西卫视
-https://hlscdn.liangtv.cn/live/de0f97348eb84f62aa6b7d8cf0430770/dd505d87880c478f901f38560ca4d4e6.m3u8
 #EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",海南卫视
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708822.m3u8
 # 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
 #EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",海南卫视
 http://183.11.239.36:808/hls/124/index.m3u8
 #EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/四川卫视.png" group-title="中国/卫视/省级",四川卫视
-https://live.264788.xyz/channel/sichuanweishi4k?streamid=21be5901ee81559c827dc84e46f26452&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-# 备份1 | 实测可用 | 时延 433ms | 画质 4K | 来源 vbskycn
-#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/四川卫视.png" group-title="中国/卫视/省级",四川卫视
 https://live.264788.xyz/channel/sichuanweishi4k?streamid=401bf692a1a8b91298f26077d53316d6&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+# 备份1 | 实测可用 | 时延 931ms | 画质 4K | 来源 vbskycn
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/四川卫视.png" group-title="中国/卫视/省级",四川卫视
+https://live.264788.xyz/channel/sichuanweishi4k?streamid=21be5901ee81559c827dc84e46f26452&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",贵州卫视
+http://124.90.45.52:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",云南卫视
+http://183.11.239.36:808/hls/52/index.m3u8
+# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 hujingguang
 #EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://live.fanmingming.com/tv/云南卫视.png" group-title="中国/卫视/省级",云南卫视
 https://hwapi.yntv.net/ew265l/z1z6s5.m3u8
 #EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",西藏卫视
-http://58.56.162.102:4466/newlive/live/hls/45/live.m3u8
+http://183.11.239.36:808/hls/64/index.m3u8
 # 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 guovin
 #EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/西藏卫视.png" group-title="中国/卫视/省级",西藏卫视
 http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%94%98%E8%82%83%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",甘肃卫视
-http://183.11.239.36:808/hls/119/index.m3u8
+http://118.193.115.2:9901/tsfile/live/0139_2.m3u8?key=txiptv
 # 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
 #EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%94%98%E8%82%83%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",甘肃卫视
-http://218.13.170.98:9901/tsfile/live/0141_1.m3u8
-#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",宁夏卫视
-http://58.56.162.102:4466/newlive/live/hls/43/live.m3u8
-# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 guovin
+http://183.11.239.36:808/hls/119/index.m3u8
+# 备份2 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
+#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%94%98%E8%82%83%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",甘肃卫视
+http://120.198.86.186:9901/tsfile/live/1091_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/宁夏卫视.png" group-title="中国/卫视/省级",宁夏卫视
 https://live.264788.xyz/channel/ningxiaweishi?streamid=e1236348f815c36a0429357e5b5c5f10&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",兵团卫视
+http://183.11.239.36:808/hls/7/index.m3u8
 #EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/省级",三沙卫视
 http://221.226.51.220:50081/newlive/live/hls/38/live.m3u8
 # 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
@@ -224,21 +259,21 @@ http://183.11.239.36:808/hls/132/index.m3u8
 
 # ==================== 中国/卫视/其他 ====================
 #EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/其他",厦门卫视
+http://183.11.239.36:808/hls/17/index.m3u8
+# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
+#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/其他",厦门卫视
 http://221.226.51.220:50081/newlive/live/hls/28/live.m3u8
 #EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/其他",海峡卫视
 http://183.250.156.180:9999/newlive/live/hls/27/live.m3u8
-# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
-#EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%B7%E5%B3%A1%E5%8D%AB%E8%A7%86.png" group-title="中国/卫视/其他",海峡卫视
-http://183.250.156.180:9999/newlive/live/hls/25/live.m3u8
 
 # ==================== 中国/港澳台/台湾 ====================
 #EXTINF:-1 tvg-id="TVBSAsia.tw@SD" tvg-name="TVBS Asia" tvg-logo="" group-title="中国/港澳台/台湾",TVBS Asia
 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 #EXTINF:-1 tvg-id="TVBS亚洲" tvg-name="TVBS亚洲" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVBS%E4%BA%9A%E6%B4%B2.png" group-title="中国/港澳台/台湾",TVBS亚洲
-http://38.64.72.148:80/hls/modn/list/4005/chunklist0.m3u8
+http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8?
 # 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
 #EXTINF:-1 tvg-id="TVBS亚洲" tvg-name="TVBS亚洲" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVBS%E4%BA%9A%E6%B4%B2.png" group-title="中国/港澳台/台湾",TVBS亚洲
-http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8?
+http://38.64.72.148:80/hls/modn/list/4005/chunklist0.m3u8
 # 备份2 | 近期验证 | 时延 - | 画质 SD | 来源 guovin
 #EXTINF:-1 tvg-id="TVBS亚洲" tvg-name="TVBS亚洲" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVBS亚洲.png" group-title="中国/港澳台/台湾",TVBS亚洲
 http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8
@@ -258,12 +293,14 @@ http://38.64.72.148:80/hls/modn/list/2013/chunklist0.m3u8
 #EXTINF:-1 tvg-id="456533" tvg-name="东森超视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东森超视.png" group-title="中国/港澳台/台湾" tvg-id-orig="东森超视",东森超视
 http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
 #EXTINF:-1 tvg-id="中天新闻台" tvg-name="中天新闻台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E5%A4%A9%E6%96%B0%E9%97%BB%E5%8F%B0.png" group-title="中国/港澳台/台湾",中天新闻台
-http://111.0.115.129:8081/live/000ztxw.m3u8
+http://111.0.115.129:8081/live/222ztxw.m3u8
 # 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
 #EXTINF:-1 tvg-id="中天新闻台" tvg-name="中天新闻台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E5%A4%A9%E6%96%B0%E9%97%BB%E5%8F%B0.png" group-title="中国/港澳台/台湾",中天新闻台
-http://111.0.115.129:8081/live/222ztxw.m3u8
+http://111.0.115.129:8081/live/000ztxw.m3u8
 #EXTINF:-1 tvg-id="370141" tvg-name="中视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E8%A7%86.png" group-title="中国/港澳台/台湾" tvg-id-orig="中视",中视
 http://37.27.111.214:8080/live/7/hls.m3u8
+#EXTINF:-1 tvg-id="中视经典" tvg-name="中视经典" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E8%A7%86%E7%BB%8F%E5%85%B8.png" group-title="中国/港澳台/台湾",中视经典
+http://167.88.62.43:64008/0.ts
 #EXTINF:-1 tvg-id="457298" tvg-name="中视菁采台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E8%A7%86%E8%8F%81%E9%87%87%E5%8F%B0.png" group-title="中国/港澳台/台湾" tvg-id-orig="中视菁采台",中视菁采台
 http://167.88.62.43:64009/0.ts
 #EXTINF:-1 tvg-id="456505" tvg-name="台视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8F%B0%E8%A7%86.png" group-title="中国/港澳台/台湾" tvg-id-orig="台视",台视
@@ -276,22 +313,22 @@ http://37.27.111.214:8080/live/6/hls.m3u8
 #EXTINF:-1 tvg-id="370139" tvg-name="民视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86.png" group-title="中国/港澳台/台湾" tvg-id-orig="民视",民视
 http://183.239.108.37:1698/hls/133/index.m3u8
 #EXTINF:-1 tvg-id="民视新闻台" tvg-name="民视新闻台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png" group-title="中国/港澳台/台湾",民视新闻台
-http://38.64.72.148:80/hls/modn/list/4012/chunklist1.m3u8
+http://38.64.72.148/hls/modn/list/4012/chunklist1.m3u8
 # 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
 #EXTINF:-1 tvg-id="民视新闻台" tvg-name="民视新闻台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png" group-title="中国/港澳台/台湾",民视新闻台
-http://38.64.72.148/hls/modn/list/4012/playlist.m3u8
+http://38.64.72.148:80/hls/modn/list/4012/chunklist1.m3u8
 # 备份2 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
 #EXTINF:-1 tvg-id="民视新闻台" tvg-name="民视新闻台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png" group-title="中国/港澳台/台湾",民视新闻台
-http://38.64.72.148/hls/modn/list/4012/chunklist0.m3u8
+http://38.64.72.148:80/hls/modn/list/4012/chunklist0.m3u8
 # 备份3 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
 #EXTINF:-1 tvg-id="民视新闻台" tvg-name="民视新闻台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png" group-title="中国/港澳台/台湾",民视新闻台
-http://38.64.72.148/hls/modn/list/4012/chunklist1.m3u8
+http://38.64.72.148:80/hls/modn/list/4012/playlist.m3u8
 # 备份4 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
 #EXTINF:-1 tvg-id="民视新闻台" tvg-name="民视新闻台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png" group-title="中国/港澳台/台湾",民视新闻台
-http://38.64.72.148:80/hls/modn/list/4012/chunklist0.m3u8
+http://38.64.72.148/hls/modn/list/4012/playlist.m3u8
 # 备份5 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
 #EXTINF:-1 tvg-id="民视新闻台" tvg-name="民视新闻台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png" group-title="中国/港澳台/台湾",民视新闻台
-http://38.64.72.148:80/hls/modn/list/4012/playlist.m3u8
+http://38.64.72.148/hls/modn/list/4012/chunklist0.m3u8
 
 # ==================== 中国/港澳台/香港 ====================
 #EXTINF:-1 tvg-id="TVBPearl" tvg-name="TVBPearl" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/TVBPearl.png" group-title="中国/港澳台/香港",TVBPearl
@@ -302,22 +339,14 @@ http://167.88.62.43:64012/0.ts
 http://31.43.191.125:8080/restream/restream/34560
 #EXTINF:-1 tvg-id="583714" tvg-name="凤凰中文" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%87%A4%E5%87%B0%E4%B8%AD%E6%96%87.png" group-title="中国/港澳台/香港" tvg-id-orig="凤凰中文",凤凰中文
 http://31.43.191.125:8080/restream/restream/34629
-# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
-#EXTINF:-1 tvg-id="583714" tvg-name="凤凰中文" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%87%A4%E5%87%B0%E4%B8%AD%E6%96%87.png" group-title="中国/港澳台/香港" tvg-id-orig="凤凰中文",凤凰中文
-http://221.7.175.154:8445/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="凤凰电影" tvg-name="凤凰电影" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%87%A4%E5%87%B0%E7%94%B5%E5%BD%B1.png" group-title="中国/港澳台/香港",凤凰电影
-http://221.7.175.154:8445/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="583715" tvg-name="凤凰资讯" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%87%A4%E5%87%B0%E8%B5%84%E8%AE%AF.png" group-title="中国/港澳台/香港" tvg-id-orig="凤凰资讯",凤凰资讯
 http://31.43.191.125:8080/restream/restream/34641
 # 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
 #EXTINF:-1 tvg-id="583715" tvg-name="凤凰资讯" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%87%A4%E5%87%B0%E8%B5%84%E8%AE%AF.png" group-title="中国/港澳台/香港" tvg-id-orig="凤凰资讯",凤凰资讯
-http://221.7.175.154:8445/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
+http://120.198.95.220:9901/tsfile/live/1037_1.m3u8?key=txiptv
 # 备份2 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
 #EXTINF:-1 tvg-id="583715" tvg-name="凤凰资讯" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%87%A4%E5%87%B0%E8%B5%84%E8%AE%AF.png" group-title="中国/港澳台/香港" tvg-id-orig="凤凰资讯",凤凰资讯
-http://120.198.95.220:9901/tsfile/live/1037_1.m3u8?key=txiptv
-# 备份3 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
-#EXTINF:-1 tvg-id="583715" tvg-name="凤凰资讯" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%87%A4%E5%87%B0%E8%B5%84%E8%AE%AF.png" group-title="中国/港澳台/香港" tvg-id-orig="凤凰资讯",凤凰资讯
-http://183.239.108.37:1698/hls/95/index.m3u8
+http://120.198.95.220:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%87%A4%E5%87%B0%E9%A6%99%E6%B8%AF.png" group-title="中国/港澳台/香港",凤凰香港
 http://183.239.108.37:1698/hls/97/index.m3u8
 #EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%97%A0%E7%BA%BF%E6%96%B0%E9%97%BB.png" group-title="中国/港澳台/香港",无线新闻
@@ -336,7 +365,7 @@ https://stream2.jlntv.cn/jilin1/sd/live.m3u8
 # ==================== 中国/省台/四川省 ====================
 #EXTINF:-1 tvg-id="仁寿综合" tvg-name="仁寿综合" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%BB%81%E5%AF%BF%E7%BB%BC%E5%90%88.png" group-title="中国/省台/四川省",仁寿综合
 https://play.scrstv.com.cn/DT/live.m3u8?auth_key=60001724663204-0-0-c1cc4ded9841ac34f63cdbd3aec647ef
-#EXTINF:-1 tvg-id="四川科教" tvg-name="四川科教" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%9B%9B%E5%B7%9D%E7%A7%91%E6%95%99.png" group-title="中国/省台/四川省",四川科教
+#EXTINF:-1 tvg-id="四川科教" tvg-name="四川科教" tvg-logo="https://gitee.com/suxuang/epglogo/raw/master/sichuan/Sichuan7.png" group-title="中国/省台/四川省",四川科教
 http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8
 #EXTINF:-1 tvg-id="大竹新闻综合" tvg-name="大竹新闻综合" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A4%A7%E7%AB%B9%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="中国/省台/四川省",大竹新闻综合
 https://lmt.dazhutv.cn/live1/live1.m3u8
@@ -349,10 +378,10 @@ http://139.203.180.9:90/live/zhxw.m3u8
 
 # ==================== 中国/省台/安徽省 ====================
 #EXTINF:-1 tvg-id="涡阳新闻综合" tvg-name="涡阳新闻综合" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B6%A1%E9%98%B3%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="中国/省台/安徽省",涡阳新闻综合
-http://220.180.124.18:888/live/ch0.m3u8
+http://220.180.124.18:888/live/ch2.m3u8
 # 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
 #EXTINF:-1 tvg-id="涡阳新闻综合" tvg-name="涡阳新闻综合" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B6%A1%E9%98%B3%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="中国/省台/安徽省",涡阳新闻综合
-http://220.180.124.18:888/live/ch2.m3u8
+http://220.180.124.18:888/live/ch0.m3u8
 
 # ==================== 中国/省台/山东省 ====================
 #EXTINF:-1 tvg-id="山东教育" tvg-name="山东教育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" group-title="中国/省台/山东省",山东教育
@@ -367,10 +396,21 @@ http://113.26.251.182:8009/hls/21/index.m3u8
 http://113.26.251.182:8009/hls/23/index.m3u8
 #EXTINF:-1 tvg-id="539707" tvg-name="山西社会与法治" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B1%B1%E8%A5%BF%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95%E6%B2%BB.png" group-title="中国/省台/山西省" tvg-id-orig="山西社会与法治",山西社会与法治
 http://113.26.251.182:8009/hls/22/index.m3u8
-#EXTINF:-1 tvg-id="阳曲综合" tvg-name="阳曲综合" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%98%B3%E6%9B%B2%E7%BB%BC%E5%90%88.png" group-title="中国/省台/山西省",阳曲综合
-https://83awgyp5.live.sxmty.com/live/hls/6f6f4b36f9bd42628b718b595ba507ed/724b7e8907a8414d873eb2a2f69bfa18.m3u8?zshanxd
 
 # ==================== 中国/省台/广东省 ====================
+#EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B9%BF%E4%B8%9C%E4%BD%93%E8%82%B2.png" group-title="中国/省台/广东省",广东体育
+http://183.62.8.58:50085/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
+# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
+#EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B9%BF%E4%B8%9C%E4%BD%93%E8%82%B2.png" group-title="中国/省台/广东省",广东体育
+http://61.143.43.2:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
+# 备份2 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
+#EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B9%BF%E4%B8%9C%E4%BD%93%E8%82%B2.png" group-title="中国/省台/广东省",广东体育
+http://120.238.94.82:9901/tsfile/live/1012_1.m3u8
+#EXTINF:-1 tvg-id="广东新闻" tvg-name="广东新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B9%BF%E4%B8%9C%E6%96%B0%E9%97%BB.png" group-title="中国/省台/广东省",广东新闻
+http://183.11.239.36:808/hls/5/index.m3u8
+# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
+#EXTINF:-1 tvg-id="广东新闻" tvg-name="广东新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B9%BF%E4%B8%9C%E6%96%B0%E9%97%BB.png" group-title="中国/省台/广东省",广东新闻
+http://183.62.8.58:50085/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="广东民生" tvg-name="广东民生" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%B9%BF%E4%B8%9C%E6%B0%91%E7%94%9F.png" group-title="中国/省台/广东省",广东民生
 http://183.62.8.58:50085/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 # 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
@@ -406,14 +446,6 @@ http://218.84.12.186:8001/hls/main/playlist.m3u8
 # 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
 #EXTINF:-1 tvg-id="新疆奎屯汉语综合" tvg-name="新疆奎屯汉语综合" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%96%B0%E7%96%86%E5%A5%8E%E5%B1%AF%E6%B1%89%E8%AF%AD%E7%BB%BC%E5%90%88.png" group-title="中国/省台/新疆维吾尔自治区",新疆奎屯汉语综合
 http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd
-#EXTINF:-1 tvg-id="玛纳斯综合" tvg-name="玛纳斯综合" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%8E%9B%E7%BA%B3%E6%96%AF%E7%BB%BC%E5%90%88.png" group-title="中国/省台/新疆维吾尔自治区",玛纳斯综合
-http://218.84.127.245:1026/hls/main1/playlist.m3u8
-# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
-#EXTINF:-1 tvg-id="玛纳斯综合" tvg-name="玛纳斯综合" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%8E%9B%E7%BA%B3%E6%96%AF%E7%BB%BC%E5%90%88.png" group-title="中国/省台/新疆维吾尔自治区",玛纳斯综合
-http://218.84.127.245:1026/hls/main1/playlist.m3u8?zxinjd,
-# 备份2 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
-#EXTINF:-1 tvg-id="玛纳斯综合" tvg-name="玛纳斯综合" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%8E%9B%E7%BA%B3%E6%96%AF%E7%BB%BC%E5%90%88.png" group-title="中国/省台/新疆维吾尔自治区",玛纳斯综合
-http://218.84.127.245:1026/hls/main1/playlist.m3u8?zxinjd
 
 # ==================== 中国/省台/江西省 ====================
 #EXTINF:-1 tvg-id="新余公共频道" tvg-name="新余公共频道" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%96%B0%E4%BD%99%E5%85%AC%E5%85%B1%E9%A2%91%E9%81%93.png" group-title="中国/省台/江西省",新余公共频道
@@ -432,26 +464,21 @@ http://39.165.39.49:85/tsfile/live/1109_1.m3u8?key=txiptv&playlive=0&authid=0
 http://39.165.39.49:85/tsfile/live/1106_1.m3u8?key=txiptv&playlive=0&authid=0
 
 # ==================== 中国/省台/浙江省 ====================
-#EXTINF:-1 tvg-id="之江纪录" tvg-name="之江纪录" tvg-logo="" group-title="中国/省台/浙江省",之江纪录
-https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
-# 备份1 | 近期验证 | 时延 - | 画质 HD | 来源 guovin
-#EXTINF:-1 tvg-id="之江纪录" tvg-name="之江纪录" tvg-logo="https://www.xn--rgv465a.top/tvlogo/之江纪录.png" group-title="中国/省台/浙江省",之江纪录
-https://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8
 #EXTINF:-1 tvg-id="浙江少儿" tvg-name="浙江少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%99%E6%B1%9F%E5%B0%91%E5%84%BF.png" group-title="中国/省台/浙江省",浙江少儿
 http://124.90.45.52:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="浙江教科" tvg-name="浙江教科" tvg-logo="" group-title="中国/省台/浙江省",浙江教科
 https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
 #EXTINF:-1 tvg-id="浙江新闻" tvg-name="浙江新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%99%E6%B1%9F%E6%96%B0%E9%97%BB.png" group-title="中国/省台/浙江省",浙江新闻
-https://ali-xwl.cztv.com/live/channel071080Plxw.m3u8
+https://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8
 # 备份1 | 近期验证 | 时延 - | 画质 1080p/FHD | 来源 CCSH
 #EXTINF:-1 tvg-id="浙江新闻" tvg-name="浙江新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%99%E6%B1%9F%E6%96%B0%E9%97%BB.png" group-title="中国/省台/浙江省",浙江新闻
-https://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8
-# 备份2 | 近期验证 | 时延 - | 画质 1080p/FHD | 来源 guovin
-#EXTINF:-1 tvg-id="浙江新闻频道" tvg-name="浙江新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江新闻.png" group-title="中国/省台/浙江省",浙江新闻
-https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8?
-# 备份3 | 近期验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
+https://ali-xwl.cztv.com/live/channel071080Plxw.m3u8
+# 备份2 | 近期验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="浙江新闻" tvg-name="浙江新闻" tvg-logo="" group-title="中国/省台/浙江省",浙江新闻
 https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
+# 备份3 | 近期验证 | 时延 - | 画质 1080p/FHD | 来源 vbskycn
+#EXTINF:-1 tvg-id="浙江新闻频道" tvg-name="浙江新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江新闻.png" group-title="中国/省台/浙江省",浙江新闻
+https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8?
 # 备份4 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
 #EXTINF:-1 tvg-id="浙江新闻" tvg-name="浙江新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%99%E6%B1%9F%E6%96%B0%E9%97%BB.png" group-title="中国/省台/浙江省",浙江新闻
 http://124.90.45.52:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -463,13 +490,13 @@ https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8?
 #EXTINF:-1 tvg-id="浙江民生休闲" tvg-name="浙江民生休闲" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%99%E6%B1%9F%E6%B0%91%E7%94%9F%E4%BC%91%E9%97%B2.png" group-title="中国/省台/浙江省",浙江民生休闲
 https://ali-xwl.cztv.com/live/channel06720Pnew.m3u8
 #EXTINF:-1 tvg-id="浙江生活" tvg-name="浙江生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%99%E6%B1%9F%E7%94%9F%E6%B4%BB.png" group-title="中国/省台/浙江省",浙江生活
-https://ali-xwl.cztv.com/live/channel031080Pnew.m3u8
+https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8\r\n
 # 备份1 | 近期验证 | 时延 - | 画质 1080p/FHD | 来源 CCSH
 #EXTINF:-1 tvg-id="浙江生活" tvg-name="浙江生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%99%E6%B1%9F%E7%94%9F%E6%B4%BB.png" group-title="中国/省台/浙江省",浙江生活
-https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8\r\n
+https://ali-xwl.cztv.com/live/channel031080Plxw.m3u8
 # 备份2 | 近期验证 | 时延 - | 画质 1080p/FHD | 来源 CCSH
 #EXTINF:-1 tvg-id="浙江生活" tvg-name="浙江生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%99%E6%B1%9F%E7%94%9F%E6%B4%BB.png" group-title="中国/省台/浙江省",浙江生活
-https://ali-xwl.cztv.com/live/channel031080Plxw.m3u8
+https://ali-xwl.cztv.com/live/channel031080Pnew.m3u8
 # 备份3 | 近期验证 | 时延 - | 画质 HD | 来源 CCSH
 #EXTINF:-1 tvg-id="浙江生活" tvg-name="浙江生活" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B5%99%E6%B1%9F%E7%94%9F%E6%B4%BB.png" group-title="中国/省台/浙江省",浙江生活
 https://ali-xwl.cztv.com/live/channel03720Pnew.m3u8
@@ -481,10 +508,10 @@ https://ali-xwl.cztv.com/live/channel021080Plxw.m3u8
 
 # ==================== 中国/省台/湖北省 ====================
 #EXTINF:-1 tvg-id="江夏新闻综合" tvg-name="江夏新闻综合" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E5%A4%8F%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="中国/省台/湖北省",江夏新闻综合
-http://59.175.226.142:280/gb28181/xwzh.m3u8
+http://59.175.226.142:280/gb28181/xwzh.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 # 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
 #EXTINF:-1 tvg-id="江夏新闻综合" tvg-name="江夏新闻综合" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E5%A4%8F%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="中国/省台/湖北省",江夏新闻综合
-http://59.175.226.142:280/gb28181/xwzh.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
+http://59.175.226.142:280/gb28181/xwzh.m3u8
 # 备份2 | 近期验证 | 时延 - | 画质 SD | 来源 vbskycn
 #EXTINF:-1 tvg-id="江夏新闻综合" tvg-name="江夏新闻综合" tvg-logo="https://tb.zbds.top/logo/江夏新闻综合.png" group-title="中国/省台/湖北省",江夏新闻综合
 http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubd
@@ -502,46 +529,48 @@ http://110.53.235.13:19901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=
 #EXTINF:-1 tvg-id="584056" tvg-name="湖南爱晚" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B9%96%E5%8D%97%E7%88%B1%E6%99%9A.png" group-title="中国/省台/湖南省" tvg-id-orig="湖南爱晚",湖南爱晚
 http://218.77.84.102:85/tsfile/live/150/2006_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="湖南电影" tvg-name="湖南电影" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B9%96%E5%8D%97%E7%94%B5%E5%BD%B1.png" group-title="中国/省台/湖南省",湖南电影
-http://110.53.235.13:19901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
+http://218.77.84.102:85/tsfile/live/149/2005_1.m3u8?key=txiptv
 # 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
 #EXTINF:-1 tvg-id="湖南电影" tvg-name="湖南电影" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B9%96%E5%8D%97%E7%94%B5%E5%BD%B1.png" group-title="中国/省台/湖南省",湖南电影
-http://218.77.84.102:85/tsfile/live/149/2005_1.m3u8?key=txiptv
+http://110.53.235.13:19901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="544304" tvg-name="湖南电视剧" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B9%96%E5%8D%97%E7%94%B5%E8%A7%86%E5%89%A7.png" group-title="中国/省台/湖南省" tvg-id-orig="湖南电视剧",湖南电视剧
 http://218.77.84.102:85/tsfile/live/148/2004_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="湖南经视" tvg-name="湖南经视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B9%96%E5%8D%97%E7%BB%8F%E8%A7%86.png" group-title="中国/省台/湖南省",湖南经视
-http://110.53.235.13:19901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
+http://218.77.84.102:85/tsfile/live/146/2002_1.m3u8?key=txiptv
 # 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
 #EXTINF:-1 tvg-id="湖南经视" tvg-name="湖南经视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B9%96%E5%8D%97%E7%BB%8F%E8%A7%86.png" group-title="中国/省台/湖南省",湖南经视
-http://218.77.84.102:85/tsfile/live/146/2002_1.m3u8?key=txiptv
+http://110.53.235.13:19901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="湖南都市" tvg-name="湖南都市" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B9%96%E5%8D%97%E9%83%BD%E5%B8%82.png" group-title="中国/省台/湖南省",湖南都市
 http://218.77.84.102:85/tsfile/live/147/2003_1.m3u8?key=txiptv
 # 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
 #EXTINF:-1 tvg-id="湖南都市" tvg-name="湖南都市" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B9%96%E5%8D%97%E9%83%BD%E5%B8%82.png" group-title="中国/省台/湖南省",湖南都市
 http://110.53.235.13:19901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="湖南金鹰纪实" tvg-name="湖南金鹰纪实" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B9%96%E5%8D%97%E9%87%91%E9%B9%B0%E7%BA%AA%E5%AE%9E.png" group-title="中国/省台/湖南省",湖南金鹰纪实
+http://218.77.84.102:85/tsfile/live/152/2008_1.m3u8?key=txiptv
+# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
+#EXTINF:-1 tvg-id="湖南金鹰纪实" tvg-name="湖南金鹰纪实" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B9%96%E5%8D%97%E9%87%91%E9%B9%B0%E7%BA%AA%E5%AE%9E.png" group-title="中国/省台/湖南省",湖南金鹰纪实
 http://114.254.36.150:8888/rtp/239.3.1.58:8156
 #EXTINF:-1 tvg-id="金鹰纪实" tvg-name="金鹰纪实" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%87%91%E9%B9%B0%E7%BA%AA%E5%AE%9E.png" group-title="中国/省台/湖南省",金鹰纪实
 http://183.11.239.36:808/hls/171/index.m3u8
-# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
-#EXTINF:-1 tvg-id="金鹰纪实" tvg-name="金鹰纪实" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%87%91%E9%B9%B0%E7%BA%AA%E5%AE%9E.png" group-title="中国/省台/湖南省",金鹰纪实
-http://218.77.84.102:85/tsfile/live/152/2008_1.m3u8?key=txiptv
 
 # ==================== 中国/省台/福建省 ====================
 #EXTINF:-1 tvg-id="福建少儿" tvg-name="福建少儿" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%A6%8F%E5%BB%BA%E5%B0%91%E5%84%BF.png" group-title="中国/省台/福建省",福建少儿
 http://183.250.156.180:9999/newlive/live/hls/26/live.m3u8
 #EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" group-title="中国/省台/福建省",福建新闻
 http://183.250.156.180:9999/newlive/live/hls/22/live.m3u8
-# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
-#EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" group-title="中国/省台/福建省",福建新闻
-http://120.40.39.246:352/newlive/live/hls/18/live.m3u8
 #EXTINF:-1 tvg-id="福建电视剧" tvg-name="福建电视剧" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%A6%8F%E5%BB%BA%E7%94%B5%E8%A7%86%E5%89%A7.png" group-title="中国/省台/福建省",福建电视剧
 http://183.250.156.180:9999/newlive/live/hls/23/live.m3u8
+#EXTINF:-1 tvg-id="福建经济" tvg-name="福建经济" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%A6%8F%E5%BB%BA%E7%BB%8F%E6%B5%8E.png" group-title="中国/省台/福建省",福建经济
+http://183.250.156.180:9999/newlive/live/hls/25/live.m3u8
 #EXTINF:-1 tvg-id="福建综合" tvg-name="福建综合" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%A6%8F%E5%BB%BA%E7%BB%BC%E5%90%88.png" group-title="中国/省台/福建省",福建综合
 http://183.250.156.180:9999/newlive/live/hls/19/live.m3u8
 
 # ==================== 中国/省台/重庆市 ====================
 #EXTINF:-1 tvg-id="江津新闻" tvg-name="江津新闻" tvg-logo="https://tb.zbds.top/logo/江津新闻.png" group-title="中国/省台/重庆市",江津新闻
 http://222.179.155.21:1935/ch1.m3u8?zzhongqd
+#EXTINF:-1 tvg-id="江津新闻综合" tvg-name="江津新闻综合" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B1%9F%E6%B4%A5%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="中国/省台/重庆市",江津新闻综合
+http://222.179.155.21:1935/ch1.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
+# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="江津新闻综合" tvg-name="江津新闻综合" tvg-logo="" group-title="中国/省台/重庆市",江津新闻综合
 http://222.179.155.21:1935/ch1.m3u8
 #EXTINF:-1 tvg-id="江津经济生活" tvg-name="江津经济生活" tvg-logo="" group-title="中国/省台/重庆市",江津经济生活
@@ -550,16 +579,22 @@ http://222.179.155.21:1935/ch0.m3u8
 http://183.64.215.48:1002/1.m3u8
 #EXTINF:-1 tvg-id="璧山综合" tvg-name="璧山综合" tvg-logo="https://livecdn.zbds.org/logo/璧山综合.png" group-title="中国/省台/重庆市",璧山综合
 http://222.179.42.129:8181/hls1.m3u8
+#EXTINF:-1 tvg-id="荣昌综合" tvg-name="荣昌综合" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E8%8D%A3%E6%98%8C%E7%BB%BC%E5%90%88.png" group-title="中国/省台/重庆市",荣昌综合
+http://183.64.181.25:40023/rongchang01.m3u8?zzhongqd
+# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 iptv-org
+#EXTINF:-1 tvg-id="荣昌综合" tvg-name="荣昌综合" tvg-logo="" group-title="中国/省台/重庆市",荣昌综合
+http://183.64.181.25:40023/rongchang01.m3u8
 #EXTINF:-1 tvg-id="重庆汽摩" tvg-name="重庆汽摩" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%87%8D%E5%BA%86%E6%B1%BD%E6%91%A9.png" group-title="中国/省台/重庆市",重庆汽摩
 http://183.64.181.25:40023/rongchang01.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
-# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
-#EXTINF:-1 tvg-id="重庆汽摩" tvg-name="重庆汽摩" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%87%8D%E5%BA%86%E6%B1%BD%E6%91%A9.png" group-title="中国/省台/重庆市",重庆汽摩
-http://222.179.155.21:1935/ch1.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 #EXTINF:-1 tvg-id="铜梁综合" tvg-name="铜梁综合" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%93%9C%E6%A2%81%E7%BB%BC%E5%90%88.png" group-title="中国/省台/重庆市",铜梁综合
 http://183.64.174.171:40123/ch1.m3u8
 # 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 vbskycn
 #EXTINF:-1 tvg-id="铜梁综合" tvg-name="铜梁综合" tvg-logo="https://livecdn.zbds.org/logo/铜梁综合.png" group-title="中国/省台/重庆市",铜梁综合
 http://183.64.174.171:40123/ch1.m3u8?zzhongqd
+
+# ==================== 中国/省台/陕西省 ====================
+#EXTINF:-1 tvg-id="陕西1套" tvg-name="陕西1套" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%99%95%E8%A5%BF1%E5%A5%97.png" group-title="中国/省台/陕西省",陕西1套
+http://112.46.85.60:8009/hls/18/index.m3u8
 
 # ==================== 中国/省台/黑龙江省 ====================
 #EXTINF:-1 tvg-id="539792" tvg-name="黑龙江影视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%BD%B1%E8%A7%86.png" group-title="中国/省台/黑龙江省" tvg-id-orig="黑龙江影视",黑龙江影视
@@ -572,7 +607,7 @@ http://112.99.193.34:9901/tsfile/live/1027_1.m3u8?key=txiptv&amp;playlive=1&amp;
 https://stream2.jlntv.cn/sptv/sd/live.m3u8
 
 # ==================== 中国/市台/吉林省/延边 ====================
-#EXTINF:-1 tvg-id="延边朝鲜语综合" tvg-name="延边朝鲜语综合" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%BB%B6%E8%BE%B9%E6%9C%9D%E9%B2%9C%E8%AF%AD%E7%BB%BC%E5%90%88.png" group-title="中国/市台/吉林省/延边",延边朝鲜语综合
+#EXTINF:-1 tvg-id="延边-1" tvg-name="延边-1" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%BB%B6%E8%BE%B9-1.png" group-title="中国/市台/吉林省/延边",延边-1
 https://srs.iyb983.cn/video/ybtv1/index.m3u8
 
 # ==================== 中国/市台/吉林省/松原 ====================
@@ -663,8 +698,6 @@ https://ali-xwl.cztv.com/live/jinhuads.m3u8
 # ==================== 中国/市台/黑龙江省/哈尔滨 ====================
 #EXTINF:-1 tvg-id="HarbinComprehensiveNewsChannel.cn@SD" tvg-name="Harbin Comprehensive News Channel" tvg-logo="" group-title="中国/市台/黑龙江省/哈尔滨",Harbin Comprehensive News Channel
 https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
-#EXTINF:-1 tvg-id="哈尔滨影视" tvg-name="哈尔滨影视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%93%88%E5%B0%94%E6%BB%A8%E5%BD%B1%E8%A7%86.png" group-title="中国/市台/黑龙江省/哈尔滨",哈尔滨影视
-https://stream.hrbtv.net/yspd/playlist.m3u8
 
 # ==================== 中国/数字付费 ====================
 #EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CHC%E5%8A%A8%E4%BD%9C%E7%94%B5%E5%BD%B1.png" group-title="中国/数字付费",CHC动作电影
@@ -690,10 +723,10 @@ http://183.11.239.36:808/hls/73/index.m3u8
 #EXTINF:-1 tvg-id="央视文化精品" tvg-name="央视文化精品" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A4%AE%E8%A7%86%E6%96%87%E5%8C%96%E7%B2%BE%E5%93%81.png" group-title="中国/数字付费",央视文化精品
 http://183.11.239.36:808/hls/97/index.m3u8
 #EXTINF:-1 tvg-id="583704" tvg-name="女性时尚" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A5%B3%E6%80%A7%E6%97%B6%E5%B0%9A.png" group-title="中国/数字付费" tvg-id-orig="女性时尚",女性时尚
-http://111.61.236.247:9081/hls/59/index.m3u8
+http://183.11.239.36:808/hls/12/index.m3u8
 # 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
 #EXTINF:-1 tvg-id="583704" tvg-name="女性时尚" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%A5%B3%E6%80%A7%E6%97%B6%E5%B0%9A.png" group-title="中国/数字付费" tvg-id-orig="女性时尚",女性时尚
-http://183.11.239.36:808/hls/12/index.m3u8
+http://111.61.236.247:9081/hls/59/index.m3u8
 #EXTINF:-1 tvg-id="583702" tvg-name="怀旧剧场" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%80%80%E6%97%A7%E5%89%A7%E5%9C%BA.png" group-title="中国/数字付费" tvg-id-orig="怀旧剧场",怀旧剧场
 http://111.61.236.247:9081/hls/67/index.m3u8
 #EXTINF:-1 tvg-id="淘电影" tvg-name="淘电影" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B7%98%E7%94%B5%E5%BD%B1.png" group-title="中国/数字付费",淘电影
@@ -722,26 +755,29 @@ http://183.11.239.36:808/hls/99/index.m3u8
 http://120.198.86.186:9901/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" group-title="中国/类型频道/少儿卡通",嘉佳卡通
 http://39.165.39.49:85/tsfile/live/1157_1.m3u8?key=txiptv&playlive=0&authid=0
-# 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
-#EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" group-title="中国/类型频道/少儿卡通",嘉佳卡通
-http://183.11.239.36:808/hls/8/index.m3u8
 #EXTINF:-1 tvg-id="583687" tvg-name="金鹰卡通" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png" group-title="中国/类型频道/少儿卡通" tvg-id-orig="金鹰卡通",金鹰卡通
-http://218.77.84.102:85/tsfile/live/153/2009_1.m3u8?key=txiptv
+http://120.198.95.220:9901/tsfile/live/1033_1.m3u8?key=txiptv
 # 备份1 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
 #EXTINF:-1 tvg-id="583687" tvg-name="金鹰卡通" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png" group-title="中国/类型频道/少儿卡通" tvg-id-orig="金鹰卡通",金鹰卡通
 http://124.90.45.52:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
 # 备份2 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
 #EXTINF:-1 tvg-id="583687" tvg-name="金鹰卡通" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png" group-title="中国/类型频道/少儿卡通" tvg-id-orig="金鹰卡通",金鹰卡通
-http://221.7.175.154:8445/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
+http://120.198.86.186:9901/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&authid=0
 # 备份3 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
 #EXTINF:-1 tvg-id="583687" tvg-name="金鹰卡通" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png" group-title="中国/类型频道/少儿卡通" tvg-id-orig="金鹰卡通",金鹰卡通
-http://39.165.39.49:85/tsfile/live/1156_1.m3u8?key=txiptv&playlive=0&authid=0
+http://218.77.84.102:85/tsfile/live/153/2009_1.m3u8?key=txiptv
 # 备份4 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
 #EXTINF:-1 tvg-id="583687" tvg-name="金鹰卡通" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png" group-title="中国/类型频道/少儿卡通" tvg-id-orig="金鹰卡通",金鹰卡通
-http://120.198.95.220:9901/tsfile/live/1033_1.m3u8?key=txiptv
-# 备份5 | 近期验证 | 时延 - | 画质 SD | 来源 CCSH
-#EXTINF:-1 tvg-id="583687" tvg-name="金鹰卡通" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png" group-title="中国/类型频道/少儿卡通" tvg-id-orig="金鹰卡通",金鹰卡通
-http://120.198.86.186:9901/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&authid=0
+http://39.165.39.49:85/tsfile/live/1156_1.m3u8?key=txiptv&playlive=0&authid=0
+
+# ==================== 中国/类型频道/纪录 ====================
+#EXTINF:-1 tvg-id="之江纪录" tvg-name="之江纪录" tvg-logo="" group-title="中国/类型频道/纪录",之江纪录
+https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
+# 备份1 | 近期验证 | 时延 - | 画质 HD | 来源 guovin
+#EXTINF:-1 tvg-id="之江纪录" tvg-name="之江纪录" tvg-logo="https://www.xn--rgv465a.top/tvlogo/之江纪录.png" group-title="中国/类型频道/纪录",之江纪录
+https://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8
+#EXTINF:-1 tvg-id="457280" tvg-name="美食星球" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E7%BE%8E%E9%A3%9F%E6%98%9F%E7%90%83.png" group-title="中国/类型频道/纪录" tvg-id-orig="美食星球",美食星球
+http://167.88.62.43:64017/0.ts
 
 # ==================== 中国/类型频道/音乐 ====================
 #EXTINF:-1 tvg-id="2019火爆DJ串烧第一期" tvg-name="2019火爆DJ串烧第一期" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/2019%E7%81%AB%E7%88%86DJ%E4%B8%B2%E7%83%A7%E7%AC%AC%E4%B8%80%E6%9C%9F.png" group-title="中国/类型频道/音乐",2019火爆DJ串烧第一期
@@ -794,8 +830,6 @@ https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
 https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8
 #EXTINF:-1 tvg-id="朝鲜中央台" tvg-name="朝鲜中央台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%9C%9D%E9%B2%9C%E4%B8%AD%E5%A4%AE%E5%8F%B0.png" group-title="中国/其他",朝鲜中央台
 http://119.77.96.184:1935/chn05/chn05/chunklist_w644291506.m3u8
-#EXTINF:-1 tvg-id="荣昌综合" tvg-name="荣昌综合" tvg-logo="" group-title="中国/其他",荣昌综合
-http://183.64.181.25:40023/rongchang01.m3u8
 #EXTINF:-1 tvg-id="萬州三峽移民" tvg-name="萬州三峽移民" tvg-logo="" group-title="中国/其他",萬州三峽移民
 http://123.146.162.24:8017/c2F0hmi/1000/live.m3u8
 #EXTINF:-1 tvg-id="蕭山生活频道" tvg-name="蕭山生活频道" tvg-logo="" group-title="中国/其他",蕭山生活频道
