@@ -1,11 +1,11 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz"
 # 北美电视直播 — us.m3u
-# 生成时间: 2026-12-28 19:42:25
+# 生成时间: 2026-12-29 16:58:09
 # 信源: iptv-org/iptv, vbskycn/iptv, hujingguang/ChinaIPTV, zhi35/iptv, CCSH/IPTV, akiralereal/iptv, Guovin/iptv-api
 # 目录: 央视/卫视/港澳台/省台/市台/数字付费/类型频道；group-title 以 / 分隔，播放器可显示为树状分组
 # 线路: 实测可用排最前，其后为近期验证/未验证线路；未验证线路带注释
 # EPG: https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz
-# 统计: 3810 个频道 / 4741 条线路（实测 0 条，未验证 4335 条）
+# 统计: 3816 个频道 / 4750 条线路（实测 0 条，未验证 4343 条）
 
 
 # ==================== 北美洲/伯利兹 ====================
@@ -188,6 +188,8 @@ https://cbcrclinear-tor.akamaized.net/hls/live/2042762/CBCRCLINEAR_TOR_8/master5
 https://cbcrclinear-tor.akamaized.net/hls/live/2042756/CBCRCLINEAR_TOR_2/master5.m3u8
 #EXTINF:-1 tvg-id="CBC.Saskatchewan.ca2" tvg-name="CBC Saskatchewan" tvg-logo="" group-title="北美洲/加拿大" tvg-id-orig="CBCTelevision.ca@CBKTDT",CBC Saskatchewan
 https://cbcrclinear-tor.akamaized.net/hls/live/2042764/CBCRCLINEAR_TOR_10/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBOTDT" tvg-name="CBC Television CBOT-DT" tvg-logo="" group-title="北美洲/加拿大",CBC Television CBOT-DT
+http://204.15.194.229:5004/auto/v5.1
 #EXTINF:-1 tvg-id="CBC.Toronto.HD.ca2" tvg-name="CBC Toronto" tvg-logo="" group-title="北美洲/加拿大" tvg-id-orig="CBCTelevision.ca@CBLTDT",CBC Toronto
 https://cbcrclinear-tor.akamaized.net/hls/live/2042760/CBCRCLINEAR_TOR_6/master5.m3u8
 #EXTINF:-1 tvg-id="CBC.Vancouver.HD.ca2" tvg-name="CBC Vancouver" tvg-logo="" group-title="北美洲/加拿大" tvg-id-orig="CBCTelevision.ca@CBUTDT",CBC Vancouver
@@ -240,6 +242,8 @@ https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/Video-2M
 https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/master.m3u8
 #EXTINF:-1 tvg-id="CityNewsVancouver.ca@SD" tvg-name="CityNews Vancouver" tvg-logo="" group-title="北美洲/加拿大",CityNews Vancouver
 https://citynewsregional.akamaized.net/hls/live/1024054/Regional_Live_9/master.m3u8
+#EXTINF:-1 tvg-id="CityTv.ca2" tvg-name="Citytv" tvg-logo="" group-title="北美洲/加拿大" tvg-id-orig="Citytv.ca@HD",Citytv
+http://204.15.194.229:5004/auto/v57.1
 #EXTINF:-1 tvg-id="Come Dine with Me" tvg-name="Come Dine with Me" tvg-logo="" group-title="北美洲/加拿大",Come Dine with Me
 https://jmp2.uk/plu-65367e724f123d000877cfe5.m3u8
 #EXTINF:-1 tvg-id="ComedyCentralAnimation.us@SD" tvg-name="Comedy Central Animation" tvg-logo="" group-title="北美洲/加拿大",Comedy Central Animation
@@ -370,6 +374,8 @@ https://rpn.bozztv.com/dvrfl03/iipctv/index.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="IIPCTV.ca@SD" tvg-name="IIPC TV" tvg-logo="" group-title="北美洲/加拿大",IIPC TV
 https://uni10rtmp.tulix.tv/iipctv/iipctv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ICI.RDI.HD.ca2" tvg-name="Ici RDI" tvg-logo="" group-title="北美洲/加拿大" tvg-id-orig="IciRDI.ca@SD",Ici RDI
+http://204.15.194.229:5004/auto/v25.1
 #EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBFTDT" tvg-name="Ici Radio-Canada Télé" tvg-logo="" group-title="北美洲/加拿大",Ici Radio-Canada Télé
 https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8
 #EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBXFTDT" tvg-name="Ici Radio-Canada Télé Alberta" tvg-logo="" group-title="北美洲/加拿大",Ici Radio-Canada Télé Alberta
@@ -1500,6 +1506,8 @@ https://ccstreaming.packet.mx/WebRTCAppEE/streams/45.1_kd5oiNTTWO0gEOFc431277834
 https://video.cdmx.gob.mx/redes/stream.m3u8
 #EXTINF:-1 tvg-id="Captain Tsubasa" tvg-name="Captain Tsubasa" tvg-logo="" group-title="北美洲/墨西哥",Captain Tsubasa
 https://jmp2.uk/plu-64666345f3f5b1000882bfb4.m3u8
+#EXTINF:-1 tvg-id="CineMexicano.mx@SD" tvg-name="Cine Mexicano" tvg-logo="" group-title="北美洲/墨西哥",Cine Mexicano
+https://streaming.onnethn.com/CINE_MEXICANO/playlist.m3u8
 #EXTINF:-1 tvg-id="CineLatino.mx@SD" tvg-name="CineLatino" tvg-logo="" group-title="北美洲/墨西哥",CineLatino
 http://200.115.96.61:9090/play/a0i5/index.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
@@ -1602,10 +1610,10 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00567-estrellamedia-estrellagames-d
 https://estrella-news-oando.amagi.tv/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="ESTRELLA.NEWS.us2" tvg-name="Estrella News" tvg-logo="" group-title="北美洲/墨西哥" tvg-id-orig="EstrellaNews.us@SD",Estrella News
-https://estrellanews-plex.amagi.tv/playlist.m3u8
+https://amg00567-estrellamedia-estrellanews-distrotv-ddste.amagi.tv/playlist/amg00567-estrellamedia-estrellanews-distrotv/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="ESTRELLA.NEWS.us2" tvg-name="Estrella News" tvg-logo="" group-title="北美洲/墨西哥" tvg-id-orig="EstrellaNews.us@SD",Estrella News
-https://amg00567-estrellamedia-estrellanews-distrotv-ddste.amagi.tv/playlist/amg00567-estrellamedia-estrellanews-distrotv/playlist.m3u8
+https://estrellanews-samsung-us.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Estrella.TV.us2" tvg-name="Estrella TV" tvg-logo="" group-title="北美洲/墨西哥" tvg-id-orig="EstrellaTV.us@SD",Estrella TV
 https://estrellatv-oando.amagi.tv/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
@@ -1717,10 +1725,10 @@ https://s5.mexside.net:1936/xhbzc81/xhbzc81/playlist.m3u8
 #EXTINF:-1 tvg-id="IERTBCSCanal82.mx@SD" tvg-name="IERTBCS Canal 8.2 La Paz" tvg-logo="" group-title="北美洲/墨西哥",IERTBCS Canal 8.2 La Paz
 https://s5.mexside.net:1936/xhbzc82/xhbzc82/playlist.m3u8
 #EXTINF:-1 tvg-id="ITVDeportes.mx@SD" tvg-name="ITV Deportes" tvg-logo="" group-title="北美洲/墨西哥",ITV Deportes
-https://thm-it-roku.otteravision.com/thm/it/it.m3u8
+https://jmp2.uk/plu-63f7e3f9dff38e00082a57af.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="ITVDeportes.mx@SD" tvg-name="ITV Deportes" tvg-logo="" group-title="北美洲/墨西哥",ITV Deportes
-https://jmp2.uk/plu-63f7e3f9dff38e00082a57af.m3u8
+https://thm-it-roku.otteravision.com/thm/it/it.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="ITVDeportes.mx@SD" tvg-name="ITV Deportes" tvg-logo="" group-title="北美洲/墨西哥",ITV Deportes
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=3010
@@ -1836,10 +1844,10 @@ https://jmp2.uk/plu-656e2536fbc15b00084ae29d.m3u8
 #EXTINF:-1 tvg-id="MiamiTVMexico.us" tvg-name="Miami TV Mexico" tvg-logo="https://i.imgur.com/MpQtdTb.png" group-title="北美洲/墨西哥",Miami TV Mexico
 https://59ec5453559f0.streamlock.net/mexicotv/smil:miamitvmexico/playlist.m3u8
 #EXTINF:-1 tvg-id="MilenioTelevision.mx@SD" tvg-name="Milenio Televisión" tvg-logo="" group-title="北美洲/墨西哥",Milenio Televisión
-https://mdstrm.com/live-stream-playlist/610178c7db32a4112d994650.m3u8
+https://jmp2.uk/plu-652e922db4b047000825f975.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="MilenioTelevision.mx@SD" tvg-name="Milenio Televisión" tvg-logo="" group-title="北美洲/墨西哥",Milenio Televisión
-https://jmp2.uk/plu-652e922db4b047000825f975.m3u8
+https://mdstrm.com/live-stream-playlist/610178c7db32a4112d994650.m3u8
 #EXTINF:-1 tvg-id="PlutoTVMinutoParaGanar.us@SD" tvg-name="Minuto Para Ganar" tvg-logo="" group-title="北美洲/墨西哥",Minuto Para Ganar
 https://jmp2.uk/plu-5e46e64dc73db400094b5f0b.m3u8
 #EXTINF:-1 tvg-id="PlutoTVMisteriosMedicos.us@SD" tvg-name="Misterios Medicos" tvg-logo="" group-title="北美洲/墨西哥",Misterios Medicos
@@ -1852,6 +1860,8 @@ https://jmp2.uk/plu-66a92375cd0d31000847b219.m3u8
 https://5ca9af4645e15.streamlock.net/montemaria/videomontemaria/playlist.m3u8
 #EXTINF:-1 tvg-id="Motorvision.de@SD" tvg-name="Motorvision TV" tvg-logo="" group-title="北美洲/墨西哥",Motorvision TV
 https://jmp2.uk/plu-60e5ea9a9bb4200008376f76.m3u8
+#EXTINF:-1 tvg-id="MultiPremier.mx@SD" tvg-name="MultiPremier" tvg-logo="" group-title="北美洲/墨西哥",MultiPremier
+https://streaming.onnethn.com/MULTIPREMIER/playlist.m3u8
 #EXTINF:-1 tvg-id="MultimediosBajio.mx@SD" tvg-name="Multimedios Bajío" tvg-logo="" group-title="北美洲/墨西哥",Multimedios Bajío
 https://mdstrm.com/live-stream-playlist/5d4b0fec848918070128c8cb.m3u8
 #EXTINF:-1 tvg-id="MultimediosCDMX.mx@SD" tvg-name="Multimedios CDMX" tvg-logo="" group-title="北美洲/墨西哥",Multimedios CDMX
@@ -1874,10 +1884,13 @@ https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8
 https://jmp2.uk/plu-64c92fea3c3344000869e8a9.m3u8
 #EXTINF:-1 tvg-id="National.Geographic.HD.us2" tvg-name="National Geographic" tvg-logo="" group-title="北美洲/墨西哥" tvg-id-orig="NationalGeographic.mx@SD",National Geographic
 http://138.121.15.230:9002/NAT-GEO/index.m3u8
-# 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
+# 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
+#EXTINF:-1 tvg-id="National.Geographic.HD.us2" tvg-name="National Geographic" tvg-logo="" group-title="北美洲/墨西哥" tvg-id-orig="NationalGeographic.us@East",National Geographic
+http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8
+# 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="National.Geographic.HD.us2" tvg-name="National Geographic" tvg-logo="" group-title="北美洲/墨西哥" tvg-id-orig="NationalGeographic.us@East",National Geographic
 http://212.5.144.156:8080/natgeo/index.m3u8
-# 备份2 | 未验证 | 时延 - | 画质 SD | 来源 hujingguang
+# 备份3 | 未验证 | 时延 - | 画质 SD | 来源 hujingguang
 #EXTINF:-1 tvg-id="National.Geographic.HD.us2" tvg-name="National Geographic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/512px-Natgeologo.svg.png" group-title="北美洲/墨西哥" tvg-id-orig="NationalGeographic.ru",National Geographic
 http://moobl.ru/hls/National_Geographic.m3u8
 #EXTINF:-1 tvg-id="NatureTime.ca@LATAM" tvg-name="NatureTime" tvg-logo="" group-title="北美洲/墨西哥",NatureTime
@@ -2095,6 +2108,9 @@ https://stream.oursnetworktv.com/latin/encoder53/playlist.m3u8
 https://5fe2654d6127d.streamlock.net/trc/videotrc/playlist.m3u8
 #EXTINF:-1 tvg-id="TUDN.us2" tvg-name="TUDN" tvg-logo="" group-title="北美洲/墨西哥" tvg-id-orig="TUDN.us@SD",TUDN
 https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
+# 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
+#EXTINF:-1 tvg-id="TUDN.us2" tvg-name="TUDN" tvg-logo="" group-title="北美洲/墨西哥" tvg-id-orig="TUDN.mx@SD",TUDN
+https://streaming.onnethn.com/TUDN_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="TVBUAP.mx@SD" tvg-name="TV BUAP" tvg-logo="" group-title="北美洲/墨西哥",TV BUAP
 https://tvenvivo.buap.mx/livestream/stream/index.m3u8
 #EXTINF:-1 tvg-id="TVCuatro41.mx@SD" tvg-name="TV Cuatro 4.1" tvg-logo="" group-title="北美洲/墨西哥",TV Cuatro 4.1
@@ -3810,7 +3826,7 @@ https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/
 https://amg00684-accuweather-accuweather-rokuus-0endj.amagi.tv/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="AccuWeatherNOW.us@SD" tvg-name="AccuWeather Now" tvg-logo="" group-title="北美洲/美国",AccuWeather Now
-https://amg00684-amg00684c1-vizio-us-7303.playouts.now.amagi.tv/playlist.m3u8
+https://accuweather-xumo.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ACE.TV.us2" tvg-name="Ace TV" tvg-logo="" group-title="北美洲/美国" tvg-id-orig="Ace TV",Ace TV
 https://streams2.sofast.tv/WiseM3U8_30/sofast/cleanhls/master.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
@@ -3941,10 +3957,10 @@ https://iptv.almahditv.com/almahditv/playlist.m3u8
 #EXTINF:-1 tvg-id="Alfred Hitchcock Presents" tvg-name="Alfred Hitchcock Presents" tvg-logo="" group-title="北美洲/美国",Alfred Hitchcock Presents
 https://xumo-xumoent-ch825-ku23q.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-id="Alien Nation" tvg-name="Alien Nation" tvg-logo="" group-title="北美洲/美国",Alien Nation
-https://linear-888.frequency.stream/mt/vizio/888/hls/master/playlist.m3u8
+https://linear-888.frequency.stream/dist/xumo/888/hls/master/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Alien Nation" tvg-name="Alien Nation" tvg-logo="" group-title="北美洲/美国",Alien Nation
-https://linear-888.frequency.stream/dist/xumo/888/hls/master/playlist.m3u8
+https://linear-888.frequency.stream/mt/vizio/888/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="DUST.us@SD" tvg-name="Alien Nation by DUST" tvg-logo="" group-title="北美洲/美国",Alien Nation by DUST
 https://dqi7ayt2o24fn.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="AlientoVision.us@SD" tvg-name="Aliento Vision" tvg-logo="" group-title="北美洲/美国",Aliento Vision
@@ -4016,10 +4032,10 @@ https://d1i40wgstaij6f.cloudfront.net/webvtt/v1/18584c3f3a2a4df8/88886062/master
 https://pb-zwcfuzg8t5abc.akamaized.net/Americas_Test_Kitchen.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="America’s.Test.Kitchen.us2" tvg-name="America's Test Kitchen" tvg-logo="" group-title="北美洲/美国" tvg-id-orig="AmericasTestKitchen.us@SD",America's Test Kitchen
-https://amg01420-americastestkitchen-amg01420c1-vizio-us-887.playouts.now.amagi.tv/playlist/amg01420-americastestkitchen-americastestkitchen-vizious/playlist.m3u8
+https://amg01420-americastestkitchen-amg01420c1-xumo-us-878.playouts.now.amagi.tv/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="America’s.Test.Kitchen.us2" tvg-name="America's Test Kitchen" tvg-logo="" group-title="北美洲/美国" tvg-id-orig="AmericasTestKitchen.us@SD",America's Test Kitchen
-https://amg01420-americastestkitchen-amg01420c1-xumo-us-878.playouts.now.amagi.tv/playlist.m3u8
+https://amg01420-americastestkitchen-amg01420c1-vizio-us-887.playouts.now.amagi.tv/playlist/amg01420-americastestkitchen-americastestkitchen-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="Real.Americas.Voice.us2" tvg-name="America's Voice" tvg-logo="" group-title="北美洲/美国" tvg-id-orig="RealAmericasVoice.us@SD",America's Voice
 https://content.uplynk.com/channel/26bd482ffe364a1282bc3df28bd3c21f.m3u8
 #EXTINF:-1 tvg-id="Real.Americas.Voice.us2" tvg-name="America's Voice News" tvg-logo="" group-title="北美洲/美国" tvg-id-orig="RealAmericasVoice.us@SD",America's Voice News
@@ -4057,10 +4073,10 @@ https://live.gideo.video/americateve2/master.m3u8
 https://4c4558f5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQW5jaWVudEFsaWVuc19ITFM/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Ancient Aliens" tvg-name="Ancient Aliens" tvg-logo="" group-title="北美洲/美国",Ancient Aliens
-https://jmp2.uk/plu-6887a8fd8e92b5e0a7244e88.m3u8
+https://pb-pp8kvdgef1gx5.akamaized.net/v1/ae_networks_ancientaliens_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Ancient Aliens" tvg-name="Ancient Aliens" tvg-logo="" group-title="北美洲/美国",Ancient Aliens
-https://pb-pp8kvdgef1gx5.akamaized.net/v1/ae_networks_ancientaliens_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+https://jmp2.uk/plu-6887a8fd8e92b5e0a7244e88.m3u8
 #EXTINF:-1 tvg-id="AneflixLive.us@HD" tvg-name="Aneflix Live" tvg-logo="" group-title="北美洲/美国",Aneflix Live
 https://stream-cdn-iad.vaughnsoft.net/play/live_a_neflix01.flv
 #EXTINF:-1 tvg-id="AngerManagementChannel.us@SD" tvg-name="Anger Management Channel" tvg-logo="" group-title="北美洲/美国",Anger Management Channel
@@ -4091,7 +4107,7 @@ https://bbc-antiquesroadshowuk-1-us.roku.wurl.tv/playlist.m3u8
 https://bbc-antiquesroadshowuk-1-us.xumo.wurl.tv/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="AntiquesRoadshowUK.us@SD" tvg-name="Antiques Roadshow UK" tvg-logo="" group-title="北美洲/美国",Antiques Roadshow UK
-https://jmp2.uk/plu-5ce44810b421747ae467b7cd.m3u8
+https://dbbg0ax8bgo7d.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="Aqui y Ahora" tvg-name="Aqui y Ahora" tvg-logo="" group-title="北美洲/美国",Aqui y Ahora
 https://linear-306.frequency.stream/mt/vizio/306/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="AreWeThereYet.us@SD" tvg-name="Are We There Yet?" tvg-logo="" group-title="北美洲/美国",Are We There Yet?
@@ -4113,10 +4129,10 @@ http://66.242.170.53/hls/live/temp/index.m3u8
 https://d1ik2p49apxqjf.cloudfront.net/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="AtHomewithFamilyHandyman.us@SD" tvg-name="At Home with Family Handyman" tvg-logo="" group-title="北美洲/美国",At Home with Family Handyman
-https://4279a62a.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQXRIb21ld2l0aEZhbWlseUhhbmR5bWFuX0hMUw/playlist.m3u8
+https://linear-458.frequency.stream/dist/xumo/458/hls/master/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="AtHomewithFamilyHandyman.us@SD" tvg-name="At Home with Family Handyman" tvg-logo="" group-title="北美洲/美国",At Home with Family Handyman
-https://linear-458.frequency.stream/dist/xumo/458/hls/master/playlist.m3u8
+https://4279a62a.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQXRIb21ld2l0aEZhbWlseUhhbmR5bWFuX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="AtlantaChannel.us@SD" tvg-name="Atlanta Channel" tvg-logo="" group-title="北美洲/美国",Atlanta Channel
 http://media4.tripsmarter.com:1935/LiveTV/ACVBHD/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
@@ -4168,7 +4184,7 @@ https://amg00793-amg00793c6-firetv-us-4067.playouts.now.amagi.tv/playlist.m3u8
 https://pb-zjy36qhp8e8cz.akamaized.net/BBC_Earth_US.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="BBC.Earth.ca2" tvg-name="BBC Earth" tvg-logo="" group-title="北美洲/美国" tvg-id-orig="BBCEarth.uk@US",BBC Earth
-https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8
+https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
 #EXTINF:-1 tvg-id="BBCFood.us@SD" tvg-name="BBC Food" tvg-logo="" group-title="北美洲/美国",BBC Food
 https://d1e9r0b71zfwk7.cloudfront.net/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
@@ -4188,11 +4204,11 @@ https://jmp2.uk/plu-65d92a8c8b24c80008e285c0.m3u8
 #EXTINF:-1 tvg-id="BBC Top Gear" tvg-name="BBC Top Gear" tvg-logo="" group-title="北美洲/美国",BBC Top Gear
 https://amg00793-amg00793c5-firetv-us-4068.playouts.now.amagi.tv/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
-#EXTINF:-1 tvg-id="TopGear.uk@SD" tvg-name="BBC Top Gear" tvg-logo="" group-title="北美洲/美国",BBC Top Gear
-https://amg00793-amg00793c5-vizio-us-2666.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbctopgear8minother-vizious/playlist.m3u8
-# 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="BBC Top Gear" tvg-name="BBC Top Gear" tvg-logo="" group-title="北美洲/美国",BBC Top Gear
 https://amg00793-amg00793c5-xumo-us-2664.playouts.now.amagi.tv/bbcstudios-bbctopgear8min-all/playlist.m3u8
+# 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
+#EXTINF:-1 tvg-id="TopGear.uk@SD" tvg-name="BBC Top Gear" tvg-logo="" group-title="北美洲/美国",BBC Top Gear
+https://amg00793-amg00793c5-vizio-us-2666.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbctopgear8minother-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="BEKNews.us@SD" tvg-name="BEK TV News" tvg-logo="" group-title="北美洲/美国",BEK TV News
 https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEeast.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="BEKSports.us@West" tvg-name="BEK TV Sports West" tvg-logo="" group-title="北美洲/美国",BEK TV Sports West
@@ -4289,10 +4305,10 @@ https://jmp2.uk/plu-69d7ebff029c431826bd328e.m3u8
 https://amg00145-buzzr-bigballs-baywatch-rokuus-qq7iy.amagi.tv/playlist/amg00145-buzzr-bigballs-baywatch-rokuus/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Baywatch.us@US" tvg-name="Baywatch" tvg-logo="" group-title="北美洲/美国",Baywatch
-https://amg00145-buzzr-bigballs-baywatch-vizious-ky2ls.amagi.tv/playlist/amg00145-buzzr-bigballs-baywatch-vizious/playlist.m3u8
+https://baywatch-xumo.amagi.tv/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Baywatch.us@US" tvg-name="Baywatch" tvg-logo="" group-title="北美洲/美国",Baywatch
-https://baywatch-xumo.amagi.tv/playlist.m3u8
+https://amg00145-buzzr-bigballs-baywatch-vizious-ky2ls.amagi.tv/playlist/amg00145-buzzr-bigballs-baywatch-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="beINSPORTSXTRA.us@SD" tvg-name="BeIN Sports XTRA" tvg-logo="" group-title="北美洲/美国",BeIN Sports XTRA
 https://bein-beinxtrasports-firetv.amagi.tv/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
@@ -4372,10 +4388,10 @@ https://jmp2.uk/plu-687ff00ff6bc08130f16ab81.m3u8
 https://d18pj8s9gbivdq.cloudfront.net/The_Big_12.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Big.12.Studios.us2" tvg-name="Big 12 Studios" tvg-logo="" group-title="北美洲/美国" tvg-id-orig="Big 12 Studios",Big 12 Studios
-https://amg01258-raycom-amg01258c7-vizio-us-5676.playouts.now.amagi.tv/playlist.m3u8
+https://amg01258-raycom-amg01258c7-xumo-us-5514.playouts.now.amagi.tv/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Big.12.Studios.us2" tvg-name="Big 12 Studios" tvg-logo="" group-title="北美洲/美国" tvg-id-orig="Big 12 Studios",Big 12 Studios
-https://amg01258-raycom-amg01258c7-xumo-us-5514.playouts.now.amagi.tv/playlist.m3u8
+https://amg01258-raycom-amg01258c7-vizio-us-5676.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="BigBrother.us@SD" tvg-name="Big Brother" tvg-logo="" group-title="北美洲/美国",Big Brother
 https://jmp2.uk/plu-6661f11a41af6400080e90d8.m3u8
 #EXTINF:-1 tvg-id="Big.Ten.Network.HD.us2" tvg-name="Big Ten Network" tvg-logo="" group-title="北美洲/美国" tvg-id-orig="BigTenNetwork.us@SD",Big Ten Network
@@ -5016,10 +5032,10 @@ https://edge-f.swagit.com/live/chinohillsca/live-1-a/playlist.m3u8
 #EXTINF:-1 tvg-id="Chip & Jo: Feels Like Home by Magnolia Network" tvg-name="Chip & Jo: Feels Like Home by Magnolia Network" tvg-logo="" group-title="北美洲/美国",Chip & Jo: Feels Like Home by Magnolia Network
 https://jmp2.uk/plu-68bb16e7f89c82a68bcc4397.m3u8
 #EXTINF:-1 tvg-id="Choppertown.us@SD" tvg-name="Choppertown" tvg-logo="" group-title="北美洲/美国",Choppertown
-https://linear-11.frequency.stream/dist/plex/11/hls/master/playlist.m3u8
+https://linear-11.frequency.stream/dist/glewedtv/11/hls/master/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Choppertown.us@SD" tvg-name="Choppertown" tvg-logo="" group-title="北美洲/美国",Choppertown
-https://linear-11.frequency.stream/dist/glewedtv/11/hls/master/playlist.m3u8
+https://linear-11.frequency.stream/dist/plex/11/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="ChristianYouthChannelCYC.us@SD" tvg-name="Christian Youth Channel" tvg-logo="" group-title="北美洲/美国",Christian Youth Channel
 http://media3.smc-host.com:1935/cycnow.com/smil:cyc.smil/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
@@ -5512,11 +5528,11 @@ https://pb-ffpxvjshv4rxx.akamaized.net/Dog_Whisperer_with_Cesar_Millan.m3u8
 #EXTINF:-1 tvg-id="Dog Whisperer with Cesar Millan" tvg-name="Dog Whisperer with Cesar Millan" tvg-logo="" group-title="北美洲/美国",Dog Whisperer with Cesar Millan
 https://amg01201-amg01201c30-cineverse-us-3100.playouts.now.amagi.tv/playlist/amg01201-cinedigmentertainment-dogwhispererwithcesarmilan-cineverseus/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
-#EXTINF:-1 tvg-id="DogWhisperer.us@UK" tvg-name="Dog Whisperer with Cesar Millan" tvg-logo="" group-title="北美洲/美国",Dog Whisperer with Cesar Millan
-https://amg01201-amg01201c30-vizio-us-4216.playouts.now.amagi.tv/playlist.m3u8
-# 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Dog Whisperer with Cesar Millan" tvg-name="Dog Whisperer with Cesar Millan" tvg-logo="" group-title="北美洲/美国",Dog Whisperer with Cesar Millan
 https://amg01201-cinedigm-amg01201c30-xumo-us-2277.playouts.now.amagi.tv/cinedigm-dogwhisperer-hls/playlist.m3u8
+# 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
+#EXTINF:-1 tvg-id="DogWhisperer.us@UK" tvg-name="Dog Whisperer with Cesar Millan" tvg-logo="" group-title="北美洲/美国",Dog Whisperer with Cesar Millan
+https://amg01201-amg01201c30-vizio-us-4216.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="DogtheBountyHunter.us@US" tvg-name="Dog the Bounty Hunter" tvg-logo="" group-title="北美洲/美国",Dog the Bounty Hunter
 https://pb-f3c3g3zxfdxte.akamaized.net/DogTheBountyHunter_US.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
@@ -5534,7 +5550,7 @@ https://linear-896.frequency.stream/dist/cineverse/896/hls/master/playlist.m3u8
 https://d2v2e5kw14egus.cloudfront.net/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="DoveChannel.us@SD" tvg-name="Dove Channel" tvg-logo="" group-title="北美洲/美国",Dove Channel
-https://linear-896.frequency.stream/mt/vizio/896/hls/master/playlist.m3u8
+https://linear-896.frequency.stream/dist/xumo/896/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="MeritStreet.us@SD" tvg-name="Dr Phil's MeritTV" tvg-logo="" group-title="北美洲/美国",Dr Phil's MeritTV
 https://d9069ugodwkju.cloudfront.net/Merit_Street.m3u8
 #EXTINF:-1 tvg-id="Dr. G Medical Examiner" tvg-name="Dr. G Medical Examiner" tvg-logo="" group-title="北美洲/美国",Dr. G Medical Examiner
@@ -5762,11 +5778,6 @@ https://jmp2.uk/plu-660c29b5aec9680008f5b4a4.m3u8
 https://d2w9q46ikgrcwx.cloudfront.net/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="FINTECHTV.us@HD" tvg-name="FINTECH.TV" tvg-logo="" group-title="北美洲/美国",FINTECH.TV
 https://ftv247iovescdn1.fintech.tv/hls/main.m3u8
-#EXTINF:-1 tvg-id="FITE247.us@SD" tvg-name="FITE 24/7" tvg-logo="" group-title="北美洲/美国",FITE 24/7
-https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8
-# 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
-#EXTINF:-1 tvg-id="FITE247.us@SD" tvg-name="FITE 24/7" tvg-logo="" group-title="北美洲/美国",FITE 24/7
-https://a-cdn.klowdtv.com/live2/fite247_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="FMHKids.us@SD" tvg-name="FMH Kids" tvg-logo="" group-title="北美洲/美国",FMH Kids
 http://38.87.224.19:2220/play/a03u/index.m3u8
 #EXTINF:-1 tvg-id="FMHMovies.us@SD" tvg-name="FMH Movies" tvg-logo="" group-title="北美洲/美国",FMH Movies
@@ -5920,6 +5931,11 @@ https://filmex-filmex-xumo.amagi.tv/playlist.m3u8
 https://filmex-filmexclasico-xumo.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Fireplace Vibes" tvg-name="Fireplace Vibes" tvg-logo="" group-title="北美洲/美国",Fireplace Vibes
 https://pb-rhq7yj8tne4rm.akamaized.net/Fireplace_4K_SONO20.m3u8
+#EXTINF:-1 tvg-id="Fite.us@SD" tvg-name="Fite" tvg-logo="" group-title="北美洲/美国",Fite
+https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8
+# 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
+#EXTINF:-1 tvg-id="Fite.us@SD" tvg-name="Fite" tvg-logo="" group-title="北美洲/美国",Fite
+https://a-cdn.klowdtv.com/live2/fite247_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="FlicksofFury.us@SD" tvg-name="Flicks of Fury" tvg-logo="" group-title="北美洲/美国",Flicks of Fury
 https://jmp2.uk/plu-58e55b14ad8e9c364d55f717.m3u8
 #EXTINF:-1 tvg-id="Flipping Nation" tvg-name="Flipping Nation" tvg-logo="" group-title="北美洲/美国",Flipping Nation
@@ -6115,10 +6131,10 @@ https://amg00436-osg-amg00436c7-vizio-us-8353.playouts.now.amagi.tv/playlist.m3u
 https://d56be438.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fR2FtZVNob3dDZW50cmFsX0hMUw/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="GameShowCentral.us@SD" tvg-name="Game Show Central" tvg-logo="" group-title="北美洲/美国",Game Show Central
-https://jmp2.uk/plu-5e54187aae660e00093561d6.m3u8
+https://pb-bunear28tuvaw.akamaized.net/v1/gsn_gameshowchannnel_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="GameShowCentral.us@SD" tvg-name="Game Show Central" tvg-logo="" group-title="北美洲/美国",Game Show Central
-https://pb-bunear28tuvaw.akamaized.net/v1/gsn_gameshowchannnel_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+https://jmp2.uk/plu-5e54187aae660e00093561d6.m3u8
 #EXTINF:-1 tvg-id="Game.Show.Network.HD.ca2" tvg-name="Game Show Network East" tvg-logo="" group-title="北美洲/美国" tvg-id-orig="GameShowNetwork.us@East",Game Show Network East
 https://a-cdn.klowdtv.com/live2/gsn_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="GamePlus.ca@SD" tvg-name="Game+" tvg-logo="" group-title="北美洲/美国",Game+
@@ -6126,10 +6142,10 @@ https://a-cdn.klowdtv.com/live2/fntsy_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="GanjeHozourTV.us@SD" tvg-name="Ganj e Hozour TV" tvg-logo="" group-title="北美洲/美国",Ganj e Hozour TV
 https://media.parvizshahbazi.com/ganjehozour/Main_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Gardening with Monty Don" tvg-name="Gardening with Monty Don" tvg-logo="" group-title="北美洲/美国",Gardening with Monty Don
-https://all3media-gardening-with-monty-don-us.vizio.wurl.tv/playlist.m3u8
+https://all3media-gardening-with-monty-don-us.xumo.wurl.tv/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Gardening with Monty Don" tvg-name="Gardening with Monty Don" tvg-logo="" group-title="北美洲/美国",Gardening with Monty Don
-https://all3media-gardening-with-monty-don-us.xumo.wurl.tv/playlist.m3u8
+https://all3media-gardening-with-monty-don-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="GEBNetwork.us@KBPXLD" tvg-name="Geb Tv" tvg-logo="" group-title="北美洲/美国",Geb Tv
 https://edge1.lifestreamcdn.com/live/geb/playlist.m3u8
 #EXTINF:-1 tvg-id="GemShoppingNetwork.us@SD" tvg-name="Gem Shopping Network" tvg-logo="" group-title="北美洲/美国",Gem Shopping Network
@@ -6255,15 +6271,15 @@ https://gusto-xumo.amagi.tv/playlist.m3u8
 https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO" tvg-name="HBO" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/HBO.png" group-title="北美洲/美国",HBO
 http://31.43.191.125:8080/restream/restream/34571
-# 备份1 | 未验证 | 时延 - | 画质 SD | 来源 CCSH
+# 备份1 | 未验证 | 时延 - | 画质 HD | 来源 CCSH
 #EXTINF:-1 tvg-id="HBO" tvg-name="HBO" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/HBO.png" group-title="北美洲/美国",HBO
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709078.m3u8
+http://gg.gg/HaNoiIPTV-HBO_HD
 # 备份2 | 未验证 | 时延 - | 画质 SD | 来源 CCSH
 #EXTINF:-1 tvg-id="HBO" tvg-name="HBO" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/HBO.png" group-title="北美洲/美国",HBO
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709078.m3u8
 # 备份3 | 未验证 | 时延 - | 画质 SD | 来源 CCSH
 #EXTINF:-1 tvg-id="HBO" tvg-name="HBO" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/HBO.png" group-title="北美洲/美国",HBO
-http://iptv12k.com:35461/live/test167/12345/1266.m3u8
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
 #EXTINF:-1 tvg-id="HBO2LatinAmerica.us@HD" tvg-name="HBO 2 Latin America" tvg-logo="" group-title="北美洲/美国",HBO 2 Latin America
 http://45.171.64.30:6060/play/a00i/index.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
@@ -6428,6 +6444,9 @@ https://d1nzda2a2b3swt.cloudfront.net/History_Warfare_Now.m3u8
 http://138.121.15.230:9002/HISTORY-2/index.m3u8
 # 备份1 | 近期验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="History2LatinAmerica.us@Panregional" tvg-name="History 2 Latin America" tvg-logo="" group-title="北美洲/美国",History 2 Latin America
+http://181.225.190.242:8000/play/a023
+# 备份2 | 近期验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
+#EXTINF:-1 tvg-id="History2LatinAmerica.us@Panregional" tvg-name="History 2 Latin America" tvg-logo="" group-title="北美洲/美国",History 2 Latin America
 http://190.93.224.42/HISTORY-2/index.m3u8
 #EXTINF:-1 tvg-id="History2LatinAmerica.us@Brazil" tvg-name="History 2 Latin America Brazil" tvg-logo="" group-title="北美洲/美国",History 2 Latin America Brazil
 http://45.177.114.114/HISTORY_2/index.m3u8
@@ -6492,18 +6511,18 @@ https://pb-wedgbca8p66er.akamaized.net/playlist.m3u8
 https://3cfa9d89.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fTGl2ZWx5UGxhY2VfSExT/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="HomeMadeNation.us@SD" tvg-name="Home.Made.Nation" tvg-logo="" group-title="北美洲/美国",Home.Made.Nation
-https://jmp2.uk/plu-5dc1cb279c91420009db261d.m3u8
+https://d1kgo9l74vimu0.cloudfront.net/v1/aenetworks_ae_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="HomeMadeNation.us@SD" tvg-name="Home.Made.Nation" tvg-logo="" group-title="北美洲/美国",Home.Made.Nation
-https://d1kgo9l74vimu0.cloudfront.net/v1/aenetworks_ae_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+https://jmp2.uk/plu-5dc1cb279c91420009db261d.m3u8
 #EXTINF:-1 tvg-id="Homeful.ca@US" tvg-name="Homeful" tvg-logo="" group-title="北美洲/美国",Homeful
 https://dn8a6xbnfncub.cloudfront.net/Homeful_US.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Homeful.ca@US" tvg-name="Homeful" tvg-logo="" group-title="北美洲/美国",Homeful
-https://amg01515-blueskyeenterta-homefulusa-vizious-lreuq.amagi.tv/playlist/amg01515-blueskyeenterta-homefulusa-vizious/playlist.m3u8
+https://amg00090-blueantllc-homefull-xumo-rn9cd.amagi.tv/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Homeful.ca@US" tvg-name="Homeful" tvg-logo="" group-title="北美洲/美国",Homeful
-https://amg00090-blueantllc-homefull-xumo-rn9cd.amagi.tv/playlist.m3u8
+https://amg01515-blueskyeenterta-homefulusa-vizious-lreuq.amagi.tv/playlist/amg01515-blueskyeenterta-homefulusa-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="Homerun TV" tvg-name="Homerun TV" tvg-logo="" group-title="北美洲/美国",Homerun TV
 https://streams2.sofast.tv/WiseM3U8_29/sofast/cleanhls/master.m3u8
 #EXTINF:-1 tvg-id="Hoop TV" tvg-name="Hoop TV" tvg-logo="" group-title="北美洲/美国",Hoop TV
@@ -6696,10 +6715,10 @@ https://jlt-jltv-xumo.otteravision.com/jlt/jltv/jltv.m3u8
 #EXTINF:-1 tvg-id="JoJo's Bizarre Adventure" tvg-name="JoJo's Bizarre Adventure" tvg-logo="" group-title="北美洲/美国",JoJo's Bizarre Adventure
 https://d2kqaqstkr42e1.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="JoelOsteenNetwork.us@HD" tvg-name="Joel Osteen Network" tvg-logo="" group-title="北美洲/美国",Joel Osteen Network
-https://linear-860.frequency.stream/mt/vizio/860/hls/master/playlist.m3u8
+https://linear-860.frequency.stream/dist/xumo/860/hls/master/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="JoelOsteenNetwork.us@HD" tvg-name="Joel Osteen Network" tvg-logo="" group-title="北美洲/美国",Joel Osteen Network
-https://linear-860.frequency.stream/dist/xumo/860/hls/master/playlist.m3u8
+https://linear-860.frequency.stream/mt/vizio/860/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="JohnnyCarsonTV.us@SD" tvg-name="Johnny Carson TV" tvg-logo="" group-title="北美洲/美国",Johnny Carson TV
 https://vizioaaaa-johnnycarson-vizio-8fyqr.amagi.tv/playlist/vizioAAAA-johnnycarson-vizio/playlist.m3u8
 #EXTINF:-1 tvg-id="JudgeFaith.us@SD" tvg-name="Judge Faith" tvg-logo="" group-title="北美洲/美国",Judge Faith
@@ -6823,10 +6842,10 @@ https://hlspackager.akamaized.net/live/DB/KARTOON_CHANNEL/HLS/KARTOON_CHANNEL.m3
 https://rarelivetv8080.neocities.org/USA_KARTOON_CHANNEL/index.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Kartoon.Channel.us2" tvg-name="Kartoon Channel!" tvg-logo="" group-title="北美洲/美国" tvg-id-orig="KartoonChannel.us@SD",Kartoon Channel!
-https://jmp2.uk/plu-60fb040d4795a6000762fe8f.m3u8
+https://d2z0ysa6dgxhlc.cloudfront.net/kchan.m3u8
 # 备份3 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Kartoon.Channel.us2" tvg-name="Kartoon Channel!" tvg-logo="" group-title="北美洲/美国" tvg-id-orig="KartoonChannel.us@SD",Kartoon Channel!
-https://d2z0ysa6dgxhlc.cloudfront.net/kchan.m3u8
+https://jmp2.uk/plu-60fb040d4795a6000762fe8f.m3u8
 #EXTINF:-1 tvg-id="KernCountyTV.us@SD" tvg-name="Kern County Television" tvg-logo="" group-title="北美洲/美国",Kern County Television
 https://cdn3.wowza.com/5/dk84U1p2UUdoMGxT/kern/G0169_003/playlist.m3u8
 #EXTINF:-1 tvg-id="Kiddo+" tvg-name="Kiddo+" tvg-logo="" group-title="北美洲/美国",Kiddo+
@@ -6942,10 +6961,10 @@ https://streaming.onnethn.com/LIFETIME/index.m3u8
 https://5ee29b66.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fSG9saWRheU1vdmllRmF2b3JpdGVzYnlMaWZldGltZV9ITFM/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Lifetime Movie Favorites" tvg-name="Lifetime Movie Favorites" tvg-logo="" group-title="北美洲/美国",Lifetime Movie Favorites
-https://jmp2.uk/plu-63335b193583440007c859fb.m3u8
+https://pb-137agpk5fqieb.akamaized.net/v1/aenetworks_holidaymoviefavorites_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Lifetime Movie Favorites" tvg-name="Lifetime Movie Favorites" tvg-logo="" group-title="北美洲/美国",Lifetime Movie Favorites
-https://pb-137agpk5fqieb.akamaized.net/v1/aenetworks_holidaymoviefavorites_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+https://jmp2.uk/plu-63335b193583440007c859fb.m3u8
 #EXTINF:-1 tvg-id="LifetimeMovies.us@East" tvg-name="Lifetime Movies" tvg-logo="" group-title="北美洲/美国",Lifetime Movies
 http://23.237.104.27:8080/USA_LMN/index.m3u8
 #EXTINF:-1 tvg-id="Lifetime Movies Love & Drama" tvg-name="Lifetime Movies Love & Drama" tvg-logo="" group-title="北美洲/美国",Lifetime Movies Love & Drama
@@ -7049,7 +7068,7 @@ https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
 https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Love.Nature.ca2" tvg-name="Love Nature" tvg-logo="" group-title="北美洲/美国" tvg-id-orig="LoveNature.ca@SD",Love Nature
-https://vizioaaaa-blueantmedia-usa-vizio-pghll.amagi.tv/playlist/vizioAAAA-blueantmedia-usa-vizio/playlist.m3u8
+https://amg01515-amg01515c26-xumo-us-4765.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="LoveNatureenEspanol.us@SD" tvg-name="Love Nature en Espanol" tvg-logo="" group-title="北美洲/美国",Love Nature en Espanol
 https://bantel-cdn1.iptvperu.tv:1936/ZyphraCast/love-nature/chunks.m3u8
 #EXTINF:-1 tvg-id="LoveNatureenEspanol.us@SD" tvg-name="Love Nature en Español" tvg-logo="" group-title="北美洲/美国",Love Nature en Español
@@ -7255,10 +7274,10 @@ https://5c2974786200d.streamlock.net/live-chan28/ngrp:ch28_all/playlist.m3u8
 https://all3media-midsomer-1-us.roku.wurl.tv/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="MidsomerMurders.us@SD" tvg-name="Midsomer Murders" tvg-logo="" group-title="北美洲/美国",Midsomer Murders
-https://all3media-midsomer-1-us.vizio.wurl.tv/playlist.m3u8
+https://all3media-midsomer-1-us.xumo.wurl.tv/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="MidsomerMurders.us@SD" tvg-name="Midsomer Murders" tvg-logo="" group-title="北美洲/美国",Midsomer Murders
-https://all3media-midsomer-1-us.xumo.wurl.tv/playlist.m3u8
+https://all3media-midsomer-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Military Heroes" tvg-name="Military Heroes" tvg-logo="" group-title="北美洲/美国",Military Heroes
 https://d25lps4m0jar17.cloudfront.net/Military_Heroes.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
@@ -7339,10 +7358,10 @@ https://pb-tc97nokxg85ph.akamaized.net/Mountain_Men.m3u8
 https://pb-wmei1j77c66s0.akamaized.net/MovieSphere.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="MovieSphere.us@US" tvg-name="MovieSphere" tvg-logo="" group-title="北美洲/美国",MovieSphere
-https://amg00353-lionsgatestudios-amg00353c2-vizio-us-801.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-moviesphere-vizious/playlist.m3u8
+https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="MovieSphere.us@US" tvg-name="MovieSphere" tvg-logo="" group-title="北美洲/美国",MovieSphere
-https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/playlist.m3u8
+https://amg00353-lionsgatestudios-amg00353c2-vizio-us-801.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-moviesphere-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="MovieSphere.us@US" tvg-name="MovieSphere by Lionsgate" tvg-logo="" group-title="北美洲/美国",MovieSphere by Lionsgate
 https://jmp2.uk/plu-645e7828e1979c00087b75b4.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
@@ -7391,11 +7410,11 @@ https://dwqz6akge0ila.cloudfront.net/v1/aenetworks_mysteriesxplored_1/samsunghea
 #EXTINF:-1 tvg-id="MysteryScienceTheater3000.us@SD" tvg-name="Mystery Science Theater 3000" tvg-logo="" group-title="北美洲/美国",Mystery Science Theater 3000
 https://d1c73nj8qxp55a.cloudfront.net/Mystery_Science_Theater_3000.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
-#EXTINF:-1 tvg-id="MysteryScienceTheater3000.us@SD" tvg-name="Mystery Science Theater 3000" tvg-logo="" group-title="北美洲/美国",Mystery Science Theater 3000
-https://vizioaaaa-mst3k-vizio-eclzp.amagi.tv/playlist/vizioAAAA-mst3k-vizio/playlist.m3u8
-# 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="MST3K.us@US" tvg-name="Mystery Science Theater 3000" tvg-logo="" group-title="北美洲/美国",Mystery Science Theater 3000
 https://amg00163-shoutfactory-mst3k-xumo-r2pwd.amagi.tv/playlist.m3u8
+# 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
+#EXTINF:-1 tvg-id="MysteryScienceTheater3000.us@SD" tvg-name="Mystery Science Theater 3000" tvg-logo="" group-title="北美洲/美国",Mystery Science Theater 3000
+https://vizioaaaa-mst3k-vizio-eclzp.amagi.tv/playlist/vizioAAAA-mst3k-vizio/playlist.m3u8
 #EXTINF:-1 tvg-id="Mythbusters.us@UK" tvg-name="MythBusters" tvg-logo="" group-title="北美洲/美国",MythBusters
 https://jmp2.uk/plu-66e0b4866ad04d0008fff4d8.m3u8
 #EXTINF:-1 tvg-id="Mythical 24/7" tvg-name="Mythical 24/7" tvg-logo="" group-title="北美洲/美国",Mythical 24/7
@@ -7739,10 +7758,10 @@ https://livefta.malimarcdn.com/ftaedge00/ningtv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="NinjaKidzTV.us@SD" tvg-name="Ninja Kidz" tvg-logo="" group-title="北美洲/美国",Ninja Kidz
 https://d3868b4ny0rgdf.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="NinjaKidzTV.us@SD" tvg-name="Ninja Kidz TV" tvg-logo="" group-title="北美洲/美国",Ninja Kidz TV
-https://playworksdigital-ninjakidztv-1-us.vizio.wurl.tv/playlist.m3u8
+https://playworksdigital-ninjakidztv-1-us.xumo.wurl.tv/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="NinjaKidzTV.us@SD" tvg-name="Ninja Kidz TV" tvg-logo="" group-title="北美洲/美国",Ninja Kidz TV
-https://playworksdigital-ninjakidztv-1-us.xumo.wurl.tv/playlist.m3u8
+https://playworksdigital-ninjakidztv-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Nitro TV" tvg-name="Nitro TV" tvg-logo="" group-title="北美洲/美国",Nitro TV
 https://streams2.sofast.tv/sofastplayout/71960d71-216f-47f3-bfe5-5b1386c05760_0_HLS/master.m3u8
 #EXTINF:-1 tvg-id="No Reservations" tvg-name="No Reservations" tvg-logo="" group-title="北美洲/美国",No Reservations
@@ -7863,18 +7882,18 @@ https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/ea
 https://d3o593mz1glx8d.cloudfront.net/OuterSphere_US.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="OuterSphere.us@SD" tvg-name="OuterSphere" tvg-logo="" group-title="北美洲/美国",OuterSphere
-https://amg00353-amg00353c17-vizio-us-2569.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-outersphere-vizious/playlist.m3u8
+https://amg00353-amg00353c17-xumo-us-2554.playouts.now.amagi.tv/lionsgate-otspr-xumo/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="OuterSphere.us@SD" tvg-name="OuterSphere" tvg-logo="" group-title="北美洲/美国",OuterSphere
-https://amg00353-amg00353c17-xumo-us-2554.playouts.now.amagi.tv/lionsgate-otspr-xumo/playlist.m3u8
+https://amg00353-amg00353c17-vizio-us-2569.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-outersphere-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="OutsideTV.us@SD" tvg-name="Outside TV" tvg-logo="" group-title="北美洲/美国",Outside TV
 https://outsidetv-firetv.amagi.tv/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="OutsideTV.us@SD" tvg-name="Outside TV" tvg-logo="" group-title="北美洲/美国",Outside TV
-https://outsidetv-outsidetv-mgsp6.amagi.tv/playlist/outsidetv-outsidetv/playlist.m3u8
+https://desdobebr2wri.cloudfront.net/Outside.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="OutsideTV.us@SD" tvg-name="Outside TV" tvg-logo="" group-title="北美洲/美国",Outside TV
-https://desdobebr2wri.cloudfront.net/Outside.m3u8
+https://outsidetv-outsidetv-mgsp6.amagi.tv/playlist/outsidetv-outsidetv/playlist.m3u8
 #EXTINF:-1 tvg-id="OvercomersTV.us@SD" tvg-name="Overcomers TV" tvg-logo="" group-title="北美洲/美国",Overcomers TV
 https://glorystartv.live/Overcomers/index.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
@@ -7988,10 +8007,10 @@ https://storage.sardius.media/archives/-KyMV-J0vDqnClcSXs8p/events/site_1a4721d3
 https://pac12-firetv.amagi.tv/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Pac12Insider.us@SD" tvg-name="Pac 12 Insider" tvg-logo="" group-title="北美洲/美国",Pac 12 Insider
-https://pac12-roku-us.amagi.tv/playlist.m3u8
+https://pac12-samsungus.amagi.tv/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Pac12Insider.us@SD" tvg-name="Pac 12 Insider" tvg-logo="" group-title="北美洲/美国",Pac 12 Insider
-https://pac12-samsungus.amagi.tv/playlist.m3u8
+https://pac12-roku-us.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PCTChannel27.us@SD" tvg-name="Pacific Coast TV HMB Coastside Channel 27" tvg-logo="" group-title="北美洲/美国",Pacific Coast TV HMB Coastside Channel 27
 https://livestream.telvue.com/pacificaca1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="PCTChannel26.us@SD" tvg-name="Pacific Coast TV MWSD Channel 26" tvg-logo="" group-title="北美洲/美国",Pacific Coast TV MWSD Channel 26
@@ -8503,10 +8522,10 @@ https://jmp2.uk/plu-66ba53cda4ee2700083fac09.m3u8
 https://amg00732-salemmediagroup-snc-ono-ekp8j.amagi.tv/playlist/amg00732-salemmediagroup-snc-ono/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Salem.News.Channel.us2" tvg-name="Salem News Channel" tvg-logo="" group-title="北美洲/美国" tvg-id-orig="SalemNewsChannel.us@SD",Salem News Channel
-https://amg00732-amg00732c2-stirr-us-8938.playouts.now.amagi.tv/playlist.m3u8
+https://pb-v4mil672yaqlk.akamaized.net/Salem_News_Channel.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Salem.News.Channel.us2" tvg-name="Salem News Channel" tvg-logo="" group-title="北美洲/美国" tvg-id-orig="SalemNewsChannel.us@SD",Salem News Channel
-https://pb-v4mil672yaqlk.akamaized.net/Salem_News_Channel.m3u8
+https://amg00732-amg00732c2-stirr-us-8938.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="SamsungWildlife.us@SD" tvg-name="Samsung Wild Life" tvg-logo="" group-title="北美洲/美国",Samsung Wild Life
 https://pb-olm46bexcljjf.akamaized.net/Samsung_Wild_Life.m3u8
 #EXTINF:-1 tvg-id="SMCTVChannel24.us@SD" tvg-name="Santa Maria Community Television Education Channel" tvg-logo="" group-title="北美洲/美国",Santa Maria Community Television Education Channel
@@ -8548,7 +8567,7 @@ https://aka-live1050.delivery.roku.com/a48b72c9-5755-4ede-9dac-9e51e4ca5cc8/t2-o
 https://c58daada.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fU2NyaXBwc05ld3NfSExT/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Scripps.News.us2" tvg-name="Scripps News" tvg-logo="" group-title="北美洲/美国" tvg-id-orig="ScrippsNews.us@SD",Scripps News
-https://jmp2.uk/plu-5459795fc9f133a519bc0bef.m3u8
+https://pb-syzbb4sicfx4g.akamaized.net/ScrippsNews_US.m3u8
 #EXTINF:-1 tvg-id="SemillitasTV.us@SD" tvg-name="Semillitas TV" tvg-logo="" group-title="北美洲/美国",Semillitas TV
 http://45.5.117.99:8000/play/a0g3/index.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
@@ -8707,10 +8726,10 @@ https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8
 https://amg00315-sportsgrid-firetv.amagi.tv/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="SportsGrid.us2" tvg-name="SportsGrid" tvg-logo="" group-title="北美洲/美国" tvg-id-orig="SportsGrid.us@SD",SportsGrid
-https://sportsgrid-plex.amagi.tv/playlist.m3u8
+https://sportsgrid-samsungus.amagi.tv/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="SportsGrid.us2" tvg-name="SportsGrid" tvg-logo="" group-title="北美洲/美国" tvg-id-orig="SportsGrid.us@SD",SportsGrid
-https://sportsgrid-samsungus.amagi.tv/playlist.m3u8
+https://sportsgrid-plex.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Ssundee" tvg-name="Ssundee" tvg-logo="" group-title="北美洲/美国",Ssundee
 https://8ad4ede6.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fU1N1bmRlZV9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="StLuciePublicSchools.us@SD" tvg-name="St Lucie Public Schools" tvg-logo="" group-title="北美洲/美国",St Lucie Public Schools
@@ -8800,13 +8819,13 @@ https://janson-supersimplesongs-1-us.roku.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="WACX551.us@SD" tvg-name="SuperChannel Orlando" tvg-logo="" group-title="北美洲/美国",SuperChannel Orlando
 https://6305c8676ce84.streamlock.net/live/live/playlist.m3u8
 #EXTINF:-1 tvg-id="Supermarket Sweep" tvg-name="Supermarket Sweep" tvg-logo="" group-title="北美洲/美国",Supermarket Sweep
-https://amg00145-buzzr-bigballs-supermarket-rokuus-iqx8g.amagi.tv/playlist/amg00145-buzzr-bigballs-supermarket-rokuus/playlist.m3u8
+https://pb-zp5s7cka1vjrd.akamaized.net/Supermarket_Sweep.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Supermarket Sweep" tvg-name="Supermarket Sweep" tvg-logo="" group-title="北美洲/美国",Supermarket Sweep
-https://pb-zp5s7cka1vjrd.akamaized.net/Supermarket_Sweep.m3u8
+https://amg00145-buzzr-bigballs-supermarket-rokuus-iqx8g.amagi.tv/playlist/amg00145-buzzr-bigballs-supermarket-rokuus/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="Supermarket Sweep" tvg-name="Supermarket Sweep" tvg-logo="" group-title="北美洲/美国",Supermarket Sweep
-https://amg00145-buzzr-bigballs-supermarket-vizious-idflg.amagi.tv/playlist/amg00145-buzzr-bigballs-supermarket-vizious/playlist.m3u8
+https://amg00145-letsplayinc-supermarketswep-xumo-59bvy.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="SupernaturalDrama.us@SD" tvg-name="Supernatural Drama" tvg-logo="" group-title="北美洲/美国",Supernatural Drama
 https://jmp2.uk/plu-5f24662bebe0f0000767de32.m3u8
 #EXTINF:-1 tvg-id="SupremeMasterTV.tw@SD" tvg-name="Supreme Master TV" tvg-logo="" group-title="北美洲/美国",Supreme Master TV
@@ -8816,10 +8835,10 @@ https://dr4jwhk0sty71.cloudfront.net/scheduler/scheduleMaster/444.m3u8
 #EXTINF:-1 tvg-id="Swamp People" tvg-name="Swamp People" tvg-logo="" group-title="北美洲/美国",Swamp People
 https://pb-fbdfahhani6sz.akamaized.net/Swamp_People.m3u8
 #EXTINF:-1 tvg-id="SwerveCombat.us@SD" tvg-name="Swerve Combat" tvg-logo="" group-title="北美洲/美国",Swerve Combat
-https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8
+https://linear-253.frequency.stream/dist/stirr/253/hls/master/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="SwerveCombat.us@SD" tvg-name="Swerve Combat" tvg-logo="" group-title="北美洲/美国",Swerve Combat
-https://linear-253.frequency.stream/dist/stirr/253/hls/master/playlist.m3u8
+https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="SwerveCombat.us@SD" tvg-name="Swerve Combat" tvg-logo="" group-title="北美洲/美国",Swerve Combat
 https://linear-253.frequency.stream/dist/xumo/253/hls/master/playlist.m3u8
@@ -8990,10 +9009,10 @@ https://jmp2.uk/plu-5d40bebc5e3d2750a2239d7e.m3u8
 #EXTINF:-1 tvg-id="TVLandSitcoms.us@SD" tvg-name="TV Land Sitcoms" tvg-logo="" group-title="北美洲/美国",TV Land Sitcoms
 https://jmp2.uk/plu-5c2d64ffbdf11b71587184b8.m3u8
 #EXTINF:-1 tvg-id="TV One Crime & Justice" tvg-name="TV One Crime & Justice" tvg-logo="" group-title="北美洲/美国",TV One Crime & Justice
-https://7c2bd3bc.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fVFZPbmVDcmltZUp1c3RpY2VfSExT/playlist.m3u8
+https://linear-593.frequency.stream/dist/xumo/593/hls/master/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="TV One Crime & Justice" tvg-name="TV One Crime & Justice" tvg-logo="" group-title="北美洲/美国",TV One Crime & Justice
-https://linear-593.frequency.stream/dist/xumo/593/hls/master/playlist.m3u8
+https://7c2bd3bc.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fVFZPbmVDcmltZUp1c3RpY2VfSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="TV One Stars & Stories" tvg-name="TV One Stars & Stories" tvg-logo="" group-title="北美洲/美国",TV One Stars & Stories
 https://ec7b7225.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fVFZPbmVTdGFyc1N0b3JpZXNfSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="TV4.us@SD" tvg-name="TV4" tvg-logo="" group-title="北美洲/美国",TV4
@@ -9199,11 +9218,11 @@ https://jmp2.uk/plu-5f36d726234ce10007784f2a.m3u8
 https://aegis-cloudfront-1.tubi.video/94121431-038e-4a12-9634-3978765cde03/playlist.m3u8
 #EXTINF:-1 tvg-id="TheCarolBurnettShow.us@SD" tvg-name="The Carol Burnett Show" tvg-logo="" group-title="北美洲/美国",The Carol Burnett Show
 https://vizioaaaa-carol-burnett-vizio-xam92.amagi.tv/playlist/vizioAAAA-carol-burnett-vizio/playlist.m3u8
-#EXTINF:-1 tvg-id="The Conners" tvg-name="The Conners" tvg-logo="" group-title="北美洲/美国",The Conners
-https://amg00353-amg00353c36-vizio-us-4756.playouts.now.amagi.tv/playlist.m3u8
-# 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="TheConners.us@SD" tvg-name="The Conners" tvg-logo="" group-title="北美洲/美国",The Conners
 https://amg00353-amg00353c36-xumo-us-3803.playouts.now.amagi.tv/playlist.m3u8
+# 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
+#EXTINF:-1 tvg-id="The Conners" tvg-name="The Conners" tvg-logo="" group-title="北美洲/美国",The Conners
+https://amg00353-amg00353c36-vizio-us-4756.playouts.now.amagi.tv/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="TheConners.us@SD" tvg-name="The Conners" tvg-logo="" group-title="北美洲/美国",The Conners
 https://jmp2.uk/plu-66e2a94d167a8b000813485d.m3u8
@@ -9256,10 +9275,10 @@ https://pb-tdmd4j4zqfssc.akamaized.net/The_Jack_Hanna_Channel.m3u8
 #EXTINF:-1 tvg-id="The.Jack.Hanna.Channel.us2" tvg-name="The Jack Hanna Channel" tvg-logo="" group-title="北美洲/美国" tvg-id-orig="The Jack Hanna Channel",The Jack Hanna Channel
 https://vizioaaaa-litton-jackhannah-vizio-pjjjf.amagi.tv/playlist/vizioAAAA-litton-jackhannah-vizio/playlist.m3u8
 #EXTINF:-1 tvg-id="TheJamieOliverChannel.us@SD" tvg-name="The Jamie Oliver Channel" tvg-logo="" group-title="北美洲/美国",The Jamie Oliver Channel
-https://amg01545-buzzfeedinc-jamieoliver-vizious-xqrpr.amagi.tv/playlist/amg01545-buzzfeedinc-jamieoliver-vizious/playlist.m3u8
+https://jamieoliver-xumo.amagi.tv/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="TheJamieOliverChannel.us@SD" tvg-name="The Jamie Oliver Channel" tvg-logo="" group-title="北美洲/美国",The Jamie Oliver Channel
-https://jamieoliver-xumo.amagi.tv/playlist.m3u8
+https://amg01545-buzzfeedinc-jamieoliver-vizious-xqrpr.amagi.tv/playlist/amg01545-buzzfeedinc-jamieoliver-vizious/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="TheJamieOliverChannel.us@SD" tvg-name="The Jamie Oliver Channel" tvg-logo="" group-title="北美洲/美国",The Jamie Oliver Channel
 https://jmp2.uk/plu-64dab9df3d48f40008868091.m3u8
@@ -9348,10 +9367,10 @@ https://wggstv16.ddns.net:9953/hls/walk1.m3u8
 https://amc-twdfanexperience-1-us.xumo.wurl.tv/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="TheWalkingDeadUniverse.us@SD" tvg-name="The Walking Dead Universe" tvg-logo="" group-title="北美洲/美国",The Walking Dead Universe
-https://jmp2.uk/plu-62fa8176b9884200074ef5ae.m3u8
+https://pb-7ien6yaxy2am1.akamaized.net/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="TheWalkingDeadUniverse.us@SD" tvg-name="The Walking Dead Universe" tvg-logo="" group-title="北美洲/美国",The Walking Dead Universe
-https://pb-7ien6yaxy2am1.akamaized.net/playlist.m3u8
+https://jmp2.uk/plu-62fa8176b9884200074ef5ae.m3u8
 #EXTINF:-1 tvg-id="TheWalkingDeadenEspanol.us@SD" tvg-name="The Walking Dead en español" tvg-logo="" group-title="北美洲/美国",The Walking Dead en español
 https://jmp2.uk/plu-5e82bb378601b80007b4bd78.m3u8
 #EXTINF:-1 tvg-id="The.Weather.Channel.HD.us2" tvg-name="The Weather Channel" tvg-logo="" group-title="北美洲/美国" tvg-id-orig="TheWeatherChannel.us@SD",The Weather Channel
@@ -9381,10 +9400,10 @@ https://blacknewschannel-vizio.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TheSorryGirls TV" tvg-name="TheSorryGirls TV" tvg-logo="" group-title="北美洲/美国",TheSorryGirls TV
 https://d11iia85bv1ffj.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="ThisOldHouse.us@SD" tvg-name="This Old House" tvg-logo="" group-title="北美洲/美国",This Old House
-https://thisoldhouse-2-us.roku.wurl.tv/playlist.m3u8
+https://pb-qmu0m4a1cb5dj.akamaized.net/This_Old_House.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="ThisOldHouse.us@SD" tvg-name="This Old House" tvg-logo="" group-title="北美洲/美国",This Old House
-https://pb-qmu0m4a1cb5dj.akamaized.net/This_Old_House.m3u8
+https://thisoldhouse-2-us.roku.wurl.tv/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="ThisOldHouse.us@SD" tvg-name="This Old House" tvg-logo="" group-title="北美洲/美国",This Old House
 https://amg00339-thisoldhouseven-tohvizio-vizious-7lt08.amagi.tv/playlist/amg00339-thisoldhouseven-tohvizio-vizious/playlist.m3u8
@@ -9412,7 +9431,7 @@ https://42bea5f2.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW
 https://jmp2.uk/plu-6540ff4f7312a40008297b59.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="TinyHouseNation.us@SD" tvg-name="Tiny House Nation" tvg-logo="" group-title="北美洲/美国",Tiny House Nation
-https://jmp2.uk/plu-601a0342dcf4370007566891.m3u8
+https://pb-yxy31pwnm3mp2.akamaized.net/v1/aenetworks_tinyhousenation_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="Todo Novelas Más Pasiones" tvg-name="Todo Novelas Más Pasiones" tvg-logo="" group-title="北美洲/美国",Todo Novelas Más Pasiones
 https://448a93b8.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fVG9kb05vdmVsYXNfSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="TollyTV.in@HD" tvg-name="Tolly TV" tvg-logo="" group-title="北美洲/美国",Tolly TV
@@ -9463,10 +9482,10 @@ http://190.61.42.218:9000/play/a06i/index.m3u8
 #EXTINF:-1 tvg-id="Top Chef Vault" tvg-name="Top Chef Vault" tvg-logo="" group-title="北美洲/美国",Top Chef Vault
 https://xumo-xumoent-vc-116-hrcw0.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-id="TopGear.uk@SD" tvg-name="Top Gear" tvg-logo="" group-title="北美洲/美国",Top Gear
-https://jmp2.uk/plu-636adc255bcf470007d6e0e2.m3u8
+https://d1daq1khzqxpku.cloudfront.net/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="TopGear.uk@SD" tvg-name="Top Gear" tvg-logo="" group-title="北美洲/美国",Top Gear
-https://d1daq1khzqxpku.cloudfront.net/playlist.m3u8
+https://jmp2.uk/plu-636adc255bcf470007d6e0e2.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 SD | 来源 iptv-org
 #EXTINF:-1 tvg-id="TopGear.uk@SD" tvg-name="Top Gear" tvg-logo="" group-title="北美洲/美国",Top Gear
 https://jmp2.uk/plu-638e10220aa6a6000726979f.m3u8
@@ -9510,10 +9529,10 @@ https://streams2.sofast.tv/sofastplayout/33c31ac4-51fa-46ae-afd0-0d1fe5e60a80_0_
 #EXTINF:-1 tvg-id="CommunityTVChannel189.us@SD" tvg-name="Traverse Area Community Media CommunityTV Channel 189" tvg-logo="" group-title="北美洲/美国",Traverse Area Community Media CommunityTV Channel 189
 https://reflect-tacm.cablecast.tv/live-3/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="TribecaChannel.us@SD" tvg-name="Tribeca Channel" tvg-logo="" group-title="北美洲/美国",Tribeca Channel
-https://amg02042-amg02042c43-vizio-us-11531.playouts.now.amagi.tv/playlist.m3u8
+https://amg02507-giantpictures-tribeca-xumo-ey2b7.amagi.tv/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="TribecaChannel.us@SD" tvg-name="Tribeca Channel" tvg-logo="" group-title="北美洲/美国",Tribeca Channel
-https://amg02507-giantpictures-tribeca-xumo-ey2b7.amagi.tv/playlist.m3u8
+https://amg02042-amg02042c43-vizio-us-11531.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TruBlu" tvg-name="TruBlu" tvg-logo="" group-title="北美洲/美国",TruBlu
 https://trublufactual-trublu-1-us.vizio.wurl.tv/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
@@ -9558,13 +9577,13 @@ https://dai.google.com/linear/hls/event/gJJhuFTCRo-HAHYsffb3Xg/master.m3u8
 #EXTINF:-1 tvg-id="USATODAYSPORTS.us" tvg-name="USA TODAY SPORTS" tvg-logo="https://i.imgur.com/vOd437K.png" group-title="北美洲/美国",USA TODAY SPORTS
 https://lnc-sportswire.tubi.video/playlist.m3u8
 #EXTINF:-1 tvg-id="USATODAY.us@SD" tvg-name="USA Today" tvg-logo="" group-title="北美洲/美国",USA Today
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00731-gannettcoinc-usatodaynews-plex/playlist.m3u8
+https://usatodaynews-samsungus-tsv2-ghkcu.amagi.tv/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="USATODAY.us@SD" tvg-name="USA Today" tvg-logo="" group-title="北美洲/美国",USA Today
 https://amg00457-amg00457c1-stirr-us-8143.playouts.now.amagi.tv/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="USATODAY.us@SD" tvg-name="USA Today" tvg-logo="" group-title="北美洲/美国",USA Today
-https://usatodaynews-samsungus-tsv2-ghkcu.amagi.tv/playlist.m3u8
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00731-gannettcoinc-usatodaynews-plex/playlist.m3u8
 #EXTINF:-1 tvg-id="USATODAY.us@SD" tvg-name="USA Today News" tvg-logo="" group-title="北美洲/美国",USA Today News
 https://usatodaynews-xumo.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Ultimate Builds" tvg-name="Ultimate Builds" tvg-logo="" group-title="北美洲/美国",Ultimate Builds
@@ -9821,6 +9840,8 @@ https://live-manifest.production-public.tubi.io/live/963f4a88-fe30-44f7-ae20-09a
 https://live-manifest.production-public.tubi.io/live/550da437-5c67-44a3-a95e-a897fc7d6612/playlist.m3u8
 #EXTINF:-1 tvg-id="WBTV Mysterious Worlds" tvg-name="WBTV Mysterious Worlds" tvg-logo="" group-title="北美洲/美国",WBTV Mysterious Worlds
 https://live-manifest.production-public.tubi.io/live/8fa6f1c5-c602-426c-999d-8651180ca7ff/playlist.m3u8
+#EXTINF:-1 tvg-id="WBTV641.us@HD" tvg-name="WBTV News" tvg-logo="" group-title="北美洲/美国",WBTV News
+https://d2ugl2g2gz1giy.cloudfront.net/index.m3u8
 #EXTINF:-1 tvg-id="WBTV Nikita" tvg-name="WBTV Nikita" tvg-logo="" group-title="北美洲/美国",WBTV Nikita
 https://live-manifest.production-public.tubi.io/live/69aad4c1-9bb9-49db-9b2a-f8b26a7c3582/playlist.m3u8
 #EXTINF:-1 tvg-id="WBTV Paws and Claws" tvg-name="WBTV Paws and Claws" tvg-logo="" group-title="北美洲/美国",WBTV Paws and Claws
@@ -10192,10 +10213,10 @@ https://world.lls.pbs.org/index_720p.m3u8
 #EXTINF:-1 tvg-id="WorldHarvestTV.us@SD" tvg-name="World Harvest TV" tvg-logo="" group-title="北美洲/美国",World Harvest TV
 https://597865f6e4114.streamlock.net/live/leseaorigin.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="WorldPokerTour.us@US" tvg-name="World Poker Tour" tvg-logo="" group-title="北美洲/美国",World Poker Tour
-https://d2e00kr7m9coe4.cloudfront.net/scheduler/scheduleMaster/406.m3u8
+https://pb-41uwb26l8gvwx.akamaized.net/World_Poker_Tour.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="WorldPokerTour.us@US" tvg-name="World Poker Tour" tvg-logo="" group-title="北美洲/美国",World Poker Tour
-https://pb-41uwb26l8gvwx.akamaized.net/World_Poker_Tour.m3u8
+https://d2e00kr7m9coe4.cloudfront.net/scheduler/scheduleMaster/406.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="WorldPokerTour.us@US" tvg-name="World Poker Tour" tvg-logo="" group-title="北美洲/美国",World Poker Tour
 https://amg00218-wptenterprisesi-worldpokertour-xumo-us.amagi.tv/playlist.m3u8
@@ -10239,10 +10260,10 @@ https://amg00119-amg00119c1-firetv-us-4205.playouts.now.amagi.tv/playlist.m3u8
 https://d1ewctnvcwvvvu.cloudfront.net/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="YahooFinance.us@SD" tvg-name="Yahoo! Finance" tvg-logo="" group-title="北美洲/美国",Yahoo! Finance
-https://yahoo-plex.amagi.tv/hls/amagi_hls_data_yahoofina-yahoofinance-plex/CDN/playlist.m3u8
+https://yahoo-samsung.amagi.tv/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 1080p/FHD | 来源 iptv-org
 #EXTINF:-1 tvg-id="YahooFinance.us@SD" tvg-name="Yahoo! Finance" tvg-logo="" group-title="北美洲/美国",Yahoo! Finance
-https://yahoo-plex.amagi.tv/playlist.m3u8
+https://yahoo-plex.amagi.tv/hls/amagi_hls_data_yahoofina-yahoofinance-plex/CDN/playlist.m3u8
 #EXTINF:-1 tvg-id="Yahoo! Sports Network" tvg-name="Yahoo! Sports Network" tvg-logo="" group-title="北美洲/美国",Yahoo! Sports Network
 https://d7vulbd7rxo7j.cloudfront.net/Yahoo_Sports_Network.m3u8
 #EXTINF:-1 tvg-id="Yes.Network.us2" tvg-name="Yes Network" tvg-logo="" group-title="北美洲/美国" tvg-id-orig="YesNetwork.us@SD",Yes Network
@@ -10253,10 +10274,10 @@ https://reflect-communitytv.cablecast.tv/live-3/live/stream-1/live.m3u8
 https://amg00143-younghollywoodfast-amg00143c1-cineverse-us-946.playouts.now.amagi.tv/playlist/amg00143-younghollywoodfast-younghollywood-cineverseus/playlist.m3u8
 # 备份1 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="YoungHollywood.us@SD" tvg-name="Young Hollywood" tvg-logo="" group-title="北美洲/美国",Young Hollywood
-https://younghollywood-tcl.amagi.tv/playlist.m3u8
+https://younghollywood-rakuten-samsung.amagi.tv/playlist.m3u8
 # 备份2 | 未验证 | 时延 - | 画质 HD | 来源 iptv-org
 #EXTINF:-1 tvg-id="YoungHollywood.us@SD" tvg-name="Young Hollywood" tvg-logo="" group-title="北美洲/美国",Young Hollywood
-https://younghollywood-rakuten-samsung.amagi.tv/playlist.m3u8
+https://younghollywood-tcl.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="YuGiOh.us@SD" tvg-name="Yu Gi Oh" tvg-logo="" group-title="北美洲/美国",Yu Gi Oh
 https://dwgcgcahlni2h.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="YuGiOh.us@SD" tvg-name="Yu-Gi-Oh!" tvg-logo="" group-title="北美洲/美国",Yu-Gi-Oh!
