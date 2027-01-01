@@ -1,9 +1,9 @@
 {
-  "built_at": "2026-12-31T16:59:24",
-  "urls": 2292,
-  "this_run_ok": 9,
-  "this_run_failed": 265,
-  "this_run_unreachable": 44,
-  "pruned": 0,
+  "built_at": "2027-01-01T17:05:17",
+  "urls": 2291,
+  "this_run_ok": 6,
+  "this_run_failed": 257,
+  "this_run_unreachable": 54,
+  "pruned": 2,
   "rebuilt": false
 }
